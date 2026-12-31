@@ -11,8 +11,7 @@
   - With `kbd_commands' the string goes into the console's transmit
     buffer until it is all taken, waiting on the line's eventcount
     while the buffer is full.
-  - Each pass hands kbd_$txbuf_put the string from its first character,
-    with the count still to send.  type_arg is not read.
+  - type_arg is not read.
   - A fragment of its own: on the SAU2 it lies between kbd_$get_mode and
     kbd_$set_type, far from KBD_$PUT (kbd/README.md).
 

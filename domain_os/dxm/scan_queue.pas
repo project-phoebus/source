@@ -3,9 +3,8 @@
   Image addresses:
     sau2  0x00E17168  DXM_$SCAN_QUEUE
 
-  - Under the queue's spin lock the head entry is taken and the head
-    advanced; the routine is called with the lock released, its datum
-    still in the ring though the slot is free again.
+  - Under the queue's spin lock the head entry is taken and the head advanced;
+    the routine is called with the lock released.
 
   Status stored: none.
 }

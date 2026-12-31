@@ -57,8 +57,7 @@ HISTOGRAM_ADDRESS:                              /* sau9 3c425544 */
  *                   the routine does not fill)
  *
  * IO_$FLIH_TAB[vector] = handler; the exception vector itself (absolute,
- * the table at 0) = io_$flih_dispatch.  No SR bracket: the caller runs
- * with interrupts in whatever state it has.
+ * the table at 0) = io_$flih_dispatch.
  * ------------------------------------------------------------------------- */
         .section ".text.IO_$TRAP","ax",@progbits
         .globl  IO_$TRAP

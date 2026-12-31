@@ -5,7 +5,7 @@
 
   - NET_IO_$USER_DRIVER's proc2_cleanup entry: a user port (type 2) the
     dying address space created is closed through ROUTE_$SERVICE.
-  - net_io_$port_asid is indexed with the SOCK socket number.
+
 
   Status stored: none.
 }

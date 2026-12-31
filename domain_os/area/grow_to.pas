@@ -7,8 +7,7 @@
     sau7  0x3C409CDC  AREA_$GROW_TO
     sau9  0x3C40A4DC  AREA_$GROW_TO
 
-  - AREA_$GROW with the area's index for a handle and no active or
-    generation test.
+  - AREA_$GROW with the area's index for a handle.
 
   Status stored:
     area_$resize's status: the sizes were set, or not

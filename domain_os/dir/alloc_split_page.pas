@@ -14,16 +14,6 @@
     ast_$get_seg_map's status: the segment map could not be read
 }
 
-{ TODO(pascal) the AST_$GET_SEG_MAP location argument never assigned
-
-  The third argument of AST_$GET_SEG_MAP is the local location, which
-  this routine never writes: whatever the frame held.  AST_$GET_SEG_MAP
-  clears that by-value slot before it reads it (ast/ast.ins.pas), so the
-  value does not matter; dir_$open_dir assigns its own location 0 first,
-  FILE_$GET_SEG_MAP passes a local too.  The Pascal keeps the unassigned
-  local; whether the source assigned it somewhere the compiler dropped,
-  or never, is not known. }
-
     procedure dir_$alloc_split_page(flag: boolean; out status_ret: status_$t);
     label
       10;

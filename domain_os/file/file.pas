@@ -149,7 +149,8 @@ type
   { The last four bytes of a lock object table entry, one 32-bit packed
     record.  priv_lock_alloc_entry fills it with the packed fields'
     forms: refcount a byte cleared; read_only, remote and flag0 merged
-    from computed booleans; loc_rights, side and mode merged unmasked;
+    from computed booleans; loc_rights, side and mode merged in, each
+    value fitting its field;
     pending set.  refcount is read widened and compared unsigned with 1;
     rights is stored a byte.  A dpc probe gives each of these forms at
     the image's offsets.  The 8-bit fields are file_$byte_t: dpc refuses
@@ -183,7 +184,7 @@ type
     lock record's holder, the record assignment's form, where it stores the
     fields one by one elsewhere.  The four bytes at +0x18 are a variant:
     view 1 the packed record state, which every other site uses (the
-    unmasked merges of side and mode, the booleans' bit tests and stores);
+    merges of side and mode, the booleans' bit tests and stores);
     view 2 the same bytes as three plain bytes and the set flags_set at
     +0x1B, which priv_lock_remote_lock's argument uses.  A dpc probe gives
     node at 0x04, uid at 0x0C, state and flags_set at 0x18, 0x1B, the
@@ -209,7 +210,7 @@ type
 
   { The location record's flags word at +0x1C as FILE_$PRIV_LOCK uses
     it, a 16-bit packed record: its first byte read whole and merged
-    unmasked into the lock entry's loc_rights; bit 7 of the second (the
+    into the lock entry's loc_rights; bit 7 of the second (the
     remote bit) tested, set, cleared, and merged from a computed
     boolean, the packed field's store (a set member would be stored by
     branches); bit 6 (scratch) cleared.  The other routines' view,

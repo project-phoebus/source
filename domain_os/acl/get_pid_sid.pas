@@ -3,7 +3,6 @@
   Image addresses:
     sau2  0x00E489E2  ACL_$GET_PID_SID
 
-  - The pid is not range-checked.
 
   Status stored:
     status_$ok: always

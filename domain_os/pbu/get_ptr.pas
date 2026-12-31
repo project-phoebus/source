@@ -12,8 +12,7 @@
     pages' address (pbu_ptr_csr).
   - pbu_ptr_diag is the address past the CSR pages and one more page (a
     fault's frame), pbu_ptr_dcte the DCTE and the DCTE's size.
-  - A unit in use by another process passes too.  The result is unset
-    when the check fails otherwise, or for a bad which.
+
 
   Status stored:
     pbu_check_unit's status: the address was returned, or the unit is

@@ -8,9 +8,8 @@
     sau8  0x03C6235A  PBU2_$WIRE
 
   - Under the exclusion lock each page is wired for the unit
-    (PBU_$SAVE_PPN).  A page already wired ends the loop; another
-    failure unwires the pages wired so far (a failure there crashes the
-    system).
+    (PBU_$SAVE_PPN).  If a page cannot be wired, the pages wired so far
+    are unwired.
 
   Status stored:
     pbu_$save_ppn's status: the buffer was wired, or a page was wired

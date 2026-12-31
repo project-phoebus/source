@@ -154,10 +154,9 @@ type
     the length, the SR and the PC as longwords, a checksum, the
     auxiliary area's length and its longwords from 0x14, and as
     PUT_REGISTERS reads it, the SR, PC from 6 as one 6-byte record,
-    the sum and the length and the longwords up to 212 of them; mode 2
-    the FP area's length and longwords, up to 108; mode 3 the fault
-    status, the signal, the last PC and the pending mask.  The arrays
-    are as long as the largest count the routines accept. }
+    the sum and the length and the longwords; mode 2 the FP area's
+    length and longwords; mode 3 the fault status, the signal, the last
+    PC and the pending mask. }
   xpd_$reg_buf_t = record
     case integer of
       0: (regs: proc2_$fault_regs_t);

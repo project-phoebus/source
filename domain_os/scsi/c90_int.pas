@@ -6,8 +6,7 @@
   - Runs under the SCSI spin lock, until the controller has no interrupt
     pending; each pass reads the FIFO flags, the sequence step, the
     status and the interrupt registers, in that order.
-  - Being selected, an illegal command, a bus reset or a gross error
-    crashes the system.
+
   - A reselection names its target by the one bit besides the
     controller's in the FIFO's first byte.
   - The connected target's state says what the interrupt ends; the bus

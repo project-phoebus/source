@@ -9,7 +9,7 @@
   - The change is made under the requester's SIDs and project list (from
     the request's extended SID), the server's own saved and put back.
   - On success the object's attributes are read into the reply.
-  - prot_type is set only in the case arms.
+
 
   Status stored (in the reply):
     file_$set_prot_int's or file_$set_attribute's status: the change

@@ -7,7 +7,7 @@
     buffers, then the data pages (at most 1024 bytes of each) are
     summed.  -1 when the bytes summed exceed the IDP length plus 1, or a
     data page is missing or cannot be mapped.
-  - NETBUF_$GETVA is given the first data page for every page.
+
 
   Status stored: none.
 }

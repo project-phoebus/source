@@ -8,7 +8,7 @@
     fragment is the driver's.
   - For the process that acquired the printer.  With wait, the queued
     lines are waited for in steps of 2 times 65536 ticks (a quit ends
-    it, the printer still acquired); then the port's interrupt is
+    it); then the port's interrupt is
     disabled and the driver unwired.
   - The PNA form sets the printer's PBU unit down (PBU_$RELEASE_INT).
 

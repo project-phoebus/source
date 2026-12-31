@@ -197,7 +197,7 @@ end;
     the clock's time-out, and (when allowed) a quit of the current
     process.  The driver's direction then goes back to reading.
   - A read that found no data marks where writing may begin.
-  - The quit's wait value is truncated to a word.
+
   - With the second controller (`win6_ct6_board') its status is
     decoded by ct6_decode_status.  With `ct_wait_ends_busy' no command
     is outstanding afterwards; with the second controller the load mark

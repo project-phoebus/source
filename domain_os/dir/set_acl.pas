@@ -5,7 +5,7 @@
 
   - An operation-16#4A request through DIR_$DO_OP; for an old-format
     server the object is locked locally (FILE_$PRIV_LOCK, mode 4), its
-    ACL set, and the lock released, its status dropped.
+    ACL set, and the lock released.
 
   Status stored:
     the reply's status: DIR_$DO_OP answered

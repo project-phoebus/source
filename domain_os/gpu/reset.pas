@@ -5,10 +5,10 @@
     sau6  0x7807ABD6  gpu_$reset (module-local)
 
   - It forgets the loaded context and waits up to 4 clock ticks for the
-    processor; the wait's status is dropped.
+    processor.
   - With `gpu_reset_registers' (base/config.ins.pas) it then writes the
-    registers 16#71BA (16#000D) and 16#2007 (the processor's status word
-    with bit 7), as GPU_$COLD_INIT does; their status is dropped.
+    registers 16#71BA (16#000D) and 16#2007 (the processor's status word with
+    bit 7), as GPU_$COLD_INIT does.
 
   Status stored: none.
 }

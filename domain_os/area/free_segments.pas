@@ -16,13 +16,13 @@
 
   - Each slot cell the pages' segments lie in goes to the nested
     area_$free_slot_segments: cells 0 and 1 in the area entry, the
-    others in overflow tables of 256 cells (a missing one crashes).
+    others in overflow tables of 256 cells.
   - With clear set, a table entered at its cell 0 is freed, unless it is
     the first and the release starts inside it.  Queued disk blocks are
-    freed at the end (a failure crashes the system).
+    freed at the end.
 
   Status stored:
-    status_$ok: always (a failure crashes the system)
+    status_$ok: always
 }
 
 procedure area_$free_segments(area_id: integer; start_page: linteger;
@@ -68,7 +68,7 @@ var
       and its ASTE freed.
     - With clear set and no bit left, the cell's page-map block is freed
       (a local area's) or forgotten in the RPMAP cache (a remote one's).
-    - Any failure but "none active" crashes the system.
+
 
     Status stored (in the parent's status):
       status_$ok: the segments were released

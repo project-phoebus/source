@@ -6,11 +6,9 @@
     sau5  0x00E6F40C  SM_$DINIT
     sau6  0x7807685C  SM_$DINIT
 
-  - The driver is wired and the command block mapped first; an
-    MMU_$VTOP failure crashes the system.
-  - Under the controller's lock, at most two tries of reset, start, and
-    a seek to cylinder 0.  When both starts fail the status is the last
-    reset's (0): the start's own status is only tested.
+  - The driver is wired and the command block mapped first.
+  - Under the controller's lock, at most two tries of reset, start, and a seek
+    to cylinder 0.
   - A volume whose block count is not positive gets the drive's
     geometry: 18 sectors a track, 19 heads, 281466 blocks.
 

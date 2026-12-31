@@ -18,8 +18,8 @@
 
 const
   { The statuses, from stcode.db.10.2 ("OS / circular buffer
-    manager"); CBUF_$ALLOCATE crashes the system with the first, its
-    fail bit set (16#801D0001). }
+    manager"); CBUF_$ALLOCATE uses the first with its fail bit set
+    (16#801D0001). }
   status_$cbuf_invalid_block_size = 16#001D0001;
                               { invalid block size requested }
   status_$cbuf_invalid_block_size_fail = -16#7FE2FFFF;

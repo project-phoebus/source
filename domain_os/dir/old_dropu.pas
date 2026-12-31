@@ -4,8 +4,8 @@
   Image addresses:
     sau2  0x00E56A9A  DIR_$OLD_DROPU
 
-  - name_$old_delete_entryu with the rights check and the no-lock flag
-    off and the link flag on, as DIR_$DROPU passes its own on.
+  - name_$old_delete_entryu with the no-lock flag off and the link flag
+    on, as DIR_$DROPU passes its own on.
 
   Status stored:
     name_$old_delete_entryu's status: always

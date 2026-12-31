@@ -10,7 +10,7 @@
   - Under the PMAP lock the source page is mapped at the AST_$COPY_BUFF
     window and the destination page at the AST_$ZERO_BUFF window, the
     bytes copied (OS_$DATA_COPY) and both pages unmapped.
-  - Neither window is checked for overrun.
+
   - With the large VM layout MMU_$REMOVE takes the virtual address.
 
   Status stored: none.

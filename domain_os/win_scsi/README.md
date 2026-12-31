@@ -68,5 +68,5 @@ All fifteen are compiled code.
   are declared here, not in `../mmu/mmu.ins.pas`.
 - WIN_SCSI_$CINIT's second RESERVE (after a unit attention) passes the
   unit's buffer where the first passes none; the length is 0 both times.
-- The 16#00880037 crash status (a fixed disk without the format device
-  and rigid geometry pages) has no text in the SR10.2 status database.
+- The status 16#00880037 (win_scsi_no_geometry) has no text in the SR10.2
+  status database.

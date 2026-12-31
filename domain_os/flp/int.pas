@@ -9,9 +9,8 @@
   - The first three result bytes go into FLP_$SREGS; SENSE INTERRUPT
     STATUS is written when the controller wants a command before any
     byte came.
-  - The AT bus form pauses before each byte and crashes the system when
-    the controller is not ready within flp_int_polls polls; the disk
-    change line marks the drive's disk changed too.
+  - The AT bus form pauses before each byte; the disk change line marks
+    the drive's disk changed too.
   - The result is always true.
 
   Status stored: none.

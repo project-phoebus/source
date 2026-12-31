@@ -13,14 +13,13 @@
     with the partner, eight segments to a 1 KB page, cached in three
     slots.  A hit is stamped (and marked dirty if asked) and returned.
   - A miss takes the least recent slot: a dirty one is written back
-    (NETWORK_$WRITE; a failure crashes the system), a clean one claimed
-    and, unless flag, fetched (AST_$FETCH_PMAP_PAGE).
+    (NETWORK_$WRITE), a clean one claimed and, unless flag, fetched
+    (AST_$FETCH_PMAP_PAGE).
   - Waits drop the lock.
-  - The fetch's status is passed by value; the page request's other
-    bytes are not set.
+
 
   Status stored:
-    status_$ok: always (the fetch's status is lost)
+    status_$ok: always
 }
 
 function area_$rpmap_get(in entry: area_$entry_t; seg_idx: pinteger;

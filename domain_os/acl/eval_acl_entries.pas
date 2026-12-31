@@ -10,8 +10,7 @@
   - Else nine passes, the caller's group and each project, over the
     record's group and the group entries, their rights or-ed; else the
     organization, then the world rights.
-  - Phase 3 scans from where the last phase-2 scan left off, not from
-    max_index; the two agree whenever phase 3 runs.
+
 
   Status stored: none.
 }

@@ -31,7 +31,7 @@
     +0x08C  audit_$buffer_size       4    MST_$MAPS's map_info
     +0x090  audit_$write_ptr         4
 
-    +0x094  audit_$bytes_remaining   4    compared signed
+    +0x094  audit_$bytes_remaining   4
     +0x098  audit_$file_offset       4
     +0x09C  audit_$dirty             1    boolean
     +0x09D  (3 bytes: the next longword's alignment)

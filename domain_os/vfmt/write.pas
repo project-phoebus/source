@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E6AFE2  VFMT_$WRITE
 
-  - VFMT_$MAIN into a 200-byte buffer, then TERM_$WRITE to terminal
-    line 1, at most 100 characters a call, its status not looked at.
+  - VFMT_$MAIN into a 200-byte buffer, then TERM_$WRITE to terminal line 1, at
+    most 100 characters a call.
   - Reached through the hand-written VFMT_$WRITEN thunk.
 
   Status stored: none.

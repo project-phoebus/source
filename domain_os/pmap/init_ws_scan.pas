@@ -9,7 +9,7 @@
 
   - index is the process's number, ws_param its working-set list.
   - List 5, the wired list, gets no scan timer.
-  - The timer queue's statuses are ignored.
+
 
   Status stored: none.
 }

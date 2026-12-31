@@ -6,8 +6,7 @@
   - A 40-byte reply hands back its map; a 12-byte one is one segment's
     bits, or-ed in, and the next segment is asked for until its offset
     passes end_offset.
-  - A reply of another length sends the same request again; of a 40-byte
-    reply's map only the first longword is handed back.
+
 
   Status stored:
     rem_file_$send_request's status: always

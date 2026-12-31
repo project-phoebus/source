@@ -35,7 +35,7 @@ route/'s.  None is hand assembly.  No routine nests another.
 Probe modules (one store, `addr` or `sizeof` per field) put every field
 of the records the module defines at the offset the image addresses:
 asknode_$info_reply_t (all its variants, size 0x40A, request 16#31's
-LOG_ buffer being the largest; the callers pass 0x200), asknode_$param_t
+LOG_ buffer being the largest), asknode_$param_t
 (size 0x10, its views), asknode_$template_t (0x1E), the block (the
 version word at +0x1E, 0x20 bytes), asknode_$server_ctx_t (0x22) and
 asknode_$server_args_t (0x14), SERVER's request (0x18) and reply

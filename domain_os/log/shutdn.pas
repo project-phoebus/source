@@ -8,7 +8,7 @@
     sau8  0x03C184FC  LOG_$SHUTDN
 
   - An open log gets a shutdown entry, loses LOG_$LOGFILE_PTR, and is
-    unwired, unmapped and unlocked, the statuses not looked at.
+    unwired, unmapped and unlocked.
   - The low-memory copy's magic is cleared, so the next LOG_$INIT does
     not add it again.
 

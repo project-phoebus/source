@@ -10,7 +10,7 @@
 
   - A change of the current unit is counted; TPAD is told the unit and
     the position.
-  - On success the status is not written.
+
 
   Status stored:
     smd_$illegal_unit: the unit is not valid

@@ -17,8 +17,7 @@
     uses source routing.
   - Turning source routing on clears the route cache and takes the
     largest frame back to 2066 bytes; turning it off takes it to 4504.
-  - The address, largest-frame and routing requests store no status.
-  - The channel is checked only for the range requests.
+
 
   Status stored:
     status_$ok: the request was done

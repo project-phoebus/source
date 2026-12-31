@@ -73,8 +73,8 @@ nested, none hand assembly.
     data_len are pinteger (unsigned compares and zero-extensions in the
     body), and timeout_out is `out pinteger` (its readers widen it with
     zeros).  (Review:) dest_node and src_node are linteger: the body
-    merges them unmasked into the packed node fields, the form for a
-    type without negative values (dpc masks an integer32 there).
+    merges them into the packed node fields (the node value fits), the
+    form for a type without negative values.
   - pkt_$bytes_t and its pointer, pkt_$net_addr_t, pkt_$internet_hdr_t
     (the reply header) and its pointer, pkt_$sar_result_t,
     pkt_$missing_entry_t, the externs PKT_$MISSING_NODE and
@@ -114,8 +114,7 @@ Form and names:
 - PKT_$BRK_INTERNET_HDR has no room in its 4-byte frame for a template
   offset local (the expression is formed once and kept in a register).
 - 16#00110005 is named status_$network_receive_process_failed_to_start;
-  stcode.db.10.2's text is "no available socket", and PKT_$SAR_INTERNET
-  crashes with it when it cannot get a socket.
+  stcode.db.10.2's text is "no available socket".
 - The word below the callers' pushes is the alignment pad, not a
   function-result slot.
 - The block is, in the image, the module's variables and two defined

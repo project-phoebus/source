@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E418B0  debug_unlink_from_list (module-local)
 
-  - The debugger's singly linked target list is walked for the process;
-    one missing from it crashes the system (proc2_$uid_not_found).
+  - The debugger's singly linked target list is walked for the process.
 
   Status stored: none.
 }

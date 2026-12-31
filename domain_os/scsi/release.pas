@@ -8,8 +8,7 @@
     device's I/O map region is freed, its wired pages unwired, its
     record freed and the counts of devices set up lowered; the last
     unwires the module's code and data.
-  - The device's number is read from the record before the handle's
-    status is tested.
+
 
   Status stored:
     scsi_get_tinfo's status: in either case

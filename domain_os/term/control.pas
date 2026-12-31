@@ -11,8 +11,7 @@
     keyboard mode, or the serial parameters (SIO_$K_SET_PARAM,
     SIO_$K_TIMED_BREAK); the status is converted at the end.
   - Options 7 (a bad line), 18, 19 and 20 (an unknown value) return
-    without the conversion.  The serial parameter block is never
-    cleared: only the fields the mask names are read.
+    without the conversion.
 
   Status stored:
     the setter's status, converted: a known option

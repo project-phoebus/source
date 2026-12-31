@@ -5,9 +5,9 @@
     sau2  0x00E4AC2C  REM_NAME_$DIR_READU
 
   - Reads from the continuation's index until max_entries are filled;
-    the end of a replicated root ends the read with success.
+    the end of a replicated root ends the read.
   - A failure on the very first read locates a server (LOCATE_SERVER)
-    and tries again; any later failure ends the read with success.  The
+    and tries again; a later failure stops the read.  The
     continuation is cleared whenever the read ends early.
 
   Status stored:

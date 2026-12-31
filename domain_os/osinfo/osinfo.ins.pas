@@ -39,7 +39,7 @@ type
   osinfo_$mmap_flags_t = set of osinfo_$mmap_flag_t;
 
   { The paging counters, 0x42 bytes: OSINFO_$GET_MMAP stores fifteen
-    longwords and a word through the slot; +0x28 is not written. }
+    longwords and a word through the slot. }
   osinfo_$paging_counters_t = record
     pur_l_cnt: integer32;                 { 0x00 }
     pur_r_cnt: integer32;                 { 0x04 }

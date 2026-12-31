@@ -3,10 +3,9 @@
   Image addresses:
     sau5  0x00E0AA94  VME_$DEFINE_INT
 
-  - With a handler and an id below 8, the handler and its argument go
-    into the id's entry of VME_$INT_VEC; otherwise the entry's handler
-    becomes VME_$UNDEF_INT and the argument is left.
-  - An id of 8 or more takes the `else' arm.
+  - A caller gives an id of 0..7.  With a handler, the handler and its
+    argument go into the id's entry of VME_$INT_VEC; with nil the
+    entry's handler becomes VME_$UNDEF_INT.
 
   Status stored: none.
 }

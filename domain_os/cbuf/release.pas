@@ -7,7 +7,7 @@
   - The read end moves past the block at IPL 7, to the buffer's start
     when a zero length word follows.  A waiting writer is woken: at IPL
     0 by EC_$ADVANCE, at interrupt level by ADVANCE with interrupts
-    disabled, and the routine returns with them disabled.
+    disabled.
 
   Status stored: none.
 }

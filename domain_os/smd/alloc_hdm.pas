@@ -11,13 +11,12 @@
   - First fit: the block is removed, or shortened from its start.
   - pos by the display type: a portrait display's hidden memory is the
     columns from 800, a landscape's the 224 lines from 800, tiled 224
-    columns at a time; another type leaves pos as it was.
+    columns at a time.
   - The color displays have their own (`color_board', `gpu_driver',
     base/config.ins.pas).
   - With `display_devices' a 1280x1024 display's hidden memory is the
     columns from 1280, 224 columns for each 1024 lines; the other
-    device types' the 224 lines from 800, as a landscape display's; any
-    other type crashes the system.
+    device types' the 224 lines from 800, as a landscape display's.
 
   Status stored:
     status_$ok: the space was allocated

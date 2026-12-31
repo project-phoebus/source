@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E48BF8  ACL_$SET_DEF_ACL_CHECK
 
-  - A nil ACL is accepted at once, the status not written.
+  - A nil ACL is accepted at once.
   - Otherwise, with the privilege raised, in the ACL exclusion region and
     under ml_$acl_lock, acl_$image_internal renders the ACL; it is
     accepted when its type UID is the caller's.

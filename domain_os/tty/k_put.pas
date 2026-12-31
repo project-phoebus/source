@@ -10,9 +10,7 @@
   - The characters go to tty_$i_put_output, at most 64 at a time; while
     the output is busy an unconditional put waits for it, with the lock
     released, or for a quit.
-  - A conditional put on busy output sets status_$tty_would_block and
-    goes round again with the lock held; the status stays when all is
-    written.
+  - A conditional put on busy output sets status_$tty_would_block.
 
   Status stored:
     tty_$i_get_desc's status: all was written, or the line has no

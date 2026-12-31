@@ -15,9 +15,7 @@
     when a port leaves it, the stop entry when it enters it; a failure
     restores the old status.
   - The routing process is started for the second routing port of its
-    kind (route_$init_routing, which crashes the system on a failure).
-  - route_$close_port tests ROUTE_$SERVICE's old_status, which the close
-    path does not write.
+    kind (route_$init_routing).
 
   Status stored:
     status_$ok: the request was done
@@ -184,8 +182,7 @@ var
       return;
     end;
 
-    { old_status is the parent's, which the close operation's path has
-      not written }
+
     port := addr(route_$port[port_index]);
     if old_status in [3, 5] then
       route_$decrement_port(true, port_index, false);

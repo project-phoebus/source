@@ -7,9 +7,8 @@
     sau5  0x00E75700  mt_$shutdown
     sau6  0x7807C3C8  mt_$shutdown
 
-  - The controller is stopped only when its PBU device is enabled
-    (PBU_$DISABLE_DEVICE's status ignored), and the pages unwired only
-    when wired; the list's count is left as it is.
+  - The controller is stopped only when its PBU device is enabled, and the
+    pages unwired only when wired.
 
   Status stored: none.
 }

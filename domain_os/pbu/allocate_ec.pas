@@ -9,8 +9,7 @@
 
   - Under the exclusion lock a level-1 eventcount (EC2_$ALLOCATE_EC1),
     whose record goes at the head of the unit's stack area's list with
-    the unit as its owner.  The result is its EC2 handle, unset when
-    PBU_$GET_PTR fails.
+    the unit as its owner.  The result is its EC2 handle.
 
   Status stored:
     ec2_$allocate_ec1's status: the eventcount was allocated, or not

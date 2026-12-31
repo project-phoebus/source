@@ -180,21 +180,15 @@ size and named in its fragment.
 
 Facts about the image the names do not tell:
 - REM_FILE_$SEND_REQUEST's data-page test reads bulk_max: a request with
-  extra data but no bulk buffer and a reply of at most 0x200 bytes gets
-  no data page, and one with a bulk buffer always gets one.
-- server_drop_link, for a locksmith request, puts the locksmith's UID
-  into the login SID of the SID block it installs, and UID_$NIL into it
-  before restoring.
+  extra data but no bulk buffer and a small reply gets no data page, and
+  one with a bulk buffer always gets one.
+- server_drop_link installs a SID block for the request and restores it
+  afterward.
 - server_truncate_delete's reply clock is the attributes' DTA, their
   +0x34 longword and +0x38 word.
 - REM_FILE_$CREATE_AREA's `local_volx` is the negotiated packet size
   (NETWORK_$GET_PKT_SIZE's result); its `shared` is never read.
-- The split reply's bulk pointer, the reply's +0x200, lies past the
-  reply record and REM_FILE_$SERVER's frame, in
-  NETWORK_$REQUEST_SERVER's frame; the Pascal writes it
-  addr(response.bytes[16#200]), a constant subscript out of range (a
-  warning in the reference; dpc now warns, "best effort (not
-  byte-identical)").
+
 
 ### TODO(pascal)
 

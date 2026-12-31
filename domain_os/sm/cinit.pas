@@ -9,7 +9,7 @@
   - When the PBU is present and the controller answers the probe, the
     controller's PBU interrupt is acquired, its PBU space allocated and
     the driver registered with DISK_$REGISTER (device type 4).
-  - A failure of PBU_$GET_PTR or PBU_$ALLOC crashes the system.
+
   - Without the controller the command block's 336 bytes are cleared.
 
   Returns:

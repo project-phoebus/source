@@ -13,7 +13,7 @@ const
     DISK_$WRITE_PROTECT's test returns it. }
   status_$disk_write_protected = 16#00080007;
 
-  { The disk manager's codes DMA_$CHECK returns or crashes with
+  { The disk manager's codes DMA_$CHECK returns
     (stcode.db.10.2: "disk equipment check", "floppy is not 2-sided",
     "bus error occurred during disk DMA transfer", "unknown status
     returned by hardware", "dma not at end of range"; dma/check.pas).
@@ -75,12 +75,12 @@ const
       disk_$io_error;
     - 16#0008001C "read after write failed", 16#0008001F "software
       detected checksum error", 16#00080020 "checksum error in read
-      after write": DISK_IO, each crashing the system;
+      after write": DISK_IO;
     - 16#0008002A "illegal request for device": DISK_$FORMAT;
     - 16#0008002D "disk striping not yet supported on this device":
       disk_$map_request;
     - 16#0008002E "queued drivers not yet supported on this disk":
-      DISK_$ADD_QUE's crash status;
+      DISK_$ADD_QUE;
     - 16#0008002F, 16#00080030, 16#00080031, the "completed successfully
       after retry / crc correction / device recovery" codes, which
       DISK_IO, DISK_$WRITE_MULTI and DISK_$READ_MULTI turn into
@@ -895,8 +895,7 @@ procedure disk_$lvuid_to_volx(lv_uid: uid_$t; out vol_idx: integer;
   (DISK_$READ), 1 a write (DISK_$WRITE, DISK_$AS_WRITE), 2 a read
   without the block-header check (DISK_$AS_READ, DISK_$DIAG_IO's read,
   the read-after-write verification), 3 a raw write (DISK_$DIAG_IO's), 4
-  the manufacturer's bad-spot read (DISK_$READ_MFG_BADSPOTS; no header
-  check either).
+  the manufacturer's bad-spot read (DISK_$READ_MFG_BADSPOTS).
 
   A queue block's operation (disk_$io_req_t's owner_op.op, bits 3..0 of
   +0x1F, which DISK_$DO_IO's drivers dispatch on): 1, 2 and 9 the codes

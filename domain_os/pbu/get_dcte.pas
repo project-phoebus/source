@@ -8,10 +8,7 @@
     sau8  0x03C61856  PBU_$GET_DCTE
 
   - The DCTE's first max bytes, at most its 0x54, go to buf, and len is
-    their number.  No ownership check: any process may read any unit's
-    DCTE.
-  - The unit's `< 0' test on the unsigned word takes 16#8000 and up as
-    negative.
+    their number.
 
   Status stored:
     status_$ok: the DCTE was copied

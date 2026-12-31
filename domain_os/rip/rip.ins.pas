@@ -50,8 +50,8 @@ type
   { The 6 bytes of a next hop's host as RIP reads them: the high word,
     then a 20-bit node in the low bits of the longword at 2 (the field's
     unit).  RIP_$TABLE merges a longword into the node in place (a
-    packed field's store, the value masked) and reads it; RIP_$UPDATE
-    merges its node unmasked; rip_$compare_source reads two (a "no
+    packed field's store) and reads it; RIP_$UPDATE
+    merges its node (it fits in 20 bits); rip_$compare_source reads two (a "no
     shift" read).  The names are those of rip_$dest_addr_t's fields
     (below), which are the same bits at the same offsets. }
   rip_$host_bits_t = packed record
@@ -89,12 +89,10 @@ type
   { The destination RIP_$FIND_NEXTHOP is asked about, 12 bytes (network,
     host_hi, host_lo at 6, socket).  The PKT
     routines build it in their frames, the network with a longword store
-    and only the low 20 bits of host_lo, merged unmasked into the
-    longword at 6 (PKT_$BLD_INTERNET_HDR, PKT_$LIKELY_TO_ANSWER): a
-    packed record's 20-bit field, its unit the longword at 6, so the record
-    is packed; host_lo's high 12 bits and host_hi are not written (stale
-    stack bytes).  RIP_$FIND_NEXTHOP reads the network and copies the first
-    10 bytes.  host_node names the 20 bits of the node id. }
+    and only the low 20 bits of host_lo, written into the
+    longword at 6 (PKT_$BLD_INTERNET_HDR, PKT_$LIKELY_TO_ANSWER): a packed
+    record's 20-bit field, its unit the longword at 6, so the record is
+    packed.  host_node names the 20 bits of the node id. }
   rip_$dest_addr_t = packed record
     network: integer32;                   { 0x00 }
     host_hi: pinteger;                    { 0x04 }
@@ -170,8 +168,8 @@ type
     port's type and socket, the words ROUTE_$FIND_PORT takes, the socket
     widened by its sign and both copied from the port record
     (route/route.ins.pas's port_type and socket, integer); the hop count
-    and the state, words whose low bytes go into the route's byte and
-    bits unmasked: non-negative, pinteger. }
+    and the state, words whose low bytes go into the route's byte:
+    non-negative, pinteger. }
   rip_$table_d_buf_t = record
     expiration: integer32;                { 0x00 }
     dest_network: integer32;              { 0x04 }

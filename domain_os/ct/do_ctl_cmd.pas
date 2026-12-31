@@ -14,7 +14,7 @@
     while it times out); ct_xfer_count counts the commands given.
   - When the adapter shows an exception instead of ready, a read status
     command is given first, then the command again.
-  - The result is 0: a failure is not passed on.
+  - The result is 0.
 
   Status stored: none.
 }
@@ -130,8 +130,7 @@ end;
     command block instead: one is taken (WIN6_$GET_IOPBS, tried again
     every 8 ticks, 21 times in all), filled with the operation
     ct6_map_cmd gives and the count, and started through the tape's
-    start mailbox once the controller has taken the last start (a
-    crash after 20 ticks).
+    start mailbox once the controller has taken the last start.
 
   Returns:
     0: the command was started

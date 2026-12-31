@@ -11,8 +11,7 @@
   - Each request flag runs one block, in order: set_params, find_page,
     get_pid, get_global, get_counters, get_ws_list (up to 64), and
     get_ws_info.
-  - set_params: five working set operations, for the ASID in info or the
-    current process's.
+  - set_params: five working set operations.
   - find_page finds the next page of an ASID's working set (1..69), an
     unwired page's object UID handed back; a start above MMAP_$HPPN
     gives -1.  Both a bad ASID and such a start leave the routine.

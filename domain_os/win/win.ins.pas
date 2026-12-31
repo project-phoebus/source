@@ -14,13 +14,13 @@ const
   { The statuses only this driver returns (the texts of the status-code
     database, stcode.db.10.2): 16#80015 "disk seek error" (SEEK returns
     it, WIN_$DO_IO tests for it), 16#80022 "disk driver logic error"
-    (WIN_$CHECK_DISK_STATUS passes it to CRASH_SYSTEM), 16#80023 "unknown
+    (WIN_$CHECK_DISK_STATUS), 16#80023 "unknown
     error status from drive" (win_$sense_general_status), 16#80024
     "unrecognized drive id" (DISK_INIT). }
   status_$disk_seek_error = 16#00080015;
   { status_$disk_driver_logic_error (16#00080022) is declared in
     disk/disk.ins.pas, which win.pas includes before this file (DISK_'s
-    third unit, whose DISK_$DISMOUNT crashes with it, uses it too). }
+    third unit, uses it too). }
   status_$unknown_error_status_from_drive = 16#00080023;
   status_$unrecognized_drive_id = 16#00080024;
 
@@ -1360,8 +1360,7 @@ var
     byte is cleared, and the whole is stored from the routine's local, a
     2-byte record assignment; the local is passed whole by value to
     win_$sense_general_status, which reads the first byte from the high
-    half of its slot.  The second byte is never named (its contents are
-    the local's uninitialized byte). }
+    half of its slot. }
   win_$attn_t = record
     gen: win_$byte_t;                     { 0x00 }
     b1: win_$byte_t;                      { 0x01 }

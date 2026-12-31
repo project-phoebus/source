@@ -6,7 +6,7 @@
     sau6  0x780723E8  TPAD_$SET_MODE
     sau7  0x3C47CD58  TPAD_$SET_MODE
 
-  - TPAD_$SET_UNIT_MODE for the current unit; its status is ignored.
+  - TPAD_$SET_UNIT_MODE for the current unit.
 
   Status stored: none.
 }

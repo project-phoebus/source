@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E70D1E  AUDIT_$SHUTDOWN
 
-  - The logging is stopped and its status ignored.
+  - The logging is stopped.
 
   Status stored: none.
 }

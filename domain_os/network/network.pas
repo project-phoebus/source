@@ -289,7 +289,7 @@ type
     RING_INFO 2; the server receives into a buffer of the same size
     (0x48 bytes).  AST_GET_INFO stores op 6; the UID (+0x02); the
     caller's flags word (+0x0A); the version 8 (+0x0C); the whole
-    location record (+0x12); the four bytes at +0x0E are never written.
+    location record (+0x12).
     RING_INFO stores op 16#0E only.  flags a word, as the client stores
     it; op for `type'; the rest by offset. }
   network_$ps_rqst_t = record
@@ -329,7 +329,7 @@ type
 
   { The message NETWORK_$REPORT_FAILURE sends, 0x18 bytes (its length,
     the template length's high word): the type 16#3000E, and the failure
-    type; the 16 bytes after them are never written.  Not known: whether
+    type.  Not known: whether
     kind is one longword or two words, 3 and 16#0E, stored at once
     (NETWORK_$READ_AHEAD's op and version are). }
   network_$failure_msg_t = record

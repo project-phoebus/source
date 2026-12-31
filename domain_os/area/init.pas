@@ -12,7 +12,7 @@
     and the overflow pool are emptied, and the diskless partner's node
     recorded.
   - On a diskless node the three RPMAP pages are wired and mapped at
-    AREA_$RPMAP_CACHE (a failure crashes the system).
+    AREA_$RPMAP_CACHE.
 
   Status stored: none.
 }

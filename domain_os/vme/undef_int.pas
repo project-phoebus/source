@@ -1,10 +1,10 @@
-{ VME_$UNDEF_INT - the handler of a VME vector with none defined: crash.
+{ VME_$UNDEF_INT - the handler of a VME vector with none defined.
 
   Image addresses:
     sau5  0x00E0AA7C  VME_$UNDEF_INT
     sau6  0x7800B66C  VME_$UNDEF_INT
 
-  - The system is crashed with status_$vme_undefined_interrupt; the
+  - crash_system is called with status_$vme_undefined_interrupt; the
     result false (not handled) is never reached.  Every entry of
     VME_$INT_VEC and VME_$USER_VEC starts with it.
 

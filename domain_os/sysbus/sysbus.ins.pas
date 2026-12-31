@@ -9,9 +9,9 @@
 const
   { The System Bus Manager's statuses; the SR10.2 status-code database:
     "OS / System Bus Manager", "(3e0001) undefined interrupt" and
-    "(3e0002) unknown interrupt ID".  SYSBUS_$UNDEF_INT crashes with the
+    "(3e0002) unknown interrupt ID".  SYSBUS_$UNDEF_INT has the
     first; SYSBUS_$DEFINE_INT and, with `sysbus_int_vec', the routines
-    that take a vector number with the second. }
+    that take a vector number the second. }
   status_$sysbus_undefined_interrupt = 16#003E0001;
   status_$sysbus_unknown_interrupt_id = 16#003E0002;
 

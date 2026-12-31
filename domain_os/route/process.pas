@@ -9,8 +9,7 @@
   - A packet on the socket is counted by queue depth, its hop count
     raised and checked, and forwarded by RIP's next hop: into a user
     port's socket, through MAC_OS, or through NET_IO.
-  - Buffers not passed on are returned.  An empty socket crashes the
-    system.
+  - Buffers not passed on are returned.
   - The control eventcount stops the router: the socket closed, the
     routing area unwired when no user port is open, the process unbound.
 

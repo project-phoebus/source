@@ -8,7 +8,7 @@
 
   Status stored:
     status_$ok: the log was not open
-    file_$priv_unlock's status: each step's status overwrites the last
+    file_$priv_unlock's status: the log was open
 }
 
 procedure audit_$close_log(out status: status_$t); internal;

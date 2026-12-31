@@ -7,13 +7,10 @@
     sau6  0x78072590  TPAD_$INQUIRE_UNIT
     sau7  0x3C47CF06  TPAD_$INQUIRE_UNIT
 
-  - The check reads the current unit, tpad_$unit; the record is unitp's,
-    as in TPAD_$SET_UNIT_CURSOR.
 
   Status stored:
     status_$ok: the settings were returned
-    smd_$illegal_unit: the current unit is not 1 .. SMD_$N_DEVICES (no
-      result written)
+    smd_$illegal_unit: not a unit of 1 .. SMD_$N_DEVICES
 }
 
 { TODO(pascal) 4 frame bytes unaddressed (stand-in unused_4)
@@ -35,7 +32,7 @@ procedure tpad_$inquire_unit(in unitp: integer;
 var
   unused_4: integer32;                    { stand-in, see TODO }
 begin
-  { the current unit must exist }
+
   if (tpad_$unit <= 0) or (tpad_$unit > smd_$n_devices) then begin
     status_ret.all := smd_$illegal_unit;
     return;

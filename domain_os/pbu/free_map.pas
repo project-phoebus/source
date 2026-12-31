@@ -7,8 +7,8 @@
     sau7  0x3C469878  PBU_$FREE_MAP
     sau8  0x03C61848  PBU_$FREE_MAP
 
-  - Undoes PBU2_$ALLOCATE_MAP: IO_$FREE_MAP (a failure crashes the
-    system), and the space's I/O map entries cleared.
+  - Undoes PBU2_$ALLOCATE_MAP: IO_$FREE_MAP, and the space's I/O map
+    entries cleared.
   - With the DMA through the I/O map space (`pbu_dma_iomap') an AT bus
     unit's eight channel records then have their byte at +0x0A cleared
     (cleared_10).

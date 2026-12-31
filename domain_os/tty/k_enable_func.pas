@@ -4,8 +4,7 @@
   Image addresses:
     sau2  0x00E675AE  TTY_$K_ENABLE_FUNC
 
-  - The slot is not checked: the set operation takes it modulo 32.
-    Unless the line is raw the default functions are bound again.
+  - Unless the line is raw the default functions are bound again.
 
   Status stored:
     tty_$i_get_desc's status: the line has a descriptor, or not

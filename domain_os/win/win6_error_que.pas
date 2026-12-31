@@ -17,8 +17,7 @@
     WIN6_$FIX_ECCC), the blocks given back and the process's I/O
     eventcount advanced.
   - The time-out call (is_timeout, or no failed request) clears the
-    drive's interrupt watch, after CRASH_SYSTEM with the time-out status
-    when no completion came in the last 80 ticks.
+    drive's interrupt watch.
   - send_cmd starts a drive command block (40 ticks for a free one);
     ecc_fix flips the ECC pattern's three bytes in the block header or
     the data page; return_iopbs gives the chain's blocks back.

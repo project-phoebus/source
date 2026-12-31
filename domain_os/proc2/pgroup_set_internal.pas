@@ -4,8 +4,8 @@
     sau2  0x00E41E86  pgroup_set_internal (module-local)
 
   - A zero group id drops the process's group.  Otherwise an existing
-    group gains a reference, or a free slot is set up (none crashes the
-    system); the old group loses its reference.
+    group gains a reference, or a free slot is set up; the old
+    group loses its reference.
   - Leader counts follow the parent and children in the same session;
     the process's group index becomes the new slot's.
 

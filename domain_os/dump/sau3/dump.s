@@ -19,9 +19,8 @@
  *   - DUMP (0xE00400) is two `nop's into dump_start_2: both entries run
  *     with d7 = 2;
  *   - after the network request (op 0) it sets the frame's byte +0x24
- *     (`st', after a `btst #6' of the reply's flag byte whose result
- *     nothing reads), and dumps only when bit 7 of that byte is set: else
- *     it goes straight to "Done";
+ *     (`st'), and dumps only when bit 7 of the reply's flag byte is set:
+ *     else it goes straight to "Done";
  *   - no type-1 device limit (0x4D0 pages) and no type-1 tests in
  *     dump_finish and dump_xfer: every transfer waits for a reply;
  *   - the first 0x200 bytes of the page-table pages are every other word

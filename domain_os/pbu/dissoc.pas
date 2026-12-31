@@ -8,12 +8,10 @@
     sau7  0x3C469724  PBU_$DISSOC
     sau8  0x03C6173E  PBU_$DISSOC
 
-  - Undoes PBU2_$ASSOC: the memory's I/O map space is freed (a failure
-    crashes the system) and its pages' MMU entries removed.
+  - Undoes PBU2_$ASSOC: the memory's I/O map space is freed and
+    its pages' MMU entries removed.
   - The page wraps from 16#400 to 16#E00 on a bus other than the VME
-    bus, where PBU2_$ASSOC tests for the Multibus: the same on the
-    SAU5, whose units are on those two buses.  Without the VME bus
-    (`vme_bus') the wrap does not test the bus.
+    bus, and without the VME bus (`vme_bus') on every bus.
 
   Status stored:
     status_$ok: the memory was unmapped

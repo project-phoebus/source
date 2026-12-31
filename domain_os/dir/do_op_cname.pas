@@ -7,7 +7,7 @@
   - As super-user, the directory opened for writing (mode 2, rights 2).
   - A soft link's text is copied under DIR_$LINK_BUF_MUTEX into the
     module's link buffer, the mutex released after the add.
-  - An entry of another kind crashes the system.
+
 
   Status stored:
     dir_$remove_entry's status: the new name was added

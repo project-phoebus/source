@@ -39,7 +39,7 @@ this subsystem.
 |---------|----------|
 | MEM_$INIT | `init.pas` (SAU9 and SAU8, under `mem_ccr_board_size` and `mem_board_jumpers`) |
 | MEM_$ECCC_LOG | `eccc_log.pas` (SAU4, `ecc_memory`; a `goto` to the controller's write after the board loop) |
-| MEM_$ECCC6_LOG | `eccc6_log.pas` (SAU6, `ecc6_memory`; a boolean function, its result ignored by the ECC trap) |
+| MEM_$ECCC6_LOG | `eccc6_log.pas` (SAU6, `ecc6_memory`; a boolean function) |
 | MEM_$PARITY_LOG | `parity_log.pas` (two `for` loops, `exit` and `return`; no nested or module-local routine) |
 | (data) | the define statement of `mem.pas` |
 

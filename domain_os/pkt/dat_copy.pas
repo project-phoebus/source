@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E12834  PKT_$DAT_COPY
 
-  - Each 1024 bytes' page is mapped (a failure crashes the system),
-    copied out and unmapped.
+  - Each 1024 bytes' page is mapped, copied out and unmapped.
 
   Status stored: none.
 }

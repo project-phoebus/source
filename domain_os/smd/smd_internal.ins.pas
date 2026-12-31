@@ -858,9 +858,7 @@ procedure disp_lites(pattern: pinteger; y_pos: pinteger);
   boolean byte.  Its callers push two addresses and test D0's byte
   (SHOW_CURSOR, with a constant cell 1; SMD_$ACQ_DISPLAY).  So the
   default convention, both by address, a boolean result.  The second
-  argument is `in': SHOW_CURSOR passes a constant of the code.  The body
-  also clears the word 0x24 bytes past the second argument when it moves
-  the state from 3 to 4 (lock_display.s). }
+  argument is `in': SHOW_CURSOR passes a constant of the code. }
 function smd_$lock_display(in hw: smd_display_hw_t;
                            in lock_data: integer): boolean; extern;
 
@@ -870,9 +868,9 @@ function smd_$lock_display(in hw: smd_display_hw_t;
   the display memory's base and the register block by value.
   SHOW_CURSOR pushes the unit's ctrl_regs and display_base values, the
   true cell, the record, its limits, the block's cursor position and
-  number; smd_$cursor_op pushes the same shape from its own slots and
-  ignores D0.  Two longwords by value need `val_param' (ref 5.2, Table
-  5-1); under it a 4-byte `in' goes by value, so the 4-byte position
+  number; smd_$cursor_op pushes the same shape from its own slots.  Two
+  longwords by value need `val_param' (ref 5.2, Table 5-1); under it a
+  4-byte `in' goes by value, so the 4-byte position
   passed by address is `var', as is the word number passed by address
   (`var' takes the callers' variables and value slots); the flag, a
   constant cell at one caller, is `in univ' (passed by address under
@@ -1097,10 +1095,10 @@ type
   { A version-3 font's header, as far as the compiled code reads it (its
     version word at 0x00): the word at +0x42, the hidden display memory
     the font needs, which SMD_$LOAD_FONT passes to SMD_$ALLOC_HDM for a
-    version-3 font and SMD_$UNLOAD_FONT to SMD_$FREE_HDM, where a
-    version-1 font's raster_lines at +0x06 is passed (smd_$font_table_t
-    above).  The words between are not read by these routines (SMD_UTILS
-    reads the header's longwords at +0x28, +0x2C, +0x34 and +0x38: that
+    version-3 font; a version-1 font uses raster_lines at +0x06
+    (smd_$font_table_t above).  The words between are not read by these
+    routines (SMD_UTILS reads the header's longwords at +0x28, +0x2C,
+    +0x34 and +0x38: that
     module's fragments give them their fields). }
   smd_font_v3_t = packed record
     version: pinteger;                    { 0x00 }

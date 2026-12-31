@@ -60,8 +60,8 @@
 |   answer, and PBU_$INT_COM goes on.  D1 = 1..8 calls one of the
 |   table's routines with the argument count the byte table gives, the
 |   arguments copied from the user stack (each one below 0x00CC0000, the
-|   end of user space); D1 = 99 enters PBU_$INT_COM for the unit at
-|   +4 of the user stack on the interrupt stack.  A bad USP, a bad
+|   end of user space); D1 = 99 enters PBU_$INT_COM on the interrupt
+|   stack.  A bad USP, a bad
 |   argument or another code is a fault (FIM_$GENERATE with the status:
 |   "invalid usp at trap 6", "protection violation", "invalid trap 6
 |   code").

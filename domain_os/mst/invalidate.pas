@@ -18,8 +18,7 @@
     protect, with the region registers its protection, 6 or 7.
   - Partial pages are cleared (if zero_flag), whole ones invalidated
     through AREA_$INVALIDATE or AST_$INVALIDATE.
-  - A length of 1 fails; only the first MSTE fixes the object; the head
-    and tail clears run in opposite orders.
+
 
   Status stored:
     status_$ok: invalidated, or a zero length

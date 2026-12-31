@@ -15,9 +15,7 @@ const
   status_$vme_bus_error = 16#00270002;
 
   { "(80026) unrecognized interrupt from disktape controller" (OS /
-    disk manager): VME_$INT crashes with it when the disk and tape
-    controller's level interrupts and neither of the two status bits is
-    set. }
+    disk manager), for VME_$INT. }
   status_$unrecognized_disktape_interrupt = 16#00080026;
 
   { The interrupt vectors VME_$INIT installs, 28 and 29: the map's
@@ -54,8 +52,8 @@ type
   { A VME interrupt handler, the same shape as the Multibus's
     (mbus/mbus.ins.pas): called with the argument stored beside it (or,
     for some levels, the vector the bus delivered), one longword by
-    value; a boolean result, which VME_$INT does not read for these
-    vectors.  VME_$UNDEF_INT and VME_$USER_INT are such functions. }
+    value; a boolean result.  VME_$UNDEF_INT and
+    VME_$USER_INT are such functions. }
   vme_$handler_t = ^function(handler_arg: univ_ptr): boolean;
     options(val_param);
 
@@ -114,8 +112,8 @@ type
 
   { VME_$SAVE, the bus state VME_$SAVE_VME copies at a bus error, 0x18
     bytes: the clock's high half, then VME_CTL's words in the order of
-    their offsets (VME_$ERR_INT tests word_60's bit 14).  The last word
-    is not written.  Each field is named after its register.  With
+    their offsets (VME_$ERR_INT tests word_60's bit 14).  Each field
+    is named after its register.  With
     `vme_vectored_ints' 0x14 bytes, defined with VME_$SAVE_VME in
     vme/sau6/vme_asm.s: the clock's high half and the turbo boards'
     adapter's words at 0x00, 0x06, 0x08, 0x0A, 0x60, 0x70, 0x80, 0x90. }

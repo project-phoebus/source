@@ -276,8 +276,7 @@ Facts of the image's form:
   pointer, replaced with the entry's longword at +0x8C for a signal
   taken on the signal stack.
 - proc2_$signal_pgroup_internal passes ACL_$CHECK_FAULT_RIGHTS the
-  address of PROC1_$CURRENT where PROC2_$SIGNAL passes the sender's
-  entry's level-1 PID.
+  address of PROC1_$CURRENT.
 - PROC2_$GET_SIG_MASK copies the two blocked sets as one 8-byte record;
   PROC2_$SET_SIG_MASK copies 16#20 bytes of each record in.
 - PROC2_$WAIT clears its local result's flag_64 at entry as well as the

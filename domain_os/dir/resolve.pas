@@ -5,7 +5,7 @@
 
   - Operation-16#58 requests, round by round: each carries the current
     directory, the resolved UID and four position words, and a reply
-    marked "more" gives them back; rounds repeat while it says "loop".
+    marked "more" carries them to the next round.
   - The link count is cleared first.
 
   Status stored:

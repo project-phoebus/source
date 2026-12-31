@@ -6,7 +6,7 @@
   - disk_$pv_mount_internal does the work: flag 4 asks for the geometry,
     flag 1 picks mount type 0 (else 1).  The unit id it filled goes back,
     the label record under flag 2 and the geometry under flag 4.
-  - vol is not set when the mount fails before the dinit.
+
 
   Status stored:
     disk_$pv_mount_internal's status: the unit type is 0, 1 or 4

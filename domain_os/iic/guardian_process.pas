@@ -10,9 +10,7 @@
     send lock), and a received frame.
   - A received frame whose type falls in a range of an open channel goes
     to MAC_OS_$DEMUX; its buffers are given back when MAC_OS refuses it.
-    A frame no channel takes is not given back.
-  - The demultiplexing flag is set when the frame's header asks for it
-    and is not cleared otherwise.
+  - The demultiplexing flag is set when the frame's header asks for it.
 
   Status stored: none.
 }

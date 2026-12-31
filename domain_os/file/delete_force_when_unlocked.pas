@@ -5,7 +5,7 @@
     sau2  0x00E5FC64  FILE_$DELETE_FORCE_WHEN_UNLOCKED
 
   - file_$delete_int with the flags 3; the result is its boolean.
-  - The "force" entry passes the flags 3.
+
 
   Status stored:
     file_$delete_int's status: in either case

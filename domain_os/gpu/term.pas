@@ -11,7 +11,7 @@
     table, or holding it in diagnostic mode, waits until it holds it.
   - When the processor holds the process's pages, or in diagnostic mode,
     it is stopped, and reset on any failure; diagnostic mode is left.
-  - The statuses are ignored.
+
 
   Status stored: none.
 }

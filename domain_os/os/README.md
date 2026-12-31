@@ -291,9 +291,6 @@ assemble to its image's bytes.
 
 ## Open items
 
-The salvage path of OS_$INIT crashes when MMU_$NORMAL_MODE returns true,
-and goes on to ask when it is false; the Pascal follows the image (`if
-mmu_$normal_mode then crash_system(status)`).
 
 Names and form:
 - OS_$INIT's salvage retry stores the volume number it kept (the same

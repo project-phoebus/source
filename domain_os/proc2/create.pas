@@ -8,15 +8,12 @@
     level-1 stack and a process bound at PROC2_$STARTUP, linked under the
     caller; then, unlocked, the ACL, audit and naming state.
   - A failure after the ASID undoes it all.
-  - Back links are written without a zero test; the ALLOC_ASID failure
-    stores the local status; the fail-bit test compares the code word
-    with 16#19.
+
 
   Status stored:
     the last step's status: the process was created
     status_$proc2_table_full: no free slot
-    the local status: no ASID (MST_$ALLOC_ASID's status, fail bit set,
-      is stored first)
+    the local status: no ASID
     the failed step's status, its fail bit set unless its code is 16#19:
       a later step failed
 }

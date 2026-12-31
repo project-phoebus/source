@@ -15,7 +15,7 @@
     its device shut down.  The mount is audited.
   - The audit logs AUDIT_$ASSIGN_DISK_EU in every case; a member's
     num_parts is its place; the member's dinit gets addr_end.
-  - The result is the first slot's index, also on a failure; the finder
+  - The result is the first slot's index; the finder
     takes the last free slot.
 
   Status stored:

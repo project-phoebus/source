@@ -5,8 +5,7 @@
     sau9  0x3C47BD18  PROC2_$DELETE
 
   - Everything is released through proc2_$delete_cleanup and the
-    level-1 process unbound; an unbind that returns crashes the system,
-    again and again.
+    level-1 process unbound.
 
   Status stored: none.
 }

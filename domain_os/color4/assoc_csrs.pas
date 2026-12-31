@@ -12,8 +12,7 @@
     process's, another space) loses its special segment.
 
   Status stored:
-    MST_$MAP_SPECIAL's status: the segment was mapped, or could not be;
-      not stored when the registers were the process's already
+    MST_$MAP_SPECIAL's status: the segment was mapped, or could not be
 }
 
 procedure color4_$assoc_csrs(dcte: color4_$dcte_ptr_t; out va: univ_ptr;

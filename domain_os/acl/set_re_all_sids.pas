@@ -11,7 +11,7 @@
   - A changed original group SID is mirrored in the project list; a
     changed original block is stored as the saved SIDs too.  A change
     or a refusal is audited (AUDIT_$SET_SID_EU) when auditing is on.
-  - The project-list changes' statuses are overwritten with status_$ok.
+
 
   Status stored:
     status_$ok: the SIDs were set

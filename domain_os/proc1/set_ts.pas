@@ -7,7 +7,7 @@
     sau7  0x3C416710  PROC1_$SET_TS
 
   - The element expires timeslice ticks of the process's own CPU time
-    from now.  TIME_$Q_REENTER_ELEM's status is ignored.
+    from now.
 
   Status stored: none.
 }

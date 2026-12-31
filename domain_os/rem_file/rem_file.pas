@@ -300,9 +300,8 @@ type
       { CREATE_AREA (16#86), DELETE_AREA (16#88) and GROW_AREA (16#8A),
         0x1C bytes each: the size (CREATE's and GROW's), the caller id
         (CREATE's and DELETE's), the remote volume word (DELETE's and
-        GROW's) and the commit (CREATE's and GROW's); +0x04..+0x0B and
-        +0x16 never stored.  Named after the AREA callers' arguments the
-        headings carry, prefixed `area_'. }
+        GROW's) and the commit (CREATE's and GROW's).  Named after the
+        AREA callers' arguments the headings carry, prefixed `area_'. }
       19: (area_size: integer32;          { 0x0C }
            area_caller: integer32;        { 0x10 }
            area_volx: pinteger;           { 0x14 }
@@ -529,8 +528,8 @@ type
 
   { REM_FILE_$SERVER's NETLOG word pair, 4 bytes: the operation's log
     code in the first byte, the receive record's queue count in the next
-    four bits, merged unmasked, the requesting node in the low 20 bits,
-    merged unmasked, and the two words NETLOG_$LOG_IT takes by value. }
+    four bits, the requesting node in the low 20 bits, and the two words
+    NETLOG_$LOG_IT takes by value. }
   rem_file_$log_info_t = record
     case integer of
       1: (bits: packed record

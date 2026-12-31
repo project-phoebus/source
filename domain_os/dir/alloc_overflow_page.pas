@@ -4,9 +4,8 @@
   Image addresses:
     sau2  0x00E4E960  dir_$alloc_overflow_page (nested)
 
-  - The page after the last one in use (none in use crashes the system)
-    becomes add_entry's overflow_page, the directory grown to it if
-    need be (AST_$TRUNCATE).
+  - The page after the last one in use becomes add_entry's
+    overflow_page, the directory grown to it if need be (AST_$TRUNCATE).
   - The text goes in from the page's second byte; a failed purify
     invalidates the page.
   - Nested in dir_$add_entry, whose frame it reaches.

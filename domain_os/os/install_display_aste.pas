@@ -14,9 +14,7 @@
   - Without `pft_mmu' the frames go in as I/O pages, and the
     translations are purged at the end.
   - `pmmu_page_maps': each touched page's descriptor is not resident.
-  - Any failure crashes the system.
-  - The inner `exit' on the page count leaves only the inner loop; the
-    outer count runs on.
+
 
   Status stored: none.
 }

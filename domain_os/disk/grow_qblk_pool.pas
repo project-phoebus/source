@@ -9,11 +9,9 @@
     added for count free blocks, at least 33 without a reserve block;
     with none left the pool's growth is disabled.
   - With the lock released each page gets a wired, cache-inhibited
-    physical page (a failure crashes the system); then its blocks are
-    chained onto the free list.
+    physical page; then its blocks are chained onto the free list.
   - The result is whether the free blocks reach the number wanted.
-  - The free head is set whether or not a page was added; each page's
-    last block is linked twice.
+
 
   Status stored: none.
 }

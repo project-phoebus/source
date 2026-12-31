@@ -7,7 +7,7 @@
   - In line mode (tty_$break_on_eol) the enabled line-ending functions
     (eol, cr, nl) are bound and the crash character gets the crash
     class; in the other modes they are made ordinary.
-  - The tag is not checked.
+
   - The line-ending set is this routine's static, .DATA +0x28.
 
   Status stored:

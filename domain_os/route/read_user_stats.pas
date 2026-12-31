@@ -5,8 +5,7 @@
 
   - The port's in-use byte, its two counters and as many queue-depth
     buckets as its queue length plus one go to the caller's buffer;
-    length_ret is the length copied (0 for an unknown port).  The third
-    argument, NET_IO's maximum, is never read.
+    length_ret is the length copied (0 for an unknown port).
 
   Status stored:
     status_$ok: the statistics were copied

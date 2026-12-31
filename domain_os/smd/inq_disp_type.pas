@@ -13,7 +13,7 @@
   - With `display_devices' (base/config.ins.pas) the type is the unit's
     device's.
   - Without `display_driver' (no display: the SAU3) the unit is still
-    validated, its answer unused, and the type is smd_$none.
+    validated, and the type is smd_$none.
 
   Status stored: none.
 }

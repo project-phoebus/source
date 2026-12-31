@@ -6,8 +6,7 @@
   - Under the directory's add lock (mode 4, rights 2) the entry goes in
     again under the new name, in the root with its extra word as a
     replacement; on success the old slot is freed.
-  - Super-user mode, which name_$lock_dir entered, is left (not after
-    the bad-leaf refusal).
+  - Super-user mode, which name_$lock_dir entered, is left.
 
   Status stored:
     name_$unlock_dir's status: the add worked (its code word 0)

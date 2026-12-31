@@ -205,11 +205,6 @@ point fault statuses and the handler's heading in `fim.ins.pas`.
 
 ## Open items
 
-### Behavior
-
-FIM_$BUILD_DF does not clear the fault information first: the fields a
-frame format does not set keep the frame's bytes; only the access
-faults (whose frames fill it) read it.
 
 ### TODO(pascal)
 

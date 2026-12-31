@@ -7,8 +7,7 @@
     waiter records chained into the free list from record 1; slot 1
     becomes the always-ready eventcount, and both PBU-pool sets empty.
   - Record 224's next is cleared, ending the free list with 0, which
-    EC2_$WAIT reads as "internal table exhausted"; left at 225, it would
-    point one past the table.
+    EC2_$WAIT reads as "internal table exhausted".
   - The module's .DATA block is reached by its address (as
     MAC_OS_$INIT).
 

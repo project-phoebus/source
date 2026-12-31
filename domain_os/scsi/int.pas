@@ -10,9 +10,8 @@
     code) and SCSI status code; the end of the command waited for (or
     any, with none) advances the device's eventcount.
   - A freed outgoing mailbox advances the bus's eventcount; an
-    unsolicited report gives its device's record its status and
-    advances the device's reset eventcount.  Any other code crashes the
-    system.
+    unsolicited report gives its device's record its status and advances the
+    device's reset eventcount.
   - The interrupt is acknowledged and the adapter's interrupt and DMA
     turned on again; the eventcount is advanced after.
 

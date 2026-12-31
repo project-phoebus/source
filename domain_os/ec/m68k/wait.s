@@ -12,8 +12,8 @@
 | SAU2 map: in "D E1EAC8 PROC1_ASM size = 24A4", 0xE20610..0xE206D2:
 |   0xE20610  EC_$WAIT      (ecs: 3 pointers, vals: 3 longwords, both by
 |                            value on the stack; the list ends at the
-|                            first nil in ecs[1..2], ecs[0] is never
-|                            tested); returns the 0-based index
+|                            first nil in ecs[1..2]); returns the
+|                            0-based index
 |   0xE2063E  EC_$WAITN     (ecs, vals: pointers to arrays; count: a
 |                            word by value); returns the 1-based index
 |   0xE2065A  (no symbol)   proc1_$ec_waitn, the body: A1 = pcb,

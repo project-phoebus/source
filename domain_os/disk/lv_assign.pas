@@ -8,7 +8,7 @@
     volume's start, free blocks and size.
   - A free slot (the lowest of 6..1) gets the logical volume, assigned;
     the slot's index is the result.
-  - The result and blocks_avail are assigned only on success.
+
 
   Status stored:
     status_$ok: the volume was assigned

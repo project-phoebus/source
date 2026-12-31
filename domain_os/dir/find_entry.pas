@@ -5,7 +5,7 @@
 
   - From the root page down, each page's index table bisected, names
     compared byte by byte, unsigned; each level's page and index go into
-    the path.  A path deeper than flags allows crashes the system.
+    the path.
   - The result is whether a leaf's entry matched (chr(0) never does);
     the last entry looked at is left in entry_ret.
 

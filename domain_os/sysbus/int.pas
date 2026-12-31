@@ -5,16 +5,15 @@
     sau6  0x7800B424  SYSBUS_$INT
     sau9  0x3C40C438  SYSBUS_$INT
 
-  - A vector outside 16#A0..16#AF crashes the system (with
-    `sysbus_vectors_90', outside 16#90..16#9F and 16#F0..16#FF; with
-    `sysbus_vectors_88', outside 16#88..16#9F and 16#F0..16#F7).
+  - The vectors are 16#A0..16#AF (with `sysbus_vectors_90', 16#90..16#9F
+    and 16#F0..16#FF; with `sysbus_vectors_88', 16#88..16#9F and
+    16#F0..16#F7).
   - The second range's levels are 15..30 (23..30 with
     `sysbus_vectors_88').
   - With `util_pic' the level is disabled while its handler runs, and
     enabled again only when the handler returns true.
   - With `sysbus_vectors_88', when the handler returns false the
-    level's second handler (SYSBUS_$DUP_VEC) is called, its result
-    ignored.
+    level's second handler (SYSBUS_$DUP_VEC) is called.
   - handler_arg is declared first: every image's frame holds it at the
     top.
   - A fragment of the ATBUS_ module (sysbus/atbus_.pas), with

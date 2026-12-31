@@ -9,7 +9,7 @@
     waits until it holds the processor, and outside diagnostic mode
     gives it back at the end.
   - When the processor holds the process's pages, or in diagnostic mode,
-    the processor is stopped first; the pages are released all the same.
+    the processor is stopped first, then the pages are released.
 
   Status stored:
     status_$ok: the pages were released

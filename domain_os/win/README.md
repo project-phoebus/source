@@ -369,12 +369,11 @@ routine returns a pointer, so no D0 parking.
 
 ### Facts worth knowing
 
-- WIN_$INT raises the priority to 5 and never restores it.  It runs
-  only as the DCTE's interrupt routine, called by DISK_INTERRUPT from
-  io_$flih_dispatch, which has already set IPL 7; WIN_$INT lowers it to
-  5, and PROC1_$INT_EXIT, through FIM_$EXIT's return from exception,
-  restores the interrupted SR (the hand assembly in io/m68k/,
-  proc1/m68k/ and fim/m68k/).
+- WIN_$INT runs only as the DCTE's interrupt routine, called by
+  DISK_INTERRUPT from io_$flih_dispatch, which has already set IPL 7;
+  WIN_$INT lowers it to 5, and PROC1_$INT_EXIT, through FIM_$EXIT's
+  return from exception, restores the interrupted SR (the hand assembly
+  in io/m68k/, proc1/m68k/ and fim/m68k/).
 - WIN_$SPIN_DOWN is jump table entry +0x00 (DISK_$SPIN_DOWN calls
   through +0x00).  Its result is a word, which is all its caller
   compares.
@@ -410,10 +409,7 @@ routine returns a pointer, so no D0 parking.
   as the image does (process 1's record at 0x54): the records of
   processes 1 to 5 share the bytes of the lists' heads and the fields
   after them.
-- WIN7_$INT takes an incoming mailbox number of 0 to 62; the incoming
-  mailboxes are 62 (0 to 61).
-- WIN7_$ERROR_QUE stores no result; WIN7_$CINIT stores none for a
-  controller already set up.
+
 - The routines nested in WIN7_$DO_IO and WIN7_$INT are copies of each
   other (free_buffer) and of the module-level win7_$move_iopb
   (WIN7_$INT's, which shadows it there): the image has the code twice

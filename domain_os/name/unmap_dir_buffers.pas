@@ -4,8 +4,8 @@
     sau2  0x00E58560  name_$unmap_dir_buffers
 
   - An active mapping's 65536 bytes are unmapped at once when the two
-    halves are contiguous, else the two 32768-byte halves; a failure
-    crashes the system.  The mapping is marked inactive.
+    halves are contiguous, else the two 32768-byte halves.  The
+    mapping is marked inactive.
 
   Status stored: none.
 }

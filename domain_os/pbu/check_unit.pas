@@ -11,15 +11,14 @@
   - A publicly owned unit, a unit the current process owns and a global
     device are the caller's; the DCTE's current address space is then
     the caller's.
-  - The result is the DCTE, unset for an invalid unit number.
+  - The result is the DCTE.
 
   Status stored:
     status_$ok: the unit is the caller's
     status_$pbu_invalid_unit_number: unit is not 0..15
     status_$pbu_unit_not_acquired: the unit is not set up
     status_$pbu_unit_in_use: another process owns it
-    status_$pbu_unit_is_public: the second test of the public sharing
-      word passes
+    status_$pbu_unit_is_public: the unit is publicly owned
 }
 
 function pbu_check_unit(unit: integer; out status: status_$t):

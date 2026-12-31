@@ -11,8 +11,8 @@
   - A wiring failure unwires the pages this call wired.
 
   Status stored:
-    mst_$wire's status: the pages were wired (not written when npages is
-      0); a failure with its fail bit set
+    mst_$wire's status: the pages were wired; a failure with its fail bit
+      set
     status_$color_illegal_caller: the caller does not own the board
     status_$color_too_many_wired_pages: more than 33 pages in all
     status_$color_va_not_page_aligned: the buffer is not page aligned

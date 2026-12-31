@@ -6,7 +6,7 @@
     sau6  0x780176D0  TIME_$Q_FLUSH_QUEUE
     sau7  0x3C4186BC  TIME_$Q_FLUSH_QUEUE
 
-  - The head is cleared; the elements' links and flags are not touched.
+  - The head is cleared.
 
   Status stored: none.
 }

@@ -3,13 +3,13 @@
   Image addresses:
     sau2  0x00E0E238  net_io_$put_in_sock_common (module-local)
 
-  - The port is found when none is given (none crashes the system) and
+  - The port is found when none is given and
     the destination socket taken from the header (ROUTE_$SOCK for
     another node); the packet is logged when ring logging is on.
   - An all-ones source, and one broadcast form, are dropped.  The packet
     is queued (SOCK_$PUT_INT, else SOCK_$PUT), socket 2's refusals going
     to socket 6; the result is whether a socket took it.
-  - The packet is stamped and counted before a socket is offered it.
+
 
   Status stored: none.
 }

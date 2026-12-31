@@ -12,7 +12,7 @@
     is queued in TERM_$TPAD_BUFFER with a deferred TERM_$ENQUEUE_TPAD.
   - The threshold is reset when a sample is queued, else (also when the
     buffer is full) grows, up to its maximum.
-  - DXM_$ADD_CALLBACK's status is ignored.
+
 
   Status stored: none.
 }

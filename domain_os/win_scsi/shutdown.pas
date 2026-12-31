@@ -7,7 +7,7 @@
     medium is allowed out again (PREVENT ALLOW MEDIUM REMOVAL, allow),
     the target is released (RELEASE, then SCSI_$RELEASE) and the unit
     no longer ready.
-  - The commands' statuses are not looked at.
+
 }
 
 procedure win_scsi_$shutdown(ctlr: pinteger; unit: integer);

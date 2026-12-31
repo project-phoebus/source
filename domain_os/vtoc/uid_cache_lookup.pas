@@ -6,7 +6,7 @@
   - A valid entry of the bucket holding the UID is found (its age reset,
     or with remove its volume cleared and age 65535); every other entry
     ages by one, up to 65534.  The result is whether one was found.
-  - With remove, flags returns the cleared volume, 0.
+
 
   Status stored: none.
 }

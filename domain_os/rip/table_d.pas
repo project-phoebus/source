@@ -6,8 +6,8 @@
   - The index is masked to the table's 64 entries in place.  Reading
     gives the entry's network and the route's next hop, expiration, hop
     count, state, and its port's type and socket.
-  - Writing builds the entry in a local, the route's port the one of the
-    given type and socket, and stores it in the table.
+  - Writing stores the route in the table, its port the one of the given type
+    and socket.
 
   Status stored:
     status_$ok: the route was read or written

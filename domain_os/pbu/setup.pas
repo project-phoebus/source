@@ -27,8 +27,7 @@
   - Every unit of the bus that is the DDF's or has a handler in it gets
     a free DCTE and its interrupt (IO_$ACQUIRE); its CSR pages are
     installed in the MMU.  A failure sets down what was set up.
-  - The request's attributes are cleared only for the DDF's own unit.
-    The DDF's wide I/O map flag gives every unit the wide map, but with
+  - The DDF's wide I/O map flag gives every unit the wide map, but with
     the 64 KB Multibus map (`mbus_map_64k'), which has none.
   - A Multibus unit's CSR pages are the bus's from page 16#1C0, or with
     its window at 16#10000 (`mbus_low_window') from page 16#60.

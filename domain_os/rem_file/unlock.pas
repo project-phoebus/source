@@ -3,11 +3,10 @@
   Image addresses:
     sau2  0x00E61D1C  REM_FILE_$UNLOCK
 
-  - A reply of more than 8 bytes gives its times to AST_$SET_DTS (its
-    status dropped): the modification time when nonzero, the access time
+  - A reply of more than 8 bytes gives its times to AST_$SET_DTS: the
+    modification time when nonzero, the access time
     when release_flag is set and a 22-byte reply carries it.
-  - The result is the reply's answer, false for a shorter reply; the
-    send's status is not tested.
+  - The result is the reply's answer, false for a shorter reply.
 
   Status stored:
     rem_file_$send_request's status: always

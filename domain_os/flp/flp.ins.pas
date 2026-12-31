@@ -14,8 +14,7 @@ const
   flp_$retry = 16#0008FFFF;
 
   { 16#00080026, "unrecognized interrupt from disktape controller"
-    (stcode.db.10.2): the AT bus form's FLP_$INT crashes with it when
-    the controller does not get ready. }
+    (stcode.db.10.2): the AT bus form's FLP_$INT's. }
   status_$unrecognized_interrupt = 16#00080026;
 
   { The AT bus controller's delay loops (`floppy_atbus'): the settling

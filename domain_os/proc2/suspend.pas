@@ -9,7 +9,7 @@
     waited for, 120 ticks of TIME_$CLOCKH.
   - The lock is dropped across each wait; at the deadline the process is
     resumed again.
-  - The self test indexes the table with PROC1_$CURRENT, a level-1 PID.
+
 
   Status stored:
     proc2_$suspend_try's status: the process was suspended

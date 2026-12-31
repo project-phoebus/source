@@ -5,8 +5,7 @@
 
   - The process leaves its debugger's target list; a zombie's guardian
     is woken, else with flag the creation record's byte at +0x90 is
-    cleared (XPD_$WRITE) and the process resumed.  Every status is
-    ignored.
+    cleared (XPD_$WRITE) and the process resumed.
 
   Status stored: none.
 }

@@ -7,10 +7,7 @@
     sau8  0x03C83006  ring_$do_start (module-local)
 
   - The receive process (RING_$RCV0 or RING_$RCV1) is created and its
-    first advance of the ready eventcount waited for, two clock ticks at
-    most; a time-out crashes the system.
-  - The unit is marked started even when the process could not be
-    created.
+    first advance of the ready eventcount waited for, two clock ticks at most.
 
   Status stored:
     proc1_$create_p's status: the unit was not started yet

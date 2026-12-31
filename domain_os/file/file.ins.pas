@@ -111,9 +111,8 @@ type
     copied by bytes (arrays of char), the 8-byte lengths at +0x1C, three
     6-byte clocks at +0x24, +0x2C and +0x36, the words at +0x32 (variant 1's
     devno) and +0x3C, the byte at +0x6A and 12 bytes at +0x6E by longwords
-    (an array of integer32).  +0x2A, +0x34 and +0x6B..+0x6D are never
-    written.  The names are the 0x90-byte record's fields they come from
-    (file_$attributes_t's view 2). }
+    (an array of integer32).  The names are the 0x90-byte record's fields
+    they come from (file_$attributes_t's view 2). }
   file_$attr_info_t = record
     case integer of
       1: (unused_00: char;                { 0x00 }

@@ -11,8 +11,7 @@
     counter, and the count of sectors done before the failing one goes
     to win_count (zero when the sense names no sector); the completion
     byte of the sense command is then read.
-  - The sense command not taken, or a sense code not known, crashes the
-    system.
+
 
   Returns:
     status_$ok: the command succeeded, or its data were corrected

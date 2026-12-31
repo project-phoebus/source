@@ -6,7 +6,7 @@
 
   - The low four bits of the vector are the user interrupt's number; its
     VME_$USER_VEC handler is called with its argument.  The result is
-    true whatever the handler returned.
+    true.
 
   Status stored: none.
 }

@@ -10,8 +10,7 @@
   - Otherwise the cache slot is copied when it fits, the subsystem
     rights (member 6) taken out unless asked for; with no slot, the
     52-byte default image.
-  - The rights walk reads the entry count whether or not the slot was
-    copied, and only st's low word is tested.
+
 
   Status stored:
     status_$ok: the image was rendered

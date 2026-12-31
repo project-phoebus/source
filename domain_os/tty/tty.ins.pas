@@ -382,7 +382,7 @@ type
     tty_desc: tty_$desc_ptr_t;            { 0x00 }
     fault_status: status_$t;              { 0x04 }
     signal_num: integer;                  { 0x08 }
-    reserved: integer;                    { 0x0A: never written }
+    reserved: integer;                    { 0x0A }
   end;
 
   { A pointer to a signal entry: TTY_$I_DXM_SIGNAL's argument, a pointer
@@ -408,8 +408,8 @@ type
     ^procedure(line_id: integer32); options(val_param);
 
   { The characters tty_$i_put_chars takes, as an `in' `univ' array (ref
-    5.3.3): one character, indexed beyond its bound for a buffer of any
-    length (the kernel has no bounds checks), the old Pascal idiom.
+    5.3.3): one character, a buffer of any length passed for it, the old
+    Pascal idiom.
     Its callers pass a char variable, a one-character constant, a
     one-byte temporary or a caller's buffer; a longer formal would need
     longer temporaries and cells. }

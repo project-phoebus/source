@@ -10,8 +10,7 @@
   - For a drive with a command outstanding, SCSI_WAIT waits, the
     time-out in seconds (a negative time-out stands for 8000 seconds);
     the count is the command's count, or 0 when it failed.
-  - With nothing outstanding the count is not stored; without a drive
-    that is set up, nothing is stored.
+
   - With the QIC-02 driver as well (`ct_qic02'), a drive not set up on
     the SCSI bus is the AT bus adapter's: CT_WAIT waits as the other
     arm's does, its ticks in the same local.

@@ -12,8 +12,7 @@
     by REQUEST SENSE (at most 255 bytes); its data are copied out instead
     of the command's, and sense_valid set, when it succeeds, a DMA
     overrun or underrun included.
-  - result_status and scsi_status are the command's answer, stored
-    however the command ended.
+  - result_status and scsi_status are the command's answer.
 
   Status stored:
     status_$ok: the command ran

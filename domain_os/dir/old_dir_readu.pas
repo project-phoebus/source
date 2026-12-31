@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E57C80  DIR_$OLD_DIR_READU
 
-  - The canned replicated root is never an old-format directory: asked
-    for it, the system crashes.
+  - The canned replicated root is never an old-format directory.
 
   Status stored:
     dir_$old_read_entries' status: always

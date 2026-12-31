@@ -592,9 +592,9 @@ procedure smd_$send_response(in response: boolean); extern;
 const
   { The statuses of SMD_$BORROW_DISPLAY and SMD_$RETURN_DISPLAY, with
     the names and values of Apollo's customer smdu.ins.pas of SR10.2:
-    `smd_$borrow_error = 16#0013000E ;' (the crash status of
-    SMD_$BORROW_DISPLAY, a cell after its code), `smd_$access_denied =
-    16#00130010 ;', `smd_$not_borrowed = 16#00130012 ;'
+    `smd_$borrow_error = 16#0013000E ;' (SMD_$BORROW_DISPLAY's, a cell
+    after its code), `smd_$access_denied = 16#00130010 ;',
+    `smd_$not_borrowed = 16#00130012 ;'
     (SMD_$RETURN_DISPLAY), `smd_$already_borrowed = 16#00130014 ;',
     `smd_$not_mapped = 16#00130021 ;' (SMD_$RETURN_DISPLAY compares
     SMD_$UNMAP_DISPLAY_U's status with it). }

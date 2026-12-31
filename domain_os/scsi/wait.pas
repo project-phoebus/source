@@ -109,13 +109,13 @@ end;
   - A done request returns its result (count 1); its pages are unwired
     if they were wired for the transfer, and it is freed, with every
     done request of a lower id.
-  - The quit's wait value is truncated to a word, as CT_WAIT's.
+
 
   Returns:
     0: the request is done
     1: the time-out passed, or timeout 0 and the request is not done
     2: a quit (the quit eventcount's value taken)
-    undefined: the status is not status_$ok
+
 
   Status stored:
     status_$ok: as returned

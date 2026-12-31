@@ -7,7 +7,7 @@
     FILE_$SET_ATTRIBUTE (control rights 8, all options): -1 as 0, 65525
     or more (unsigned) as -11.
   - A count set to 0 deletes the object (file_$delete_int with the flags
-    1), its result and status dropped.
+    1).
 
   Status stored:
     file_$set_attribute's status: in either case

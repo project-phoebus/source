@@ -18,8 +18,7 @@
     whatever the calling process's unit.
 
   Status stored:
-    status_$ok: stored before the work, so a later failure is not
-      reported
+    status_$ok: stored before the work
     smd_$illegal_caller: the process has no display unit
 }
 

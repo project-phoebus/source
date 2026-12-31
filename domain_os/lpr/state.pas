@@ -6,8 +6,8 @@
 
   - For the process that acquired the printer.  When the request's mode
     has bit 7 set, its low two bits select the mode, which is set unless
-    it is 3 or is mode 2 while bit 9 of the port's word at 0x40 is set
-    (the status is stored and the flags still returned).
+    it is 3 or is mode 2 while bit 9 of the port's word at 0x40 is
+    set.
   - The answer is the port's flags and the mode word as given.
   - The PNA form reports the port ready (flag 7) and refuses a mode
     with status_$lpr_mode_refused.

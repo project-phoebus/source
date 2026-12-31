@@ -42,7 +42,7 @@ against the image by `tools/asm_compare.py`.
 
 ## For a Pascal caller
 
-STOP_$WATCH is user callable (an SVC entry, six arguments by address);
+STOP_$WATCH is an SVC entry (six arguments by address);
 no compiled kernel routine calls it.  A heading would go in a new
 `stop/stop.ins.pas` when a Pascal caller needs one.
 

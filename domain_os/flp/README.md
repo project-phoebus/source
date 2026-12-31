@@ -120,7 +120,8 @@ the AT bus form (`floppy_atbus or floppy_dcte_request`).
 ## Insert files
 
 - `flp.ins.pas` (new): the driver's status values (flp_$retry, and the
-  AT bus form's crash status; bad disk format is disk/disk.ins.pas's), the register block (`[device]`, the main status as a byte
+  AT bus form's own; bad disk format is disk/disk.ins.pas's), the
+  register block (`[device]`, the main status as a byte
   and as a set; the status and data fields are named main_status and
   data_reg, which do not collide with locals and parameters inside
   `with` statements), the result register word, the command block, the

@@ -23,10 +23,8 @@
     of the memory control register before the status is read.
   - With the board's own DMA (`ring_board_dma') the packet goes to the
     transmit's DMA controller, the start, forced start, abort and
-    congestion mode are command bytes, and the outcome is the
-    controller's transmit status with its own bits; a transmit bus
-    error crashes the system with status_$network_transmit_bus_error
-    (no parity check), and the light is bit 8.
+    congestion mode are command bytes, and the outcome is the controller's
+    transmit status with its own bits; the light is bit 8.
   - Without `memory_parity' a transmit bus error is only counted and
     retried; with `ring_lights_8_4' the light is bit 8.
   - With the controller with buffers of its own (`ring8_controller')

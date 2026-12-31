@@ -10,8 +10,7 @@
  *
  *   void FIM_$RLS_CLEANUP(fim_cleanup_entry_t *rec)     rec at 0x4(SP)
  *
- * FIM_$CLEANUP_STACK[PROC1_$CURRENT] = rec->link.  No check that rec is the
- * current head.
+ * FIM_$CLEANUP_STACK[PROC1_$CURRENT] = rec->link.
  *
  * Byte gate (tools/asm_compare.py): identical to the image modulo
  * relocations (FIM_$CLEANUP_STACK by R_68K_PC16, as the image's

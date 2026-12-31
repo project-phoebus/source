@@ -14,8 +14,7 @@
   - ct_scsi_open wires the sense and mode answers, ends an outstanding
     command with a reset, and asks where the tape is (once more after a
     power-on reset, buffered mode selected).  An error gives up the unit.
-  - SCSI_$SETUP's status replaces IO_$GET_DCTE's; the early failures
-    audit the status before it is set.
+
   - With the QIC-02 driver as well (`ct_qic02'), a drive absent from the
     SCSI bus is the AT bus adapter's: its PBU unit is set up for CT_$INT
     (PBU_$ACQUIRE_INT, sharing 3) before the wiring, and the AT bus
@@ -292,7 +291,7 @@ end;
     on/reset"; an unknown status, or the drive's absence, gives the PBU
     unit and the ownership up.  With a transfer under way the adapter is
     reset.
-  - The early failures audit the status before it is set.
+
 
   Status stored:
     status_$ok: the unit was acquired (also "tape at load point", "write
@@ -463,7 +462,7 @@ end;
     time the module's code and data wired.
   - Under the controller's lock, with no transfer under way, the tape is
     loaded (960 ticks' wait with quit).  An error gives the ownership up.
-  - The early failures audit the status before it is set.
+
   - With the second controller (`win6_ct6_board') the load is given
     with the load mark (ct6_loading) set, and the mark is put back
     after it.

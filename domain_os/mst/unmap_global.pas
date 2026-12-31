@@ -9,8 +9,7 @@
     sau8  0x03C4CCFC  MST_$UNMAP_GLOBAL
     sau9  0x3C44BE84  MST_$UNMAP_GLOBAL
 
-  - One call of MST_$UNMAP_PRIVI, the UID's slot pushed as it is; bit 3
-    of the mode is never tested by it.
+  - One call of MST_$UNMAP_PRIVI, the UID's slot pushed as it is.
 
   Status stored:
     MST_$UNMAP_PRIVI's status: in either case

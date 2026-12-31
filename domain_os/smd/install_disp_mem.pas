@@ -10,7 +10,7 @@
 
   - Without `display_devices' an empty procedure.
   - With `display_devices' (base/config.ins.pas) every unit's device
-    installs its display memory; their statuses are not looked at.
+    installs its display memory.
 
   Status stored: none.
 }

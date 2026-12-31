@@ -8,11 +8,11 @@
     event pending, enabled and not yet acknowledged gives its UID,
     event code and status; the event is acknowledged.  Otherwise event
     0 and the nil UID.
-  - The slot lookup's status is not read.
+
 
   Status stored:
     the target's event status: an event was found
-    status_$ok: none was (also for a caller that is not a debugger)
+    status_$ok: none was
 }
 
 procedure xpd_$get_event_and_data(out proc_uid: uid_$t; out event_type: pinteger;

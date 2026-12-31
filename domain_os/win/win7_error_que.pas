@@ -4,8 +4,7 @@
   Image addresses:
     sau7  0x3C41C256  WIN7_$ERROR_QUE
 
-  - Under the controller's ML lock.  A time-out (is_timeout 1) crashes
-    the system.
+  - Under the controller's ML lock.
   - Each failed block of the drive and the current process gives its
     requests a status from its completion code and the controller's
     status and error bytes, counted in the drive's statistics; a
@@ -13,7 +12,7 @@
     are taken off the read or write count.  The block goes back to the
     free list under the spin lock.
   - When one was found, the process's eventcount is advanced.
-  - result is not stored.
+
 
   Status stored (in the requests):
     status_$ok: the sectors done, or a completion the bits do not fault

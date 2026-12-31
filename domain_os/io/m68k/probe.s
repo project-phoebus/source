@@ -68,8 +68,7 @@
  *   1 = read  word:  move.w (A1),(A2)
  *   2 = write byte:  move.b (A2),(A1)
  *   3 = write word:  move.w (A2),(A1)
- * The type word is not range checked; a value outside 0..3 jumps into the
- * middle of the code that follows the table.
+
  *
  * Returns:
  *   D0.b = 0xFF (st) if the access completed, 0 (sf) if it bus-errored.

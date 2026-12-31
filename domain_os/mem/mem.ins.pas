@@ -278,7 +278,7 @@ procedure mem_$eccc_log; extern;
 { MEM_$ECCC6_LOG - log and count a corrected memory error (`ecc6_memory').
   The hand-written ECC trap pushes the board's registers and the board
   number, the words as words (2 bytes each) and the registers as
-  longwords: by value, the `val_param' layout; it ignores the result. }
+  longwords: by value, the `val_param' layout. }
 %if ecc6_memory %then
 function mem_$eccc6_log(board: integer; reg_08: integer;
                         mear: mem_$ecc6_mear_t; mcsr: linteger): boolean;

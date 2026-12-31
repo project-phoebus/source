@@ -8,20 +8,20 @@
     sau9  0x3C40C504  SYSBUS_$DEFINE_INT
 
   - With `sysbus_int_vec': the id's vector, 16#A0..16#AF, names the
-    level (another vector crashes the system).
+    level.
   - With `sysbus_vectors_90' or `sysbus_vectors_88' the vectors are
     SYSBUS_$INT's two ranges.  A handler is stored with its argument
     only while the level has SYSBUS_$UNDEF_INT; a level already defined
     is left as it is, without an error.  With `sysbus_vectors_88' a
     level already defined gets the handler as its second one, in the
-    next entry of SYSBUS_$DUP_VEC (eight in all, not checked).  The
+    next entry of SYSBUS_$DUP_VEC (eight in all).  The
     image scales that index in 32 bits; dup_next is a word (its
     increment and reads are words), so the index is written as an
     integer32 transfer.  A nil handler
     puts SYSBUS_$UNDEF_INT back and leaves the argument.
-  - Without it (the SAU2): the system crashes with
-    status_$sysbus_unknown_interrupt_id, the parameters never read; the
-    last routine of the module's segment.
+  - Without it (the SAU2) no interrupt id is known
+    (status_$sysbus_unknown_interrupt_id), the parameters are never read;
+    the last routine of the module's segment.
 
   Status stored: none.
 }

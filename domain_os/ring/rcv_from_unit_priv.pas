@@ -22,9 +22,7 @@
   - A process's body: it never returns.  Holding the server lock, it
     arms the receiver, tells its starter it is up (the first time), and
     hands each good packet to ring_$receive_packet.
-  - A busy unit whose receiver stays active is reset; if it stays busy,
-    the system crashes.  A bad checksum or a receive bus error crashes
-    it too (ring_$validate_receive).
+  - A busy unit whose receiver stays active is reset.
   - ring_$validate_receive (nested) checks a packet and counts its
     errors, reaching its parent's frame for every object.
   - With the controller with buffers of its own (`ring8_controller')
@@ -33,10 +31,8 @@
     restarts a receive the interrupt stopped for want of a buffer
     (ring_$rearm_rx, nested); a changed transmit mask goes to the
     controller's command block first.  The first time round it starts
-    the receive on its first buffer.  A receive error resets the
-    controller's error word; a header checksum error crashes the
-    system; ring_$rearm_rx crashes it with status_$network_buffer_error
-    for a buffer still full.
+    the receive on its first buffer.  A receive error resets the controller's
+    error word.
   - With the board's own DMA (`ring_board_dma') the receiver is armed
     and reset with command bytes and its status word, the lengths are
     the receive channels' counts, and the status bits are the

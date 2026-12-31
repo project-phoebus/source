@@ -27,8 +27,8 @@
  *   2. Touch 0x00FF73FC to acknowledge, save the scratch registers, mask to
  *      IPL 6 and switch to the interrupt stack (IO_$USE_INT_STACK).
  *   3. Latch the PEB exception status from 0x000070F4 into PEB_$STATUS_REG.
- *   4. If no exception bit (0x3F) is set, CRASH_SYSTEM(PEB_interrupt).
- *   5. Otherwise signal the waiting process through DXM_$ADD_SIGNAL, with the
+ *   4. Test its exception bits (0x3F).
+ *   5. Signal the waiting process through DXM_$ADD_SIGNAL, with the
  *      owner ASID byte at 0x00E24C8E and the status longword 0x00240002.
  *   6. Leave through the shared interrupt exit at 0x00E208FE.
  *

@@ -7,8 +7,7 @@
   - On a line that is up, under its send lock: the first free one of the
     four channels, and the ranges added to the line's table (10 at
     most), each with low <= high and meeting no range already there.
-  - The ranges of the request before a refused one stay in the table
-    beyond its count.
+
 
   Status stored:
     status_$ok: the channel was opened, its number in args.slot

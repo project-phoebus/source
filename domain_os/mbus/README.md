@@ -72,5 +72,4 @@ SAU5's logic in 68020 code.  The data block is the same 0x84 bytes.
 - TODO(pascal): the polled form's 4 frame bytes (`int.pas`).
 - TODO(pascal): the `integer32` transfer on the status constant, for
   dpc (mbus.ins.pas).
-- MBUS_$INIT sets only levels 0..6 to MBUS_$UNDEF_INT; levels 7..15 keep
-  a nil handler until defined (init.pas).
+- MBUS_$INIT sets levels 0..6 to MBUS_$UNDEF_INT (init.pas).

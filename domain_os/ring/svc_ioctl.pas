@@ -12,7 +12,7 @@
     (each inside one of the channel's entries).
   - 4 copies out the unit's statistics.  The table's growth is checked
     before any change.
-  - Command 3 reads the found entry's bounds before it tests found = 0.
+
 
   Status stored:
     status_$ok: the command was done

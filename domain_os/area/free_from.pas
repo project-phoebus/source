@@ -8,8 +8,8 @@
     sau9  0x3C4095E4  AREA_$FREE_FROM
 
   - Under the area lock the UID's chain record (bucket UID mod 11) has
-    each entry deleted without unlinking (a failure crashes the system)
-    and put on AREA_$FREE_LIST; the record is unlinked and freed.
+    each entry deleted without unlinking and put on AREA_$FREE_LIST; the
+    record is unlinked and freed.
 
   Status stored: none.
 }

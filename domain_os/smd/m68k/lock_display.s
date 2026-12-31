@@ -22,8 +22,7 @@
  *
  * State machine (hw->lock_state is the word at hw+0x02):
  *   0 (unlocked)    -> 5, success
- *   3 (scroll done) -> 4 and lock_data[0x12] (i.e. +0x24) cleared, but only
- *                      when lock_data[0] == 1; success
+ *   3 (scroll done) -> 4, but only when lock_data[0] == 1; success
  *   anything else   -> unchanged, failure
  *
  * Transcribed instruction for instruction from the listing below:

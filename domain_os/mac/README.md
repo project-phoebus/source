@@ -83,8 +83,7 @@ mac_$copy_to_buffers, inside MAC_$RECEIVE.  None is hand assembly.
   in the image, reached by branches (mac/close.pas).
 - MAC_$OPEN widens the channel number with zeros to index the table;
   the other routines scale their channel in word arithmetic.
-- MAC_$DEMUX and MAC_$RECEIVE bound their word copies by the word just
-  stored.
+
 - MAC_$SEND reads the channel's port at the ARP call.
 - MAC_$NET_TO_PORT_NUM reads the network through its slot in each pass.
 - The open record's byte at 0x54 is a boolean, the promiscuous flag

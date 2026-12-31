@@ -4,7 +4,7 @@
     sau2  0x00E61C72  REM_FILE_$UNLOCK_ALL
 
   - One broadcast straight through PKT_$SEND_INTERNET, with no reply
-    awaited; its status is dropped.
+    awaited.
 
   Status stored: none.
 }

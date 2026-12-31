@@ -6,8 +6,6 @@
   - Under the table lock the caller's lock entry goes into the target
     process's first free slot (its slot count raised to it if lower) and
     its reference count is bumped; the slot is returned.
-  - The slot count's compare is signed (the TODO(pascal) in
-    file/priv_unlock_all.pas).
 
   Status stored:
     status_$ok: the lock was handed over

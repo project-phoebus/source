@@ -4,8 +4,7 @@
     sau2  0x00E4FEF2  dir_$do_op_add_entry
 
   - As super-user, the directory opened for writing with the caller's
-    rights.  An entry of an unknown type, met in the repeat check,
-    crashes the system.
+    rights.
   - A hard link (type 3) added to the root records the object's hint
     (HINT_$ADDI); the directory's volume is handed back.
 

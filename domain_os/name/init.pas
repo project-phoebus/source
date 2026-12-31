@@ -10,7 +10,7 @@
     space gets the node directory as its working and naming directory.
   - "/com" is mapped (else the node directory), and "/sys/node_data.<node
     id>" (or "/sys/node_data") resolved as the node-data directory.
-  - A failed step is reported by name_$init_check_status, which crashes.
+  - A failed step is reported by name_$init_check_status.
 
   Status stored: none.
 }

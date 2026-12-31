@@ -8,7 +8,7 @@
     gives the socket back).
   - The process's IDP cleanup is set, the channel gets the user socket,
     and the caller the channel's index and an EC2 eventcount for it.
-  - A send-only open registers an eventcount for socket xns_no_socket.
+
 
   Status stored:
     status_$ok: the channel was opened

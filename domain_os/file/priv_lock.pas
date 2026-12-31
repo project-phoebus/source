@@ -18,8 +18,7 @@
     other protocol flavor).
   - "Object is in use" by a lock this process does not hold sends the
     request round again.  A failure frees a half-made entry.
-  - REM_FILE_$LOCK writes a word through rights_out's address on an
-    extended reply.
+
 
   Status stored:
     status_$ok: the lock was taken, changed or recorded

@@ -11,8 +11,7 @@
   - The position is turned back into an offset, SMD_$ALLOC_HDM's inverse
     (its color arms too); the space merges with the block before, after,
     both or neither.
-  - For a display type the `case' does not name, the offset is not
-    assigned.
+
   - With `display_devices' (base/config.ins.pas) a 1280x1024 display's
     hidden memory is three strips of 1024 lines (SMD_$ALLOC_HDM), and a
     merge with a neighbor is made there only within one strip; the other

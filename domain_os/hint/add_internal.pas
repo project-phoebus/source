@@ -11,8 +11,7 @@
   - Without such a slot, an empty or round-robin slot takes the key and
     the hint; the object's own node becomes the second hint, its reverse
     hint recorded by a call to itself.
-  - The reverse UID's high longword and top 12 bits are not set (only
-    the low 20 are read).
+
 
   Status stored: none.
 }

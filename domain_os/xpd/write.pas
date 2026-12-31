@@ -5,7 +5,7 @@
     sau9  0x3C462BCE  XPD_$WRITE
 
   - xpd_$copy_memory from the caller's address space into the given
-    one, with no checks.
+    one.
 
   Status stored:
     xpd_$copy_memory's status: in either case

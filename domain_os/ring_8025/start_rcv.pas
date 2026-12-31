@@ -7,8 +7,7 @@
 
   - Points the unit at its first receive list, marks the two lists
     valid with the interframe wait, passes the receive command and
-    waits 5 ticks for it (the outcome not returned), then tells the
-    adapter to continue receiving.
+    waits 5 ticks for it, then tells the adapter to continue receiving.
 
   Status stored: none.
 }

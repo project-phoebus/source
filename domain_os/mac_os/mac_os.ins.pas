@@ -253,7 +253,7 @@ type
   mac_os_$pkt_type_array_t = array[0..19] of mac_os_$pkt_type_entry_t;
 
   { A port's packet-type table, 0xF4 bytes: the
-    count, a word compared signed, and the entries at 4.  MAC_OS_$OPEN
+    count, an integer, and the entries at 4.  MAC_OS_$OPEN
     scales the port by the size, and MAC_OS_$INIT steps through the
     eight. }
   mac_os_$port_pkt_table_t = record

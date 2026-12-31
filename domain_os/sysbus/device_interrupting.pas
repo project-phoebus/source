@@ -4,8 +4,8 @@
   Image addresses:
     sau9  0x3C40C62E  SYSBUS_$DEVICE_INTERRUPTING
 
-  - The id's vector, 16#A0..16#AF, names the level; another vector
-    crashes the system.  The result is the level's pending bit.
+  - The id's vector, 16#A0..16#AF, names the level.  The result is
+    the level's pending bit.
   - A fragment of the ATBUS_ module (sysbus/atbus_.pas), with
     `util_pic'.
 

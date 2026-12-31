@@ -6,7 +6,7 @@
 
   - Only when the board is ready and takes a cursor: size rows of size
     div 16 words go to word column 2 * cursor_num + 2, after the queue is
-    drained (its status not read).
+    drained.
   - hot_x and hot_y_adj are not read.
 
   Status stored: none.

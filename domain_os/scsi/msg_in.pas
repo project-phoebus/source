@@ -13,7 +13,7 @@
   - The message is kept as the target's last; the next message out is a
     MESSAGE REJECT (with attention raised) or a NOP; the message is then
     accepted.
-  - Any other message crashes the system.
+
 }
 
 procedure scsi_msg_in(cb: scsi_cb_ptr_t; tgt: scsi_target_ptr_t;

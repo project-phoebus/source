@@ -4,7 +4,7 @@
     sau2  0x00E3DC28  DISK_$SHUTDOWN
 
   - The driver's shutdown entry, if it has one, is called with the
-    entry's controller and the unit; its result is not used.
+    entry's controller and the unit.
 
   Status stored: none.
 }

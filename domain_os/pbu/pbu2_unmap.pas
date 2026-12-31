@@ -8,14 +8,13 @@
     sau7  0x3C4B6ED4  PBU2_$UNMAP
     sau8  0x03CA5B56  PBU2_$UNMAP
 
-  - At interrupt level (PBU_$TRAP6); no lock.  The buffer's entries
+  - At interrupt level (PBU_$TRAP6).  The buffer's entries
     lose their valid bit (bit 15) when the first page's entry holds the
     buffer's first page (14 bits, 12 of a word entry); word entries
     (`word_iomap') are cleared.
-  - Only the first page's entry is compared; with the DMA through the
-    I/O map space (`pbu_dma_iomap') the whole entry, and for a unit
-    with its attribute set (attr_set) the space's end is checked from
-    iova's page.
+  - With the DMA through the I/O map space (`pbu_dma_iomap') the whole
+    entry is compared, and for a unit with its attribute set (attr_set)
+    the space's end is checked from iova's page.
   - Without the I/O map space (`io_regions') nothing is unmapped.
 
   Status stored:

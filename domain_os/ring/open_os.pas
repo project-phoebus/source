@@ -8,8 +8,7 @@
     sau8  0x03C8446C  RING_$OPEN_OS
 
   - At most 16 packet-type ranges, opened with the system's socket.
-  - The channel is copied back on failure too (the request's word at
-    +4).
+
 
   Status stored:
     ring_$open_internal's status: the channel was opened, or not

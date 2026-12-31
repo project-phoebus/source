@@ -10,11 +10,11 @@
     (both status flags up, then down, eth_reset_polls polls each), is
     set up again and given the program's command 16#17; then its command
     interrupt and the device are enabled and the unit marked as running
-    the program.  A step that fails leaves the device disabled.
+    the program.
 
   Status stored:
     io_$disable_device's status: the execute command was not taken
-      (overwritten by the later steps' otherwise)
+
     ethernet_send_pcb's, ethernet_setup's or io_$enable_device's status:
       that step
     status_$eth_adapter_hardware_error: the adapter did not reset

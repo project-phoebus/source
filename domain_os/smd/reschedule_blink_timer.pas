@@ -9,11 +9,10 @@
     sau9  0x3C47A094  smd_$reschedule_blink_timer (module-local)
 
   - SMD_$BLINK_CURSOR_CALLBACK goes on the real-time queue interval ticks
-    from now, in the routine's static queue element; the status is not
-    tested.
+    from now, in the routine's static queue element.
   - The element must be wired (the callbacks run at interrupt level):
     `[section(procedure$, wired_data)]' puts it in WIRED_DATA.
-  - A 4-byte 0 is passed as TIME_$Q_ADD_CALLBACK's 6-byte interval.
+
 
   Status stored: none.
 }

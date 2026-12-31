@@ -11,8 +11,7 @@
   - The write is done with the lock released.
   - An area page (flags2_7) goes to the area partner, a remote object's
     page to its node, a local page to its disk address.
-  - An area page whose ASTE is not remote, an area page's refused write
-    and a local page with no disk address crash the system.
+
 
   Status stored:
     status_$ok: the page was written ("disk write protected" counts)

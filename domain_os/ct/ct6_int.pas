@@ -3,8 +3,8 @@
   Image addresses:
     sau6  0x7807E9A0  CT6_$INT
 
-  - The finished chain is the one the tape's completion mailbox names
-    (a crash if the mailbox is empty); its first block is marked done.
+  - The finished chain is the one the tape's completion mailbox names;
+    its first block is marked done.
   - Along the chain: the first block the controller failed gives its
     status word (ct6_status), the drive's status word and the two counts
     the driver totals, and the count of blocks from it to the chain's

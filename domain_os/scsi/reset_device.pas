@@ -34,10 +34,9 @@ end;
     sau9  0x3C4A64C6  SCSI_$RESET_DEVICE
 
   - An idle target gets a request (an empty 6-byte command) and a BUS
-    DEVICE RESET to send at its selection; the request takes its list's
-    first place, followed by the first request's successor.  A
-    connected target has attention raised for it.  Then waits (with no
-    quit, up to 1000000 ticks) for that request.
+    DEVICE RESET to send at its selection; the request takes its list's first
+    place.  A connected target has attention raised for it.  Then waits (up
+    to 1000000 ticks) for that request.
   - The request is taken off the free list with the SCSI spin lock
     held.
 

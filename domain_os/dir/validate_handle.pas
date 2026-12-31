@@ -6,8 +6,8 @@
   - The handle takes the directory's length (0 means one page) and
     volume, and a stale block count is cleared (attribute 16#0B).
   - NAME's four well-known directories take NAME's mapping record; any
-    other is mapped afresh, 65536 bytes (MST_$MAPS; another size crashes
-    the system).  A failure marks the mapping inactive.
+    other is mapped afresh, 65536 bytes (MST_$MAPS).  A failure
+    marks the mapping inactive.
 
   Status stored:
     status_$ok: the handle was mapped (the last step's status)

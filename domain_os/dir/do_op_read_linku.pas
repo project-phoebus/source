@@ -7,7 +7,7 @@
   - As super-user, the directory opened for reading (mode 1, rights 1);
     the result UID starts as UID_$NIL, the length as 0.
   - The text is in the entry after its name (link_page -1) or on a page
-    of its own; it is cut to the buffer's length (a signed compare).
+    of its own; it is cut to the buffer's length.
 
   Status stored:
     dir_$open_dir's status: the text was copied whole, or the directory

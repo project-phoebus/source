@@ -7,7 +7,7 @@
     space is marked free and its socket closed.
   - The driver's close entry is called if there is one, and the
     channel's entries removed from the port's packet-type table.
-  - The removal copies the entry one past the last over the removed one.
+
 
   Status stored: none.
 }
@@ -45,8 +45,7 @@ begin
         with mac_os_$port_pkt_tables[port_index] do
           while i < entry_count do
             if entries[i].channel_index = channel then begin
-              entries[i] := entries[entry_count];     { one past the last:
-                                                        the original's }
+              entries[i] := entries[entry_count];
               entry_count := entry_count - 1;
             end
             else

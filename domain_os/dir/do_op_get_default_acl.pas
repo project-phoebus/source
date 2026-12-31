@@ -4,8 +4,7 @@
   Image addresses:
     sau2  0x00E53128  dir_$do_op_get_default_acl
 
-  - As super-user, the directory opened for reading (mode 1, no rights
-    asked).
+  - The directory opened for reading (mode 1).
   - The ACL's UID is the directory's own with member 25 (ACL_$DIR_ACL)
     or 26 (ACL_$FILE_ACL) of its low half set.
 

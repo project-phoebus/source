@@ -7,8 +7,7 @@
   - Operation-16#42 requests, each continuing after the last batch's
     last entry.  They stop when a batch returns nothing, the directory
     ends, the count is reached, or less than 1024 bytes were asked.
-  - A returned name over 255 or a batch larger than the space left
-    crashes the system.
+
   - Nested in DIR_$DIR_READU, whose parameters it reads.
 
   Status stored:

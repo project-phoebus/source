@@ -6,8 +6,7 @@
     sau5  0x00E75026  SM_C_$DINIT
     sau6  0x7807BD3C  SM_C_$DINIT
 
-  - The driver is wired, and the first time the controller set up; a
-    failure there crashes the system.
+  - The driver is wired, and the first time the controller set up.
   - The drive is brought up under the controller's ML lock; the result
     is sm_c_$start_drive's status.
 

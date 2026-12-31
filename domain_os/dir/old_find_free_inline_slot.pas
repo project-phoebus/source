@@ -4,7 +4,7 @@
     sau2  0x00E54DCC  dir_$old_find_free_inline_slot (module-local)
 
   - The result is true with the first free slot's number (type byte 0)
-    among the first count; false leaves the number unwritten.
+    among the first count, else false.
 
   Status stored: none.
 }

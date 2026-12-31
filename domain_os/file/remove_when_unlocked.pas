@@ -6,7 +6,7 @@
 
   - file_$delete_int with the flags 3 into a local, whose byte is copied
     to the caller's result.
-  - The flags are 3, as the other two's.
+
 
   Status stored:
     file_$delete_int's status: in either case

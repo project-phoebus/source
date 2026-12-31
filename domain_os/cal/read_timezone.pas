@@ -6,7 +6,7 @@
   - On a node with a disk the label refreshes CAL_$TIMEZONE's UTC offset
     and name and CAL_$LAST_VALID_TIME (the drift is not on the disk),
     read with the process lock ml_$area_lock set.
-  - DBUF_$SET_BUFF's status is not looked at.
+
 
   Status stored:
     status_$ok: tz_out holds the record

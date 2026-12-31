@@ -4,8 +4,8 @@
     sau2  0x00E49D06  HINT_$LOOKUP_CACHE
 
   - Under HINT_$EXCLUSION_LOCK the two entries are searched for the
-    key.  A match gives its answer; one less than 240 ticks old (a
-    signed compare) has its time refreshed and ends the search.
+    key.  A match gives its answer; one less than 240 ticks old
+    has its time refreshed and ends the search.
   - If no fresh entry matched, the answer is false.
 
   Status stored: none.

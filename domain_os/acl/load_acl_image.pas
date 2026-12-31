@@ -4,15 +4,13 @@
   Image addresses:
     sau2  0x00E45A60  acl_$load_acl_image (module-local)
 
-  - A default ACL needs no slot (the flag set, slot -1, no status
-    stored).
+  - A default ACL needs no slot (the flag set, slot -1).
   - Otherwise the object is mapped as a super-user and its image copied
     into a slot under a cleanup handler; a failure frees the slot.
   - An image below version 5 is converted; one that carries nothing
     frees the slot and sets the UID nil.  The slot goes into the cache
     directory and its hash chain; the result is the slot.
-  - The alloc failure path returns the unassigned result; it cannot be
-    taken.
+
 
   Status stored:
     acl_$convert_image's or mst_$unmap_privi's status: the image was

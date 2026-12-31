@@ -85,7 +85,7 @@ The SAU6's SYSBUS_$INT_VEC entries are 12 bytes, the handler, its
 argument and the entry of SYSBUS_$DUP_VEC holding the level's second
 handler.  SYSBUS_$DEFINE_INT gives a level whose handler is defined the
 new one as its second, in the next free entry of SYSBUS_$DUP_VEC (eight
-entries; the count is not checked); SYSBUS_$INT calls the second
+entries); SYSBUS_$INT calls the second
 handler when the first returns false.  The second range of vectors
 starts at level 23, as SYSBUS_$INT's and SYSBUS_$DEFINE_INT's
 expression has it on the SAU4: 16#F0 and 16#9F are both level 23.

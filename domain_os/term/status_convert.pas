@@ -10,8 +10,7 @@
   - A status of module 16#33, 16#36 or 16#35 is replaced by its code's
     entry in that module's table (its statics, the map's OS_TERM
     WIRED_DATA segment); others are left.
-  - The code is not checked against the table's bounds: large codes
-    read the next table's entries or past the block.
+
 
   Status stored:
     the table's entry: a status of module 16#33, 16#35 or 16#36

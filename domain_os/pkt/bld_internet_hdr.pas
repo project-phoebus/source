@@ -7,9 +7,7 @@
     checked against the route (this node, a port, or a gateway); a
     local packet gets its destination and socket.
   - The retry limit 5 and the timeout 4 are handed back.
-  - A length check's status does not stop the internet part from being
-    filled in.
-  - The template copy's `template_len > 0' is signed.
+
 
   Status stored:
     status_$ok: the header was built
@@ -23,11 +21,8 @@
       not fit behind it
 }
 
-{ template_len is a pinteger (every other use treats it as unsigned:
-  the zero-extensions for the 32-bit sums and the unsigned compare of
-  the word sum hdr_size + template_len + 30), and its `> 0' before the
-  template copy is a test and a signed branch: the original compiler
-  compares a 0..65535 word with 0 by signed branches. }
+{ template_len is a pinteger: the zero-extensions for the 32-bit sums and the
+  unsigned compare of the word sum hdr_size + template_len + 30. }
 
 procedure pkt_$bld_internet_hdr(routing_key: integer32;
                                 dest_node: linteger;

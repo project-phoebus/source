@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E4D572  dir_$map_link_page
 
-  - A page whose kind is not 2 (a link page) crashes the system.
+
   - The result is the address of the page's second byte, where the link
     text begins.
 

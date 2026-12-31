@@ -7,7 +7,7 @@
     signal does nothing) is queued with TTY_$I_DXM_SIGNAL on DXM's
     unwired queue, to be sent from the DXM helper process.
   - A duplicate of a queued callback is not queued again.
-  - DXM_$ADD_CALLBACK's status is ignored.
+
 
   Status stored: none.
 }

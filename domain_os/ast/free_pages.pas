@@ -11,7 +11,7 @@
   - The PMAP lock is held throughout, except around BAT_$FREE.
   - Installed pages are unmapped and freed 32 at a time; their disk
     blocks go back to the volume 32 at a time when vol_idx is not 0.
-  - A BAT_$FREE failure crashes the system.
+
 
   Status stored: none.
 }

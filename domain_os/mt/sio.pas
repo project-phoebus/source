@@ -12,9 +12,7 @@
   - With a unit record it starts that unit's first block, else the next
     pending unit's round the ring from MT_$SCB's cursor; the result has
     bit 0 set when a block starts.
-  - The result is set only on the interrupt's path; a search that finds
-    no unit starts the last head it loaded; a chained write's header
-    copy uses the unit called for.
+
 
   Status stored: none.
 }

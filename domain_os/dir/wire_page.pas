@@ -6,8 +6,7 @@
   - A handle wires at most one page; max_slots becomes the cache slot
     whose 32768-byte group holds the page, so dir_$map_page never reuses
     it.
-  - A page wired already, a failed MST_$WIRE or a page in neither slot
-    crashes the system.
+
 
   Status stored: none.
 }

@@ -4,8 +4,7 @@
     sau6  0x7801A5D0  WIN6_$RTN_IOPBS
 
   - At IPL 7: the chain first..last of n blocks goes to the tail of the
-    free list, its first block's state word cleared.  The head is set
-    to first only when the count, with the n blocks added, is 0.
+    free list, its first block's state word cleared.
 
   Status stored: none.
 }

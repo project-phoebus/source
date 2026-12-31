@@ -44,8 +44,7 @@
  * not switch to the interrupt stack, and it advances the lock eventcount
  * (+0x04) with EC_$ADVANCE_WITHOUT_DISPATCH.
  *
- * The exits return with the four saved registers still on the stack.
- *
+
  * The register block the setup subroutine fills is the SAU5's BLT
  * (offsets 0x80..0xB2, longword pairs), not the SAU2's: the direction
  * cases store the source and destination corners and the extents there,

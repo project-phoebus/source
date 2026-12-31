@@ -4,10 +4,9 @@
   Image addresses:
     sau2  0x00E3F160  proc2_$signal_pgroup_internal (module-local)
 
-  - Each live member gets the signal when no check is asked for,
-    ACL_$CHECK_FAULT_RIGHTS grants it, or for a SIGCONT; the attempt is
-    logged (event type 2).
-  - The SIGCONT test compares the member's session with its own.
+  - Each live member gets the signal when no check is asked for or
+    ACL_$CHECK_FAULT_RIGHTS grants it; the attempt is logged (event
+    type 2).
 
   Status stored:
     status_$ok: a member got the signal

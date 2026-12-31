@@ -6,8 +6,7 @@
   - With the list empty, waits on the bus's free eventcount (released
     lock, 200 ticks a time) until a request is freed.
   - Returns the request, or nil with the status set.
-  - A time-out sets the status, and the wait goes on until a request is
-    freed.
+
 
   Status stored:
     status_$ok: a request was taken

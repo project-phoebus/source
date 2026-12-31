@@ -7,10 +7,10 @@
 }
 
 const
-  { The network statuses NETBUF_ returns or crashes with (stcode.db.10.2,
+  { The network statuses NETBUF_ uses (stcode.db.10.2,
     "OS / network": 110001 "buffer error", 110003 "out of blocks").
-    NETBUF's routines pass the first to CRASH_SYSTEM from a constant
-    cell; NETBUF_$GETVA stores the second. }
+    The first is a constant cell of NETBUF's routines; NETBUF_$GETVA
+    stores the second. }
   status_$network_buffer_error = 16#00110001;
   status_$network_out_of_blocks = 16#00110003;
 
@@ -36,7 +36,7 @@ const
   status_$network_header_data_length_exceeds_max = 16#00110024;
 
   { stcode.db.10.2's text: 11001F "no nodeid prom on this system".
-    RING_$GET_ID crashes with it (`nodeid_prom'). }
+    RING_$GET_ID uses it (`nodeid_prom'). }
   status_$network_no_nodeid_prom = 16#0011001F;
 
 type
@@ -126,8 +126,7 @@ procedure network_$set_service(in op: integer; value: network_$service_t;
 
 var
   { NETWORK_$MOTHER_NODE (map symbol in NETWORK's wired block): the mother
-    node's ID, a linteger (ASKNODE_$INTERNET_INFO merges it unmasked
-    into a 20-bit packed field). }
+    node's ID, a linteger. }
   network_$mother_node: extern linteger;
 
 

@@ -12,10 +12,7 @@
   - AST_$GET_COMMON_ATTRIBUTES gives the object's attributes and
     location: the local volume's index, or a remote object's network
     address with bit 31 set.  The length is returned.
-  - Unless the type needs no check, FILE_$CHECK_PROT checks the rights
-    the protection selects.
-  - The local arm keeps bit 31; the read-only refusal is unflagged; the
-    rights word is not used.
+  - FILE_$CHECK_PROT checks the rights the protection selects.
 
   Status stored:
     status_$ok: located and allowed

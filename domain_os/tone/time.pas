@@ -6,8 +6,8 @@
     sau7  0x3C418D38  TONE_$TIME
     sau9  0x3C419354  TONE_$TIME
 
-  - The tone is on for the given time, a relative wait, with the process
-    lock ml_$area_lock set.
+  - The tone is on for the given time, a relative wait.
+  - The routine runs under the process lock ml_$area_lock.
   - With `kbd_tone' the keyboard's tone is sounded again for every
     75000 ticks of the time (each a wait of 74744 ticks), then for what
     is left of it, if anything.

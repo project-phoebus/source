@@ -11,7 +11,7 @@
   - Under the SMD request lock the keyboard's characters go to the ring
     first; an event taken unblanks the screen.
   - blank_enabled is set at the end, either way.
-  - Ring types 1..6, 9, 10 and 16 up leave the event type unassigned.
+
 
   Status stored:
     status_$ok: always (event_type smd_$evtype_none when the ring is

@@ -8,7 +8,7 @@
   - Points the unit at its first transmit list, clears the three lists'
     CSTAT flags, and passes the transmit command with the command
     block request (the adapter interrupts when the block is free); waits
-    5 ticks for it, the outcome not returned.
+    5 ticks for it.
 
   Status stored: none.
 }

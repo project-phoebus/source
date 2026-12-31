@@ -24,9 +24,8 @@ const
   status_$peb_unimplemented_opcode     = 16#00240008;
   status_$peb_wcs_verify_failed        = 16#00240009;
 
-  { The status PEB_$TOUCH and peb_$cleanup_internal give CRASH_SYSTEM
-    when the board stays busy: "fpu is hung" with the fail bit, a
-    constant cell after PEB_$TOUCH. }
+  { PEB_$TOUCH's and peb_$cleanup_internal's: "fpu is hung" with the
+    fail bit, a constant cell after PEB_$TOUCH. }
   peb_fpu_is_hung_err                  = 16#80240001;
 
   { The members of PEB_$GET_INFO's word set (byte masks of the word's

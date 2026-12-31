@@ -11,8 +11,7 @@
     locks, MSG's, MST's, NAME's and PCHIST's forks; the child is resumed
     and the parent waits.
   - A failure after the ASID undoes it all.
-  - The back links, the ALLOC_ASID failure's status and the fail-bit
-    test are PROC2_$CREATE's.
+
 
   Status stored:
     the last step's status: the child was forked

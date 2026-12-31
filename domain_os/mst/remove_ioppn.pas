@@ -7,10 +7,9 @@
     sau8  0x03C0F50A  MST_$REMOVE_IOPPN
     sau9  0x3C4105F6  MST_$REMOVE_IOPPN
 
-  - The address's segment is activated and wired (mst_$va_to_aste); a
-    failure crashes the system.  The I/O page leaves its page map
-    (AST_$REMOVE_IOPPN, which unwires the segment once) and the
-    segment's wiring is dropped.
+  - The address's segment is activated and wired (mst_$va_to_aste).
+    The I/O page leaves its page map (AST_$REMOVE_IOPPN, which unwires
+    the segment once) and the segment's wiring is dropped.
 
   Status stored: none.
 }

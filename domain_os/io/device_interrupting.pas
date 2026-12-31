@@ -12,7 +12,7 @@
     sau9  0x3C41D296  IO_$DEVICE_INTERRUPTING
 
   - The result is the bus's device_interrupting answer for the unit's
-    interrupt id; for a unit not acquired it is not set.
+    interrupt id.
 
   Status stored:
     io_$check_unit's status: always

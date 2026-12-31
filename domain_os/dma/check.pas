@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E0A3A6  DMA_$CHECK
 
-  - The channel's status is cleared (all ones).  An error code that
-    should not happen crashes the system; a channel still active is
+  - The channel's status is cleared (all ones); a channel still active is
     aborted.
 
   Returns:

@@ -9,8 +9,7 @@
     sau8  0x03CA569C  pbu_map_owned_ppn (module-local)
 
   - 0 for a page not mapped, or for a page of MMAP_$LPPN..MMAP_$HPPN
-    the unit does not own; a page outside that range is returned without
-    the ownership test.
+    the unit does not own.
   - With `pbu_iomap_page_mask' the answer is the page number's low 14
     bits, the I/O map entry's page field.
 

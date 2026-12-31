@@ -29,16 +29,14 @@
     bit 2 writes remote pages asynchronously.
   - Local pages are written in batches of 16, remote ones one at a time;
     the walk is repeated while pages were found in transit.
-  - A page whose MMAP entry names another offset, or a failed batch
-    write, crashes the system.
+
 
   Status stored:
     status_$ok: the pages were flushed
     status_$pmap_pages_wired: a page is wired or outside the pageable
       range
     pmap_$write_page's status: a remote page's write failed
-    a batched page's status: a local page's write failed (a status of -1
-      is not stored)
+    a batched page's status: a local page's write failed
 }
 
 function pmap_$flush(var aste: ast_$aste_t; var segmap: ast_$pmap_t;

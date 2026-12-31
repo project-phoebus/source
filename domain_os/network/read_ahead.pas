@@ -11,15 +11,12 @@
     req.page_num go to the node, on a socket of its own; the replies'
     pages go into physical pages whose numbers go to ppn_array.
   - Each request asks for at most 32 pages (8 across a router).  A
-    timeout resends (forever for the mother node); a bad length or
+    timeout resends; a bad length or
     checksum retries up to the send's retry count.
   - The first good reply gives the status, the clocks and the request
     record back.  End of object or "page null" zero-fills.  The result
     is the pages delivered.
-  - The routine goes on after the CRASH_SYSTEM calls; in the delivery
-    loop the loop then runs again.
-  - get_chksum is passed data_len; dtm.high is cleared also when the
-    call fails; a partial last page goes back to NETBUF uncounted.
+
 
   Status stored:
     status_$ok: the pages were delivered (also at end of object)

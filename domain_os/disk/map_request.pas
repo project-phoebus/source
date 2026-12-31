@@ -6,8 +6,7 @@
   - Each request is range-checked (unsigned), made absolute, given its
     stripe chunk's length and its cylinder, head and sector (or block
     number), and appended to its member volume's list in the map.
-  - The cylinder is a 16-bit divide; the member's index into part_volx
-    is not checked.
+
 
   Status stored:
     status_$ok: the chain was mapped

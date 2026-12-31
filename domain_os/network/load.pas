@@ -8,7 +8,7 @@
 
   - When port 0 is active and its driver has an entry at +0x1C, the
     entry is called for port 0's socket with a zero service record and
-    request 0; a failure crashes the system.
+    request 0.
 
   Status stored: none.
 }

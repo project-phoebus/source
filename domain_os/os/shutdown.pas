@@ -19,9 +19,7 @@
     restart code, it restarts the node with that code instead.
   - `smd_display_memory' stops the display after the calendar,
     `shutdown_kbd_mode' resets the keyboard's mode.
-  - VOLX_$SHUTDOWN runs twice, the first result dropped; the two
-    MST_$WIRE_AREA calls share one page list.
-  - With `pbu_driver', PBU_$SHUTDOWN's status is cleared.
+  - VOLX_$SHUTDOWN runs twice.
   - `fpa_board': the accelerator's save-area base is cleared after the
     FPU's.
   - Other SAUs' parts (base/config.ins.pas): the color boards stopped;

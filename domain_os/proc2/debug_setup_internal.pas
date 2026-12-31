@@ -5,7 +5,7 @@
 
   - The target leaves any earlier debugger's list and goes at the head
     of the new one's, its ptrace options reset; with flag the creation
-    record's byte at +0x90 is set (XPD_$WRITE, its status ignored).
+    record's byte at +0x90 is set (XPD_$WRITE).
   - A suspended target's guardian is woken before and after.
 
   Status stored: none.

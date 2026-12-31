@@ -12,8 +12,7 @@
     MAC_OS is kept in the line's record for the guardian (rcv_ec), a
     network packet goes to its socket through NET_IO, a link message
     advances down_ec or up_ec.
-  - The interrupt is acknowledged in the control register except for an
-    unknown kind.
+  - The interrupt is acknowledged in the control register.
 
   Status stored: none.
 }

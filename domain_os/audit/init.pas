@@ -8,8 +8,7 @@
   - If that fails three messages are printed and the trail marked
     corrupted (every event is logged).
   - The map gives its address the second name AUDIT_$PROC_START.
-  - The routine ends with a second ACL_$ENTER_SUPER, so the boot
-    process's super-mode count is left at 2.
+
 
   Status stored: none.
 }
@@ -57,6 +56,6 @@ begin
     audit_$corrupted := true;
   end;
 
-  { ENTER_SUPER again (above) }
+
   acl_$enter_super;
 end;

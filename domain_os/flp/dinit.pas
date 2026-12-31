@@ -7,9 +7,8 @@
     sau8  0x03C461A6  FLP_$DINIT
 
   - The FORMAT TRACK table's page is wired the first time.
-  - The geometry and the label come back only when the recalibrate
-    succeeded and num_blocks was not positive; the label's word at 6 is
-    set to 1 on every path.
+  - The geometry and the label come back when num_blocks was not
+    positive; the label's word at 6 is set to 1.
   - The page DMA form puts the FORMAT TRACK table's page in IOMAP's
     entry 0 and keeps its offset as the DMA address bytes.
 

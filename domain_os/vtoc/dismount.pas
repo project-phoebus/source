@@ -7,8 +7,7 @@
     record goes back into the label; it is marked not mounted, its
     UID-cache entries dropped, its BAT dismounted, its buffers written.
   - The disk volume is dismounted, and the event audited.
-  - The audit record's name and UID are filled only on the unforced
-    path.
+
 
   Status stored:
     bat_$dismount's status: the volume was mounted

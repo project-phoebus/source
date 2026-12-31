@@ -5,7 +5,7 @@
 
   - For a caller with an address space, the handler's member is added to
     its entry's cleanup set, which proc2_$cleanup_handlers_internal walks
-    at exit.  No lock.
+    at exit.
 
   Status stored: none.
 }

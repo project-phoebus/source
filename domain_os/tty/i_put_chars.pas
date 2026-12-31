@@ -12,8 +12,7 @@
     _nl_to_crnl, _xtabs); 254, the delay escape, is doubled.
   - After CR, LF, TAB, VT and FF a delay sequence (buf_put_delay)
     follows when the line's delay for it is above 3.
-  - A plain character is stored under the spin lock without a full
-    test.
+  - A plain character is stored under the spin lock.
   - At the end, under the spin lock, the output-wait flag is set when
     not all were taken and the buffer holds 191 bytes or more, and the
     line's transmit callback is called.
@@ -201,8 +200,8 @@ begin
         tty_$i_buf_put(ch, tty.output);
       end;
 
-      { any other character, stored in place under the spin lock without
-        a full test; a printing one moves the column on }
+      { any other character, stored in place under the spin lock;
+        a printing one moves the column on }
       otherwise begin
         token := ml_$spin_lock(tty_$spin_lock);
         tty.output.data[tty.output.tail] := ch;

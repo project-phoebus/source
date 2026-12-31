@@ -9,10 +9,10 @@
   - The result is the number of the four units still active; ctlr is
     not read.
   - The AT bus form releases the controller's interrupt unit when no
-    drive is left active, and then returns no count; with
-    `floppy_iomap' it frees the unit's I/O map region first.
+    drive is left active; with `floppy_iomap' it frees the unit's I/O
+    map region first.
   - The page DMA form, with no drive active, frees the unit's I/O map
-    space when its flag is set; the result is then not set.
+    space when its flag is set.
 
   Status stored: none.
 }

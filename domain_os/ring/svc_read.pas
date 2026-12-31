@@ -12,8 +12,7 @@
   - The ring header's source, broadcast flag and packet type go into
     hdr; the header bytes and then the data are scattered into the
     caller's vector, and len_out is their length.
-  - len_out is not cleared at entry.  A NETBUF_$GETVA failure crashes
-    the system; a fault returns the pages held.
+  - A fault returns the pages held.
 
   Status stored:
     status_$ok: a packet was read

@@ -9,8 +9,7 @@
   - The display is acquired, its end-of-frame interrupt armed (mode word
     16#21: ieof and dispon), and the mode word SMD_$ACQ_DISPLAY returned
     put back after the wait; a quit is noted as seen.
-  - With `color_displays' a color display is refused after the display
-    is acquired.
+
 
   Status stored:
     status_$ok: the end of frame came

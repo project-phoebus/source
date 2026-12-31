@@ -501,7 +501,7 @@ var
     module drivers write it, pbu_clear_iomap clears it.  A longword with
     `long_iomap' (the SAU5, SAU6); otherwise the entry is the first word
     of the 4 bytes (pbu_$iomap_entry_t), bit 15 its valid bit and the
-    page number below the control bits, the second word not written.
+    page number below the control bits.
     With `word_iomap' the entries are words, 2 bytes a page (the map's
     0x800 bytes to the end of the address space), the page number alone. }
 %if long_iomap %then

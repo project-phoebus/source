@@ -6,8 +6,7 @@
     sau6  0x7800B600  VME_$INT
 
   - The vector gives the user interrupt (vme_$user_vector_base on); its
-    VME_$USER_VEC entry's handler is called with the entry's argument,
-    and its result is not looked at.
+    VME_$USER_VEC entry's handler is called with the entry's argument.
   - handler_arg is declared first: the image's frame holds it at the
     top.
 
@@ -37,10 +36,7 @@ end;
   - Level 5 is the Multibus's: the Multibus level is disabled around its
     MBUS_$INT_VEC handler (enabled again when it returns true); level 15
     is logged.
-  - Levels 0 and 7, an unrecognized level 2, or none interrupting crash
-    the system.
-  - LOG_$ADD logs the Multibus adapter's address and the 2 bytes after
-    it.
+
 
   Status stored: none.
 }

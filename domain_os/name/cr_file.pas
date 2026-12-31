@@ -6,7 +6,7 @@
   - The file is created in the path's directory, given the directory's
     initial file ACL and entered under the leaf; a failed copy or entry
     deletes it again and the result is UID_$NIL.
-  - Only FILE_$CREATE's status code word is tested.
+
 
   Status stored:
     dir_$addu's status: the file was created

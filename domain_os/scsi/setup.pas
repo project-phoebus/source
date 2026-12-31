@@ -9,8 +9,7 @@
     scsi_any_owner's); otherwise a free record is set up for the current
     process, its eventcounts initialized and its last status cleared, and
     the first device wires the module's code and data.
-  - The handle's low word is the record's number; its high word is not
-    set.  The acquisition is audited.
+  - The handle's low word is the record's number.  The acquisition is audited.
 
   Status stored:
     status_$ok: the device was set up

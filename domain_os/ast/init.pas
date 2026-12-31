@@ -11,8 +11,7 @@
   - Per 512-page unit of real memory: 80 ASTEs (plus 640) and 40 AOTEs
     (rounded to whole pages of AOTEs), each count clamped to its table's
     size (ast_$max_aotes AOTEs, ast_$max_astes ASTEs).
-  - AST_$ADD_AOTES and AST_$ADD_ASTES build the pools; a failure of
-    either crashes the system.
+  - AST_$ADD_AOTES and AST_$ADD_ASTES build the pools.
 
   Status stored: none.
 }

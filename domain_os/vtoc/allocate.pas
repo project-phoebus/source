@@ -10,8 +10,7 @@
     the old format.
   - The location goes into the UID cache; the caller's request is
     rewritten with the volume's mount word, the location and the node.
-  - The old arm uses DBUF_$GET_BLOCK's new block without testing its
-    status.
+
 
   Status stored:
     status_$ok: the VTOCE was allocated (the last step's status)

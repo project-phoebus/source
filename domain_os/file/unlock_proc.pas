@@ -8,8 +8,7 @@
   - A local process's lock slots are released in the given mode; for a
     remote one the lock table is walked and each lock of the object
     taken by its node released by key.
-  - The local loop stops at the first release that answers other than
-    "not locked".
+
 
   Status stored:
     status_$ok: the locks were released, or a process of this node is

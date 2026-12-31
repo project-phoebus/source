@@ -8,9 +8,8 @@
     sau9  0x3C40949E  AREA_$FREE_ASID
 
   - Under the area lock each entry of the address space's list loses its
-    first BSTE (16#FFFF), is deleted without unlinking (a failure
-    crashes the system) and goes on AREA_$FREE_LIST; the list's head is
-    cleared.
+    first BSTE (16#FFFF), is deleted without unlinking and
+    goes on AREA_$FREE_LIST; the list's head is cleared.
 
   Status stored: none.
 }

@@ -6,13 +6,12 @@
     sau9  0x3C410D8C  NETBUF_$ADD_PAGES
 
   - The requests are clamped to the room under 176 header pages and the
-    data limit; more than 128 pages at once crashes the system.
+    data limit.
   - The header pages are wired, mapped into the window (and made
     uncached with `netbuf_cache_inhibit'), cleared and pushed on the
     header free list; the data pages go on the data free
     list.
-  - The trim of an over-full data pool passes NETBUF_$DEL_PAGES the
-    count dat_lim - dat_cnt.
+
 
   Status stored: none.
 }

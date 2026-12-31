@@ -11,7 +11,7 @@
   - An address space above 64 crashes the system ("illegal pid").  Its
     entry of MMAP_$WS_OWNER is cleared; a list no other address space
     owns is purged and marked no longer in use.
-  - pid 0's entry is MMAP_$WSL_HI_MARK.
+
 
   Status stored: none.
 }

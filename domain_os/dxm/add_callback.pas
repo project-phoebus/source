@@ -7,10 +7,7 @@
   - A datum over 12 bytes crashes the system; it is copied into the
     frame, and under the queue's spin lock the routine and the copy go
     at the tail, which advances, and the queue's eventcount advances.
-  - With check_dup an entry with the same routine and datum ends it.  A
-    full queue shows "(DXM) No room", crashes the system and counts
-    DXM_$OVERRUNS.
-  - data_size is unsigned.
+  - With check_dup an entry with the same routine and datum ends it.
 
   Status stored:
     status_$ok: the entry was queued, or was queued already

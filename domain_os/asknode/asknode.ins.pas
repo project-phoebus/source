@@ -110,8 +110,8 @@ type
     record (asknode/server.pas): a record assignment, one named type on
     both sides.  The request record reads the same fields at the same
     offsets from its own +0x04 (node_id, param1, param2, forwarded
-    tested and cleared, count copied, decremented and compared signed,
-    param3).  Probe: asknode/README.md. }
+    tested and cleared, count copied and decremented, param3).
+    Probe: asknode/README.md. }
   asknode_$server_args_t = record
     node_id: linteger;                    { 0x00 (ctx 0x04) }
     param1: integer32;                    { 0x04 (ctx 0x08) }

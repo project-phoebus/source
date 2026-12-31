@@ -6,7 +6,7 @@
 
   - The two booleans become members 0 and 1 of a word set; for an audit
     administrator the set is stored as the audited attribute (13)
-    through FILE_$SET_ATTRIBUTE, asking for no rights and all options.
+    through FILE_$SET_ATTRIBUTE with all options.
 
   Status stored:
     file_$set_attribute's status: the caller is an administrator

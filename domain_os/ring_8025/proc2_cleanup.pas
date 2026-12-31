@@ -10,8 +10,7 @@
     as RING_8025_$SVC_CLOSE closes it, and the unit's LLC classes are
     made again from class 1 and the classes of the channels still open.
   - Under the unit's lock the users drop by the channels closed: the
-    last stops the receive process.  The driver is unwired once however
-    many channels were closed.
+    last stops the receive process.
 
   Status stored: none.
 }

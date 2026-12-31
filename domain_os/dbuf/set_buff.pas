@@ -3,9 +3,9 @@
   Image addresses:
     sau2  0x00E3A8B6  DBUF_$SET_BUFF
 
-  - The buffer's entry is found under the spin lock (none crashes the
-    system).  The flags then ask, in order: mark it dirty, write it back
-    if dirty, invalidate it, release one reference (none left crashes).
+  - The buffer's entry is found under the spin lock.  The flags then
+    ask, in order: mark it dirty, write it back if dirty, invalidate it,
+    release one reference.
   - A failed write-back marks the volume in DBUF_$TROUBLE.
 
   Status stored:

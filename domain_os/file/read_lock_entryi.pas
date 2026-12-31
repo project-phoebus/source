@@ -9,8 +9,7 @@
   - Under the lock-table lock the first lock from the caller's index on
     (0 meaning 1) is turned into a lock record and the index moved past
     it; a volume walk checks the holder and skips a lock given up.
-  - The "no check" exit reports 16#F000C; the "nothing found" exit
-    copies out the local record.
+
 
   Status stored:
     status_$ok: a lock was found

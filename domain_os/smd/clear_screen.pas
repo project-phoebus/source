@@ -8,8 +8,7 @@
     sau7  0x3C482D2A  SMD_$CLEAR_SCREEN
     sau9  0x3C47644A  SMD_$CLEAR_SCREEN
 
-  - Without `display_devices' an empty procedure that does not write
-    its status.
+  - Without `display_devices' an empty procedure.
   - With `display_devices' (base/config.ins.pas) it takes no parameter,
     and every unit's device clears its screen.
 

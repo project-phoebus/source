@@ -5,8 +5,7 @@
     sau9  0x3C44816A  PROC2_$MAKE_ORPHAN
 
   - Under ml_$proc2_lock the process (a zombie too) is found, its
-    previous sibling looked up (a list ending before it crashes the
-    system) and proc2_$detach_from_parent unlinks it.
+    previous sibling looked up and proc2_$detach_from_parent unlinks it.
 
   Status stored:
     status_$ok: the process was detached

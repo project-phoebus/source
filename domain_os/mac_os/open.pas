@@ -11,7 +11,7 @@
   - On success the record's word at 4 is saved in the channel and
     replaced by the channel number, and the driver's MTU stored at 0;
     otherwise the channel is released.
-  - With all ten channels in use the search takes an eleventh slot.
+
 
   Status stored:
     the driver's open entry's status: the channel was opened, or not

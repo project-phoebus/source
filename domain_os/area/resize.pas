@@ -20,13 +20,12 @@
   - A growth tells a remote partner first and allocates the overflow
     tables the new slot cells need; a larger commit is reserved with
     BAT_$RESERVE for a local area.
-  - Failures of the frees crash the system.
+
   - With the large VM layout, under the PMAP lock, a shrink takes each
     dropped segment's thread apart, making its MST-mapped entries'
     segment map entries invalid, and flushes the translations after the
     frees; a growth sets the new segments' BST entries to none.
-  - A failed table allocation's roll-back takes its size from the new
-    virtual size, and its status is overwritten.
+
 
   Status stored:
     status_$ok: the sizes were set
@@ -224,8 +223,7 @@ begin
               tbl := next;
             end;
 
-            { the roll-back for a remote partner: its size from the new
-              virtual size }
+            { the roll-back for a remote partner }
             if (is_grow <> 0) and then (entry.remote_volx <> 0) then begin
               partner := ((virt_size - 1) div 16#40000 + 1) * 1024 +
                          virt_size;

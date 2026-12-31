@@ -9,8 +9,7 @@
     backup object has it flushed (AST_$COND_FLUSH).
   - "Bad reply from the remote node" or "bad directory" means an
     old-format directory, for DIR_$OLD_ADD_BAKU.
-  - Only the flush clock's high half is written; its low word is
-    whatever the frame held.
+
 
   Status stored:
     the reply's status: DIR_$DO_OP answered

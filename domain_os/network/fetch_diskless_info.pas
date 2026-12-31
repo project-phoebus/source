@@ -13,7 +13,7 @@
   - One ASKNODE_$INTERNET_INFO request, its answer folded into local
     state: the clock for request 2, the timezone record for request 8,
     and a hint and a routing entry for request 16#37.
-  - Any failure of a request other than 16#37 crashes the system.
+
 
   Status stored: none.
 }

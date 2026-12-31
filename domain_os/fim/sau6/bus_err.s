@@ -28,8 +28,8 @@
  *     (CPU_B_PBU_SWITCH set): signal 19, "illegal page fault in user
  *     gpio interrupt routine".  Status bit 7: an FPU access, delivered
  *     as FIM_$FP_VEC_EXCEPTION unless the FPU is enabled (MMU + 9 bit
- *     7), then FIM_$FLINE's owner switch or, with no save area, the
- *     crash of status bit 8 below.  Otherwise the faulting address from the
+ *     7), then FIM_$FLINE's owner switch.  Otherwise the faulting
+ *     address from the
  *     frame (format A or B, from the special status word), then by the
  *     status's bits 13..11: none of them, bit 9 an access violation
  *     (SIGSEGV), bit 15 an FPU coprocessor's address (16#FFFFFC10: the

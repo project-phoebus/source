@@ -13,8 +13,7 @@
   Status stored:
     status_$ok: the page was wired and the processor given the mapping
     mst_$wire's status: the page could not be wired
-    gpu_$pio_write's status: the processor was not told the mapping (the
-      page joins the table all the same)
+    gpu_$pio_write's status: the processor was not told the mapping
 }
 
 procedure gpu_$wire_page(va: integer32; out status: status_$t); internal;

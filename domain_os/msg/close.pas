@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E593D2  MSG_$CLOSE
 
-  - MSG_$CLOSEI with a status of its own, never looked at.
+  - MSG_$CLOSEI with a status of its own.
 
   Status stored: none.
 }

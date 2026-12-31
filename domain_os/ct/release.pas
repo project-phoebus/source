@@ -12,10 +12,9 @@
     answers are unwired, the SCSI device released and the unit given up.
   - The module's code and data are unwired unless a command is
     outstanding.
-  - Without a drive that is set up, nothing is stored; with the QIC-02
-    driver as well (`ct_qic02') the AT bus adapter's release runs
-    instead (the other arm's), its DMA stopped by PBU_$DMA_STOP
-    (`ct_iomap').
+  - With the QIC-02 driver as well (`ct_qic02') the AT bus adapter's
+    release (the other arm's) runs for a drive not on the SCSI bus, its
+    DMA stopped by PBU_$DMA_STOP (`ct_iomap').
   - The frame holds the QIC-02 code's dma_status, which the SCSI
     driver's code does not use.
 
@@ -90,7 +89,7 @@ end;
 
   - With the AT bus adapter (`ct_atbus_qic02'): an operation in
     progress is no error; with mode the adapter is reset (960 ticks'
-    wait with quit), and a successful reset marks a command outstanding.
+    wait with quit).
   - The DMA channel is stopped and the PBU unit given up
     (PBU_$RELEASE_INT); the module's code and data are unwired unless a
     command is outstanding, and the ownership given up.
@@ -136,7 +135,7 @@ end;
   - The module's code and data are then unwired unless a command is
     outstanding, and the ownership given up.
   - Without the driver (the SAU2) an empty procedure.
-  - A successful reset marks a command outstanding.
+
 
   Status stored:
     status_$ok: the unit was released

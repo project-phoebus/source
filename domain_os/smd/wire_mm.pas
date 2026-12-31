@@ -13,8 +13,7 @@
   - Otherwise not implemented; the first three parameters are not read.
 
   Status stored:
-    MST_$WIRE's status: with `blt_main_memory', each page's (not
-      written when npages is 0)
+    MST_$WIRE's status: with `blt_main_memory', each page's
     smd_$too_many_pages: with `blt_main_memory', npages is over 32
     smd_$not_implemented: without `blt_main_memory', always
 }

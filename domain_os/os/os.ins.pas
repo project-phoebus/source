@@ -264,10 +264,10 @@ type
     (+0x0C, +0x14). }
   os_$diskless_info_t = record
     case integer of
-      1: (mother_node: linteger;          { 0x00: linteger, merged
-                                            unmasked into the location
+      1: (mother_node: linteger;          { 0x00: linteger, written
+                                            into the location
                                             descriptor's 20-bit node
-                                            (OS_$INIT) }
+                                            (OS_$INIT); it fits }
           paging_file_uid: uid_$t;        { 0x04 }
           root_uid: uid_$t;               { 0x0C }
           node_uid: uid_$t;               { 0x14 }

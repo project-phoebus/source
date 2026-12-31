@@ -8,8 +8,7 @@
 
   - Most codes are counted in the unit's counters; code 1 also clears the
     controller's command register.
-  - A code of 1..37 the driver does not expect crashes the system; a
-    code above 37 is status_$unknown_status_returned_by_hardware.
+  - A code above 37 is status_$unknown_status_returned_by_hardware.
 
   Status stored: none.
 }

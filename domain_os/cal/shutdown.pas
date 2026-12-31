@@ -4,8 +4,7 @@
     sau2  0x00E3E6E4  CAL_$SHUTDOWN
 
   - TIME_$CLOCKH becomes the label's mount time and last valid time.
-  - No lock is taken and NETWORK_$DISKLESS is not tested: the callers
-    test it, or NETWORK_$REALLY_DISKLESS, first.
+  - The callers test NETWORK_$DISKLESS, or NETWORK_$REALLY_DISKLESS, first.
 
   Status stored:
     dbuf_$set_buff's status: the label was read

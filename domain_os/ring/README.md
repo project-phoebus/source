@@ -212,10 +212,8 @@ segment is 0x291C bytes:
   sets the three vector registers;
 - `ring_lights_8_4': RING_$SENDP's transmit light and RING_$INT's
   receive light are 16#8 and 16#4 (`sendp.pas', `int.pas');
-- without `memory_parity' a transmit bus error is not checked with
-  PARITY_$CHK_IO (`sendp.pas') and a receive bus error does not crash
-  the system (ring_$validate_receive, `rcv_from_unit_priv.pas'): both
-  are counted.
+- without `memory_parity' transmit and receive bus errors are counted
+  (`sendp.pas', `rcv_from_unit_priv.pas').
 
 The rest, RINGLOG_ included, is the SAU5's source; against the SAU9's
 code the routines that do not touch the controller differ only in the
@@ -283,11 +281,10 @@ OS_INIT_DATA 4; RING_WIRED 0xAC (the SAU2's bytes).
   vectors through SYSBUS_$DEFINE_INT, the controllers' resets),
   ring_$process_rx_packet (`process_rx_packet.pas`), ring_$setup_tx_dma
   and ring_$setup_rx_dma (`setup_tx_dma.pas`, `setup_rx_dma.pas`: the
-  board's channels and the I/O map), RING_$SENDP (`sendp.pas`: command
-  bytes, the controller's transmit status bits, a transmit bus error
-  crashes), ring_$validate_receive and RING_$RCV_FROM_UNIT_PRIV
-  (`rcv_from_unit_priv.pas`), RING_$POLL_STICKY_BPHERR
-  (`poll_sticky_bpherr.pas`);
+  board's channels and the I/O map), RING_$SENDP (`sendp.pas`: command bytes,
+  the controller's transmit status bits), ring_$validate_receive and
+  RING_$RCV_FROM_UNIT_PRIV (`rcv_from_unit_priv.pas`),
+  RING_$POLL_STICKY_BPHERR (`poll_sticky_bpherr.pas`);
 - ring_$clear_dma_channel and its calls are not compiled;
 - the rest is the SAU2's source, the block's offsets 16 lower from the
   wire list on.
@@ -311,14 +308,13 @@ the SAU8's bytes.
   it leaves to the receive process, delivers network paging packets
   itself through SOCK_$PUT_INT_INT and returns nil for them (so RING_$INT
   counts them), counts the software diagnostic's packets, retries a full
-  paging socket 2 as socket 6, crashes when no buffer can be taken, and
-  re-arms the receive DMA.
+  paging socket 2 as socket 6, and re-arms the receive DMA.
 - ring_$clear_dma_channel aborts channels 0 and 1 when bit 0 of the
-  unit's receive status is set, channel 2 when it is clear, and checks
-  the channel's error bit (a crash) on every channel it did not abort.
-- ring_$do_start creates the receive process (PROC1_$CREATE_P with the
-  unit's RING_$RCV0/1), returns its status, waits for its first advance
-  of ready_ec or two ticks and crashes with 16#00110005 on the time-out.
+  unit's receive status is set, channel 2 when it is clear, and checks the
+  channel's error bit on every other channel.
+- ring_$do_start creates the receive process (PROC1_$CREATE_P with the unit's
+  RING_$RCV0/1), returns its status, and waits for its first advance of
+  ready_ec or two ticks.
 - ring_$set_hw_mask does nothing for an unchanged mask, sets or clears
   the running bit by the mask's bits other than 0 and 7, sets the busy
   bit, counts RING_$UNIT_TMASK_CHG_CNT and advances an initialized
@@ -332,10 +328,10 @@ the SAU8's bytes.
   channel's socket, and returns pages; it refuses data over 0x400 bytes
   and a packet type the channel does not own, and tests bit 0 of the
   transmit mask.
-- RING_$SVC_READ does not clear the result at entry; it tests bit 0 of
-  the transmit mask; a packet with more than 0x400 data bytes is dropped
-  and the call returns status_$network_msg_exceeds_max_size
-  (16#0011001E); its fault path returns the pages held.
+- RING_$SVC_READ tests bit 0 of the transmit mask; a packet with more than
+  0x400 data bytes is dropped and the call returns
+  status_$network_msg_exceeds_max_size (16#0011001E); its fault path returns
+  the pages held.
 - The transmit status's bits are named after the RING_$SENDP arms that
   set them (ring_driver.ins.pas).
 - The stats field `last_success` holds the negation of RING_$SENDP's

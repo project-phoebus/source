@@ -10,7 +10,7 @@
     (the DCTE's lock number, the jump table).
   - The target is released again (RELEASE, SCSI_$RELEASE) whenever it
     was acquired: DINIT acquires it for good.
-  - Only bits 9..15 of the registration word are set.
+
 
   Status stored:
     status_$ok: a disk answered and the driver is registered

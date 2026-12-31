@@ -6,7 +6,7 @@
     sau6  0x7807255E  TPAD_$INQUIRE
     sau7  0x3C47CED4  TPAD_$INQUIRE
 
-  - TPAD_$INQUIRE_UNIT for the current unit; its status is ignored.
+  - TPAD_$INQUIRE_UNIT for the current unit.
 
   Status stored: none.
 }

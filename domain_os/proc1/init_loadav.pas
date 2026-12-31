@@ -8,7 +8,7 @@
 
   - A periodic real-time callback (PROC1_$LOADAV_CALLBACK) every
     1250000 ticks (5 seconds at 250 kHz), on TIME_$RTEQ.
-  - TIME_$Q_ENTER_ELEM's status is ignored.
+
 
   Status stored: none.
 }

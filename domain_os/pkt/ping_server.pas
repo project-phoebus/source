@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E12BB8  PKT_$PING_SERVER
 
-  - The ping socket (13) is opened (a failure crashes the system) and
+  - The ping socket (13) is opened and
     ml_$ping_server_lock taken.
   - Forever, each request is answered with its flags (bits 7 and 4
     cleared, 5 set) and PKT's 2-byte template.

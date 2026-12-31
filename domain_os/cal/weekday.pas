@@ -5,7 +5,7 @@
 
   - A Zeller-style congruence, January and February counted in the year
     before; 0 is Sunday.
-  - A remainder outside 0..6 (a date before the year 1) takes no arm.
+
 
   Status stored: none.
 }

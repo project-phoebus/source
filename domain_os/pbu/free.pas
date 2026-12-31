@@ -7,8 +7,8 @@
     sau7  0x3C4697EA  PBU_$FREE
     sau8  0x03C617DA  PBU_$FREE
 
-  - Under the exclusion lock: IO_$FREE of the space at iova (a failure
-    crashes the system), and its npages I/O map entries cleared.
+  - Under the exclusion lock: IO_$FREE of the space at iova, and its
+    npages I/O map entries cleared.
   - Without the I/O map space (`io_regions') no entries are cleared.
 
   Status stored:

@@ -217,10 +217,8 @@ type
     hand-written data: SM_$CB at +0, SM_$CNT at +0x74), in the two
     controllers' layouts: the SM controller's (the first variant, 0x150
     bytes: SM_$CINIT clears 336 bytes when the controller is absent)
-    and the SM_C controller's (the second: the command bytes, the unit
-    records from +0x18, 40 bytes apart, the format table from +0xB8; 46
-    entries reach PBU_$MCB, the page's next object, and the count the
-    routines use is not bounded in the image).
+    and the SM_C controller's (the second: the command bytes, the unit records
+    from +0x18, 40 bytes apart, the format table from +0xB8, 46 entries).
 
     busy is `[volatile]': the controller clears it.  A volatile field
     does not make the record volatile (ref 3.15.7), so the unit records

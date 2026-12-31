@@ -6,7 +6,7 @@
   - The page of pa is mapped at bus_page of the I/O map; the result is
     the bus address of pa: the bus page's address and pa's offset in its
     1024-byte page.
-  - A failed mapping crashes the system.
+
 
   Status stored: none.
 }

@@ -5,8 +5,7 @@
     sau8  0x03C79AFE  COLOR5_$DISPLAY_LOGO
 
   - The display memory, its line length times its lines, is mapped here
-    for the copy and unmapped after it, whether or not the map
-    succeeded.
+    for the copy and unmapped after it.
   - The logo, 150 rows of 32 words, is centered by the vector's width
     and height.
 

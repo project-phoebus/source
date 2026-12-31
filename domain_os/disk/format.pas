@@ -7,8 +7,7 @@
     partition and a head within it.
   - One queue block (cylinder, head, sector 1, operation 3) goes to the
     partition volume's driver, and a queued request is waited for.
-  - The index tests are set membership, modulo 32; the partition's
-    volume is read before the partition is checked.
+
 
   Status stored:
     the request's status: the track was formatted, or not

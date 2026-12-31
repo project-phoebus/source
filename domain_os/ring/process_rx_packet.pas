@@ -12,9 +12,9 @@
   - At interrupt level.  A packet the receive process must see (an
     error, logging on, lengths that do not match, the ring's own
     packets, no buffers) gets the unit's wake eventcount as the result.
-  - Else it is delivered to its socket (SOCK_$PUT_INT_INT), fresh
-    buffers taken, and the result is nil; no buffer crashes the system.
-    A full paging socket is retried as socket 6.
+  - Else it is delivered to its socket (SOCK_$PUT_INT_INT), fresh buffers
+    taken, and the result is nil.  A full paging socket is retried as socket
+    6.
   - RING_$SWDIAG_GOODRCV_CNT counts the software diagnostic's bad
     receives.
   - With the controller with buffers of its own (`ring8_controller')
@@ -23,11 +23,9 @@
     while RING_$SENDP holds the buffer lock); only a packet without data
     is delivered here, and the buffer, re-armed, stays the controller's.
     Any other packet is left in its buffer for the receive process and
-    the controller given the next free one; with none, no transmit mask
-    or no header pages, the unit's receive is marked stopped.  A packet
-    arriving on a stopped unit crashes the system with
-    status_$network_hardware_error.  RING_$SWDIAG_GOODRCV_CNT counts the
-    diagnostic's good receives.
+    the controller given the next free one; with none, no transmit mask or no
+    header pages, the unit's receive is marked stopped.
+    RING_$SWDIAG_GOODRCV_CNT counts the diagnostic's good receives.
   - With the board's own DMA (`ring_board_dma') the lengths are the
     receive channels' counts and the channels are re-armed in place,
     their buffers mapped in the I/O map from the unit's dma_page.

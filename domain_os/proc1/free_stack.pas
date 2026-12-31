@@ -6,9 +6,8 @@
     sau6  0x78015896  PROC1_$FREE_STACK
     sau7  0x3C416DEE  PROC1_$FREE_STACK
 
-  - Only a stack above the high-water mark (a 4 KB stack of the high
-    region), compared unsigned, is linked in, through the longword below
-    its top; any other is dropped.
+  - A stack above the high-water mark (a 4 KB stack of the high region)
+    is linked in, through the longword below its top.
 
   Status stored: none.
 }

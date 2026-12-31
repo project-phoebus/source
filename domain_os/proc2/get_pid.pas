@@ -4,7 +4,7 @@
     sau2  0x00E40CBA  PROC2_$GET_PID
 
   - Under ml_$proc2_lock, the found entry's PROC1 pid.
-  - A UID not found leaves the result as the caller had it.
+
 
   Status stored:
     proc2_$find_index' status: always

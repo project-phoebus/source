@@ -8,7 +8,7 @@
     of the buffer is read and written back first; then under
     scsi_$exclusion_lock each page is unwired for the device
     (scsi_unwire_page), up to the first failure.
-  - A record not in use stores its status, and the unwiring goes on.
+
 
   Status stored:
     status_$ok: the pages were unwired
@@ -82,9 +82,7 @@ end;
   - With touch, each page of the buffer is first written (a word read
     and written back), so that it is kept as modified.
   - Stops at the first page that is not wired for the device.
-  - A device not set up is refused with
-    status_$scsi_device_not_acquired, which the first page's outcome
-    then replaces.
+
 
   Status stored:
     status_$ok: the buffer was unwired

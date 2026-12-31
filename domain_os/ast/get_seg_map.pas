@@ -14,10 +14,10 @@
   - A page counts when flags member 0 is set, or it is installed and
     modified or not on disk yet, or it has a disk address with bit 22
     clear.  A remote object's map is REM_FILE_$GET_SEG_MAP's.
-  - The bit-expansion loop runs only when seg_count is 0.
+
 
   Status stored:
-    status_$ok: the map was built (also when a segment has no file map)
+    status_$ok: the map was built
     the callees' statuses, with the fail bit for VTOCE_$LOOKUP_FM's: a
       segment could not be activated, or the remote call failed
 }

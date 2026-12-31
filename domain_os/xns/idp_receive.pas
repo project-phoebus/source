@@ -15,7 +15,7 @@
   Status stored:
     status_$ok: the packet was received
     status_$xns_bad_channel (16#3B0004): an index of 16 or more, a free
-      channel, or another address space's (unless open flag member 15)
+      channel, or another address space's
     status_$xns_no_socket (16#3B0005): the channel has no user socket
     status_$xns_no_data (16#3B0006): the socket is empty
     status_$xns_illegal_buffer_spec (16#3B0008): no first address, or a

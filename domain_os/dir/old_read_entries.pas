@@ -7,8 +7,7 @@
   - Under a read lock (mode 1, rights 4), from the position (sub, index):
     page 0's slots, then the overflow blocks; each slot in use becomes
     one canonical directory entry, its name un-mapped (UNMAP_CASE).
-  - Super-user mode is left (not after the early success).
-  - The unlock's status overwrites status_ret.
+  - Super-user mode is left.
 
   Status stored:
     status_$ok: the entries were read, or none were asked for

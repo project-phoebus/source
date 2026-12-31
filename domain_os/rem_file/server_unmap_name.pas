@@ -5,8 +5,7 @@
 
   - Nested in REM_FILE_$SERVER (rem_file/server.pas includes this
     fragment); the loop's index is the parent's tmp_index.
-  - The name and its length are converted in place; UNMAP_CASE's
-    truncation flag is not read.
+  - The name and its length are converted in place.
 
   Status stored: none.
 }

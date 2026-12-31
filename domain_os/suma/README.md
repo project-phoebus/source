@@ -57,8 +57,7 @@ changed); the identification bits 5..2 of byte 0x0B are what TPAD_$DATA
 reads as the bitpad's button state; x_high/y_high (0x0C, 0x0E) are the
 coordinates' low six bits and x_low/y_low (0x0D, 0x0F) their high parts,
 so the filter's threshold applies to the low parts and the high parts
-must match.  tpad_buffer_t's head and tail are compared signed in the
-image (integer), which matters only for indices above 32767.
+must match.  tpad_buffer_t's head and tail are integers.
 
 ## Routines and their fragments
 

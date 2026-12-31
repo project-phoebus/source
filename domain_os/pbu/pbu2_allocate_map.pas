@@ -8,10 +8,10 @@
     sau7  0x3C469530  PBU2_$ALLOCATE_MAP
     sau8  0x03C615E4  PBU2_$ALLOCATE_MAP
 
-  - IO_$ALLOC_MAP for the unit's I/O unit; its start is the result
-    (unset when pbu_check_unit fails), recorded in the DCTE.  With the
-    64 KB Multibus map (`mbus_map_64k') the space's first page is the
-    map's 192 on, as IO_$ALLOC_MAP records it.
+  - IO_$ALLOC_MAP for the unit's I/O unit; its start is the result,
+    recorded in the DCTE.  With the 64 KB Multibus map (`mbus_map_64k')
+    the space's first page is the map's 192 on, as IO_$ALLOC_MAP records
+    it.
   - Without the I/O map space (`io_regions') nothing is allocated: the
     result is 0.
 

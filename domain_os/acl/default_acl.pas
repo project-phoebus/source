@@ -4,7 +4,7 @@
     sau2  0x00E4787E  ACL_$DEFAULT_ACL
 
   - Types 0, 5 and 4 get ACL_$FNDWRX, types 1 and 2 ACL_$DNDCAL, type 3
-    the nil UID; any other type leaves the result unwritten.
+    the nil UID.
 
   Status stored: none.
 }

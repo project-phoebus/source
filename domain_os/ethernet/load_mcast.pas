@@ -10,14 +10,13 @@
     the list is loaded: first an empty list, then Apollo's two multicast
     addresses, then the unit's addresses in use, ten at most a command.
     Receive mode 3 or 2 is set again at the end.
-  - A reply with a nonzero result word is an error.  The empty list's
-    reply word is checked only when its command failed.
+  - A reply with a nonzero result word is an error.
   - The first step that fails ends it.
   - With `ethernet_vme': the controller holds the addresses in entries
     of its own, the list's entry i in the controller's i + 2.  A free
     entry still loaded is taken out; an entry in use not yet loaded is
-    given its address (crashing the system when it is zero) and turned
-    on.  Every entry is tried; the first failure's status is kept.
+    given its address and turned on.  Every entry is tried; the first
+    failure's status is kept.
 
   Status stored:
     ethernet_do_cmd's status: a command or its reply failed

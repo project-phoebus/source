@@ -23,7 +23,7 @@
     whether the memory ends at or below 16#380000; otherwise
     PBU_$PPN_OWNERS' pages are mapped and cleared.
   - map_owner_pages (nested) takes its pages from MMAP_$ALLOC_FREE under
-    init_lock, else WP_$CALLOC; a failure crashes the system.
+    init_lock, else WP_$CALLOC.
 
   Status stored: none.
 }

@@ -5,7 +5,7 @@
 
   - The page is wired (MST_$WIRE) and the cache flushed; the wired page
     is the result.
-  - The failure paths do not assign the result.
+
 
   Status stored:
     status_$ok: the page was wired

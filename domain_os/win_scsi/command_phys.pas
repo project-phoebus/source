@@ -5,7 +5,7 @@
     sau9  0x3C41B52E  win_scsi_command_phys
 
   - As win_scsi_command, through SCSI_$DO_COMMAND_PHYS, the transfer
-    npages pages of len bytes; the answer's count is not checked.
+    npages pages of len bytes.
 }
 
 function win_scsi_command_phys(handle: scsi_$handle_t;

@@ -7,7 +7,7 @@
 
   - Run from DXM_$UNWIRED_Q with the UID AST_$SAVE_CLOBBERED_UID queued:
     the object's trouble attribute (2) is set to true through
-    AST_$SET_ATTRIBUTE, its status not read.
+    AST_$SET_ATTRIBUTE.
   - TODO(pascal): value's 8-byte alignment, which dpc does not give
     here.
 

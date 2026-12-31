@@ -9,8 +9,8 @@
     two of the caller's special segments, from page 16#1240 (the DN580's)
     or 16#180 (the DN570's), and nothing else is done when the mapping
     fails.  A display another
-    process held is taken from it (COLOR2_$DISSOC on its behalf), the
-    caller becomes the owner and the video is turned on.
+    process held is associated to the caller (COLOR2_$DISSOC on its
+    behalf runs first), and the video is turned on.
 
   Status stored: none.
 }

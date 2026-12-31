@@ -7,8 +7,8 @@
     sau8  0x03C0B0EA  DMA_$FREE_ASID
 
   - With the AT bus's DMA channels (`atbus_dma') every channel the
-    address space has taken is freed, its terminal count cleared,
-    without the DMA lock; otherwise nothing.
+    address space has taken is freed, its terminal count cleared;
+    otherwise nothing.
 
   Status stored: none.
 }

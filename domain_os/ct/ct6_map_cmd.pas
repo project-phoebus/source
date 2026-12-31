@@ -3,11 +3,10 @@
   Image addresses:
     sau6  0x7807DC48  ct6_map_cmd (module-local)
 
-  - The command is looked up in ct6_cmd_map; a command the table does
-    not hold crashes the system with "illegal drive command".
+  - The command is looked up in ct6_cmd_map.
 
   Returns:
-    true: always (the callers test it)
+    true: always
 
   Status stored: none.
 }

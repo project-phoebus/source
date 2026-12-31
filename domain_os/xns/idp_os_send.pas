@@ -9,7 +9,7 @@
     next hop (RIP) and its link address (MAC_OS_$ARP).
   - The checksum is computed unless the header says none, and the
     packet goes out on the port's MAC channel.
-  - On a connected channel MAC's record's is_broadcast is not set.
+
 
   Status stored:
     mac_os_$send's status: the packet was sent, or not

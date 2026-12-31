@@ -3,12 +3,12 @@
   Image addresses:
     sau2  0x00E4BA02  dir_$open_dir
 
-  - Mode 0 is "write, and repair" (lock mode 2); a repair open ignores
-    dir_$validate_pages' "internal error".
+  - Mode 0 is "write, and repair" (lock mode 2); a repair open continues
+    past dir_$validate_pages' "internal error".
   - A directory longer than one page whose last page is in the segment
     map is checked under a write lock; a read open goes back to a read
     lock.  Every failure after the allocation releases the handle.
-  - The segment-map test reads bit last_page mod 32.
+
 
   Status stored:
     status_$ok: the directory was opened (the last step's status)

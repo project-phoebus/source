@@ -6,8 +6,8 @@
   - The payload pages, the queue depth and the source go into the
     caller's record; the reply is built for an XNS packet (a zero source
     network taken from its port) or a Domain internet one.
-  - A reply that would not fit is built over the received header, the
-    header copied to the module's buffer under its exclusion lock.
+  - A reply may be built over the received header, the header copied to
+    the module's buffer under its exclusion lock.
 
   Status stored:
     status_$ok: a packet was taken

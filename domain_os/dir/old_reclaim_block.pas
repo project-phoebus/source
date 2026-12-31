@@ -6,7 +6,7 @@
   - From the bucket after the given hash, each chain is searched from
     its tail for a block whose slots are all free or evictable; its
     entries are deleted and the result is dir_$old_alloc_block's block.
-  - With no evictable block the result is not assigned.
+
 
   Status stored: none.
 }

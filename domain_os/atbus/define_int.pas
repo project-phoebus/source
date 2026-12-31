@@ -5,15 +5,13 @@
     sau8  0x03C0B86C  ATBUS_$DEFINE_INT
     sau9  0x3C40C770  ATBUS_$DEFINE_INT
 
-  - An interrupt above 15 crashes the system.  The handler goes on the
-    interrupt's system bus level (SYSBUS_$DEFINE_INT), the interrupt
+  - The interrupt is 0..15.  The handler goes on the interrupt's system
+    bus level (SYSBUS_$DEFINE_INT), the interrupt
     selected for the level in the MMU's interrupt mask register.
-  - Levels 1 and 3 share one select field: defining one while the other
-    has an interrupt with another select value crashes the system.
+  - Levels 1 and 3 share one select field.
   - A nil handler undefines the interrupt, which must be the level's:
     the level gets ATBUS_$UNDEF_INT with a nil argument.
-  - Undefining an interrupt with no level (0, 1, 2, 8, 13) checks it
-    against the word before atbus_level_irq.
+
   - With `atbus_pics' the handler and argument go into ATBUS_$INT_VEC
     at ATBUS_$INTLEV_VEC's entry for the id; no handler masks the
     interrupt and puts ATBUS_$UNDEF_INT there.

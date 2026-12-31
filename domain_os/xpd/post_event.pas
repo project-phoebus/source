@@ -8,7 +8,7 @@
   - Else the event code and status are stored, the debugger's
     eventcount advanced, and the process waits on its own for 1; the
     response is the debugger's, from the state word.
-  - The event code is merged unmasked.
+
 
   Status stored: none.
 }

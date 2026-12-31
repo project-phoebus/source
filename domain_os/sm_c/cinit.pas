@@ -9,7 +9,7 @@
   - The result is status_$ok, or status_$io_controller_not_in_system
     when the PBU is absent, the probe fails or the interrupt cannot be
     acquired.
-  - A failure to get the PBU's pointer or space crashes the system.
+
 
   Status stored: none.
 }

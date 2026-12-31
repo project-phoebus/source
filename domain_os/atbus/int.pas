@@ -7,7 +7,7 @@
   - The interrupt's controller input is masked and the controller told
     the end of the interrupt (the slave and then the master for 8..15);
     the input is unmasked again only when the handler returns true.
-  - The vector is not checked: ATBUS_$INIT traps only 16#A0..16#AF.
+  - ATBUS_$INIT traps the vectors 16#A0..16#AF.
 
   Status stored: none.
 }

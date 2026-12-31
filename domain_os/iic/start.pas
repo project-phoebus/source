@@ -12,7 +12,7 @@
   - The reset is polled for up to 1000 times 2 ms.  The board must be
     revision 21 or later, or 00, of kind AC.
   - A self test failure the reset reports is the status when nothing
-    else failed: the line is up all the same.
+    else failed.
 
   Status stored:
     iic_setup_pbu's status: the PBU unit was not set up

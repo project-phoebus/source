@@ -7,8 +7,7 @@
     sau7  0x3C420B2C  SIO_$I_INHIBIT_RCV
 
   - On a line with software flow control the receiver-enabled member is
-    cleared or set and the driver's set_params entry applies it (its
-    status not read).
+    cleared or set and the driver's set_params entry applies it.
   - With update_xmit the XON/XOFF handshake members are set up (XOFF to
     send when inhibiting) and SIO_$I_TSTART sends what is due.
 

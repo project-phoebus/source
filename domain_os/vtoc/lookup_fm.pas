@@ -44,7 +44,7 @@ var
       the child's block is found, a hint made for a missing one, and the
       walk descends.  The result is the buffers' dirt.
     - Nested in VTOCE_$LOOKUP_FM, whose locals it reaches.
-    - A new block is used without testing DBUF_$GET_BLOCK's status.
+
 
     Status stored:
       status_$vtoc_no_file_map: a missing block, no allocation allowed

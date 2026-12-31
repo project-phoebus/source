@@ -7,7 +7,7 @@
   - The guardian's stop request.  The transmit pages, the socket, the
     I/O map space, the command block's page and the receive buffers are
     released; the last line stopped sets the PBU unit down.
-  - A failure to free the I/O map space ends it there.
+
 
   Status stored:
     status_$ok: after the reset

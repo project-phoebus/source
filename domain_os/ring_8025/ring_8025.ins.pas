@@ -427,7 +427,7 @@ type
 
   { The controller's initialization parameters (TI's), eleven words
     written through the system interface: the options, the interrupt
-    vectors (not set by the driver), the DMA burst sizes, the DMA abort
+    vectors, the DMA burst sizes, the DMA abort
     thresholds, and the system command and status blocks' physical
     addresses. }
   ring_8025_$init_params_t = record

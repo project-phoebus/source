@@ -10,7 +10,7 @@
   - Every address space's areas are freed (AREA_$FREE_ASID for 0..57);
     then, under the area lock, every UID chain record's entries are
     deleted and freed and the record returned to the free records.
-  - The buckets are not cleared.
+
 
   Status stored: none.
 }

@@ -4,7 +4,7 @@
   Image addresses:
     sau2  0x00E676EE  TTY_$K_SET_OUTPUT_FLAG
 
-  - TTY_$K_SET_INPUT_FLAG on output_flags; the flag is not checked.
+  - TTY_$K_SET_INPUT_FLAG on output_flags.
 
   Status stored:
     tty_$i_get_desc's status: the line has a descriptor, or not

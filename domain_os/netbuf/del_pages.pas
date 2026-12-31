@@ -6,7 +6,7 @@
     sau9  0x3C410F7C  NETBUF_$DEL_PAGES
 
   - The header pages to free are the excess over 176, or the request
-    down to 39 left; a negative count crashes the system.
+    down to 39 left.
   - That many header pages are taken off the free list, their slots
     given back and freed; the data pages are freed down to 10 left.
 

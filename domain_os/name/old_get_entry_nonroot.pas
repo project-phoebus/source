@@ -10,7 +10,7 @@
   - A directory entry on another node gets a hint; not found, not a
     directory, or a rights refusal ends the lookup, other errors try the
     next hint.
-  - Running out of hints crashes the system.
+
 
   Status stored:
     rem_file_$name_get_entryu's status: a remote answer ended it

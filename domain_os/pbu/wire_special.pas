@@ -15,17 +15,16 @@
   - With options member 0 each page must be wired for the unit already;
     otherwise it is wired (PBU_$SAVE_PPN), a page already wired ending
     the loop, another failure unwiring the pages so far.
-  - A failure of that unwiring crashes the system.  count is the number
-    of pages, 0 on a failure.
+  - count is the number of pages, 0 on a failure.
   - Member 1 is refused before anything else, and only VME units are
     taken; with the AT bus's units (`pbu_atbus_units') any unit, and
     member 1 asks for a physically contiguous buffer: page aligned, a
     whole number of pages up to 32, none wired.  Its pages come from
     AST_$ALLOC_CONTIG, retried after a clock tick and then with a page
-    fewer each time (no page left crashes the system); each is wired
-    for the unit and put at the buffer's address (MST_$ASSOC); with the
-    cache-inhibited pages (`pmap_cache_inhibit') each is then
-    cache-inhibited (AST_$CACHE_INHIBIT_PPN).
+    fewer each time; each is wired for the unit and put at the buffer's
+    address (MST_$ASSOC); with the cache-inhibited pages
+    (`pmap_cache_inhibit') each is then cache-inhibited
+    (AST_$CACHE_INHIBIT_PPN).
   - release_pages (nested) gives back the contiguous pages from a failed
     one on: those before it are unwired, the rest freed.
 

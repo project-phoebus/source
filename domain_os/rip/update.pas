@@ -6,7 +6,7 @@
 
   - The source is the port's network and the given host's 20-bit node;
     RIP_$UPDATE_INT takes the route with the Domain internet's routing.
-  - The source's host word and the node's top 12 bits are not written.
+
 
   Status stored:
     rip_$update_int's status: in either case

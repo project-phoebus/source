@@ -19,8 +19,8 @@
   Status stored:
     status_$r8025_invalid_unit_num: socket is not unit 0 or 1
     status_$r8025_device_offline: the unit does not take Domain packets
-    status_$r8025_illegal_frame_length: the frame, without a routing
-      field, is longer than the largest the ring takes
+    status_$r8025_illegal_frame_length: the frame is longer than
+      the largest the ring takes
     ring_8025_transmit's status: otherwise
 }
 

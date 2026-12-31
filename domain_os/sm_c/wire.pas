@@ -7,7 +7,7 @@
     sau6  0x7807B6C4  sm_c_$wire (module-local; the map's SM_C_$PROC_START)
 
   - Wires the PBU, the module's code (at most 15 pages) and the command
-    block's page; a failure of the last crashes the system.
+    block's page.
   - The map's SM_C_$PROC_START, the mark of the module's wired range, is
     the routine's first byte.
 

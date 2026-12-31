@@ -16,7 +16,7 @@
     commands goes to the console keyboard through KBD_$PUT.
   - With `kbd_type_sysrev' only the type 3 keyboard does; for the type 2
     keyboard the speaker's channel sounds it, as without `kbd_tone'.
-  - The callee's status is dropped.
+
 
   Status stored: none.
 }

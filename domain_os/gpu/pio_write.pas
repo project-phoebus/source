@@ -7,8 +7,8 @@
 
   - Each word waits for the processor; the first also needs the status
     word's ready bit (5).
-  - The first failure stops it: done is the number of words sent,
-    gpu_stat the last status word read (undefined when count is 0).
+  - The first failure stops it: done is the number of words sent, gpu_stat the
+    last status word read.
 
   Status stored:
     status_$ok: the words were sent

@@ -9,7 +9,7 @@
 
   - The number of active profilers (per-process and system) goes to
     TERM_$PCHIST_ENABLE; the first one turned on writes one '.' to
-    terminal line 2.  Neither status is looked at.
+    terminal line 2.
 
   Status stored: none.
 }

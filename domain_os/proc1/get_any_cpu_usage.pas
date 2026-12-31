@@ -6,8 +6,7 @@
     sau6  0x78015B92  PROC1_$GET_ANY_CPU_USAGE
     sau7  0x3C4170EA  PROC1_$GET_ANY_CPU_USAGE
 
-  - An invalid pid crashes the system.  The counters are the PCB's two
-    last longwords.
+  - The counters are the PCB's two last longwords.
   - The CPU time returned is doubled, as PROC1_$GET_INFO's.
 
   Status stored: none.

@@ -7,7 +7,7 @@
     page; the unit's interrupts are then enabled.
 
   Status stored:
-    pbu_$acquire_int's status: overwritten by the next
+
     pbu_$enable_device's status: the interrupts were enabled, or not
 }
 

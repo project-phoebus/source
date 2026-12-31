@@ -11,7 +11,7 @@
 
   - Up to six characters from terminal line 1; a first character Y or y
     is true, N or n false, anything else prints "Please answer" and
-    reads again.  TERM_$READ's status and count are not looked at.
+    reads again.
 
   Status stored: none.
 }

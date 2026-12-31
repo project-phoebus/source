@@ -8,7 +8,7 @@
     too; to another network it becomes an all-ones destination.
   - The packet is counted, logged when ring logging is on, and handed to
     the port's driver.
-  - The loopback path ORs 16#8008 into the caller's xmit_status.
+
 
   Status stored:
     the driver's status: the packet was handed on

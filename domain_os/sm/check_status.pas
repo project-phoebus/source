@@ -9,8 +9,7 @@
   - With an error block (status bit 6) the drive's error block is read
     with the sense command, the command block's words saved around it,
     and each error found is counted in the drive's counters.
-  - A driver logic error in the error word crashes the system.  The
-    error byte's data check, seek error and equipment bits are tested
+  - The error byte's data check, seek error and equipment bits are tested
     last, the last one found winning.
 
   Returns:

@@ -11,7 +11,7 @@
     with the same caller id is the answer; otherwise an area is created
     for the UID and entered at the front of its chain.  The result is
     the area's id.
-  - The "no free resources" path does not assign the result.
+
 
   Status stored:
     status_$ok: the area was found or created

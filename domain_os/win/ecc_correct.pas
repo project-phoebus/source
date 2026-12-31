@@ -9,8 +9,7 @@
     WIN_ECC_BUF for the purpose.  WIN_$FIXES counts the corrections.
   - With the descriptor-list controller only.
   - With the large virtual memory (`large_vm') the page is mapped at
-    WIN_ECC_BUF and removed after, with no look at another mapping of
-    it.
+    WIN_ECC_BUF and removed after.
 
   Status stored: none.
 }

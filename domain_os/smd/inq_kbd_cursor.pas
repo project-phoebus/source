@@ -10,8 +10,7 @@
     sau9  0x3C474A1A  SMD_$INQ_KBD_CURSOR
 
   - The result is whether the cursor is visible.
-  - For an invalid current unit the position is not written and the
-    result is not assigned.
+
 
   Status stored:
     status_$ok: always, an invalid unit too

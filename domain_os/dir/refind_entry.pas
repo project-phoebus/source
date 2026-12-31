@@ -4,10 +4,8 @@
   Image addresses:
     sau2  0x00E4D8AA  dir_$refind_entry (nested)
 
-  - A page with no entries sets the parent's end flag; otherwise up to 32
-    levels of the path to its last entry go into the parent's path.
-  - The entry not found again crashes the system
-    (status_$naming_internal_error).
+  - A page with no entries sets the parent's end flag; otherwise the
+    path to its last entry goes into the parent's path.
   - Nested in dir_$do_op_dir_readu, whose locals it reaches.
 
   Status stored: none.

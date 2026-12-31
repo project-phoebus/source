@@ -12,7 +12,7 @@
   - Channels 4..7 are the second controller's: their address register
     takes the address in words, their page register the address's bits
     16..23.
-  - The channel is not checked: a caller gives 0..7.
+  - A caller gives a channel of 0..7.
   - With `atbus_dma_iomap' the address is a bus address of the I/O
     map's window from 16#80000: the address registers take it less the
     window's base, and no page register is written.  A cascade channel

@@ -16,7 +16,7 @@
   - The parameters carry the physical addresses of the unit's system
     command and status blocks in its control area (with
     `ring_8025_iomap' their bus addresses, at the region's control
-    page); their interrupt vectors are not set.
+    page).
 
   Status stored:
     status_$ok: the controller is initialized

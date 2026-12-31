@@ -5,8 +5,7 @@
     sau5  0x00E72D86  COLOR_$DISSOC
 
   - Only the owner's call does anything: the instruction queue is
-    drained and the pages COLOR_$MAP wired are unmapped; the statuses
-    are not read.
+    drained and the pages COLOR_$MAP wired are unmapped.
 
   Status stored: none.
 }

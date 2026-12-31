@@ -8,8 +8,8 @@
     subsystem; the plain one has the version and the super-user flag.
   - Granted, the extended form's reply gives the lock result, the
     object's location (marked remote) and the key; the plain form's its
-    handle and word, which an old server's reply does not carry whole.
-  - The reply's packet id is handed back whatever the outcome.
+    handle and word.
+  - The reply's packet id is handed back.
 
   Status stored:
     rem_file_$send_request's status: the request was sent

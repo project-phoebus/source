@@ -5,7 +5,7 @@
     sau9  0x3C446C0C  PROC2_$GET_SIG_MASK
 
   - The blocked, pending and four other signal sets, the signal stack
-    and no-SIGCHLD-on-stop flags; no lock is taken.
+    and no-SIGCHLD-on-stop flags.
 
   Status stored: none.
 }

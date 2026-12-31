@@ -6,7 +6,7 @@
     sau6  0x7807A130  COLOR2_$DISSOC
 
   - Only for the display's owner: the board is waited for and the
-    display has no owner.  COLOR2_$BUSY_WAIT's status is ignored.
+    display has no owner.
 
   Status stored: none.
 }

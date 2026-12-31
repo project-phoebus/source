@@ -7,7 +7,7 @@
     of its bytes from 4, each step the sum times 17 plus the byte.
   - The data go into a network data page, the header into a header
     page, and the packet is queued on the port's socket
-    (NET_IO_$PUT_IN_SOCK).  A NETBUF_$GETVA failure crashes the system.
+    (NET_IO_$PUT_IN_SOCK).
 
   Status stored:
     status_$ok: the packet was queued

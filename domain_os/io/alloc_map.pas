@@ -13,11 +13,8 @@
     into the unit's region list; the result is the region's start.
   - With `mbus_map_64k' the region's page is its start's page plus 192.
   - With `io_atbus_map_windows' only an AT bus unit is allocated: in
-    0..16#80000 for a bus master (io_$attr_bus_master), else from
-    16#80000 to 16#90000, or to 16#A0000 with io_$attr_wide_iomap.  For
-    a unit of another bus va is not assigned, and it is returned and
-    recorded as the region.
-  - The result is assigned only when the region is allocated.
+    0..16#80000 for a bus master (io_$attr_bus_master), else from 16#80000 to
+    16#90000, or to 16#A0000 with io_$attr_wide_iomap.
   - Without the region list (`io_regions') nothing is allocated: the
     result is 0, the status status_$pbu_not_supported.
 

@@ -8,8 +8,7 @@
   - Without the driver a stub: the controller is not in the system.  The
     result is false; the line is never read.
   - With it, true while the line's socket has advanced to the value the
-    next receive waits for.  On a line that is not up the result is not
-    assigned.
+    next receive waits for.
 
   Status stored:
     status_$iic_device_not_in_system: without the driver

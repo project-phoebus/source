@@ -12,9 +12,9 @@
   - The address's MSTE gives the object, the wired flag, the touch count
     and the protection.  Privileged (flag bit 0), the range is unmapped
     in any segment mapped to the object; unprivileged, only where it is.
-  - The object is mapped again from the top as the super-user (ASID 0
+  - The object is mapped again from the top (ASID 0
     for global B when privileged); the result is its address.
-  - The first status test checks only the code word.
+
 
   Status stored:
     MST_$VA_TO_PTE's status: no MSTE (its code not 0)

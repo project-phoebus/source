@@ -4,12 +4,12 @@
     sau5  0x00E3732C  GPU_$COLD_INIT
     sau6  0x7803E8F4  GPU_$COLD_INIT
 
-  - Ends with two register writes to the processor, tried once more after
-    a reset when the first try fails; the status is dropped.
+  - Ends with two register writes to the processor, tried once more after a
+    reset when the first try fails.
   - With `gpu_own_vectors' (base/config.ins.pas) it puts the two
     interrupt handlers in their vectors; with `gpu_reset_registers' it
-    then writes the registers 16#71BA (16#000D) and 16#2007 (the
-    processor's status word with bit 7), their status dropped too.
+    then writes the registers 16#71BA (16#000D) and 16#2007 (the processor's
+    status word with bit 7).
   - In OS_INIT_PROC: gpu_$pio_write and gpu_$reset are .TEXT's, declared
     forward in gpu/gpu.pas.
 

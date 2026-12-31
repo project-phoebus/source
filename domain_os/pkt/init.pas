@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E2F84C  PKT_$INIT
 
-  - The ping server process is created; a failure crashes the system.
+  - The ping server process is created.
 
   Status stored: none.
 }

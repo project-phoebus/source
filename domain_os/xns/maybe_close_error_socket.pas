@@ -6,7 +6,7 @@
 
   - Under XNS_ERROR_$CLIENT_MUTEX the count of users goes down by one;
     at 0 the channel is closed and forgotten (16#FFFF).
-  - With no users the routine returns holding XNS_ERROR_$CLIENT_MUTEX.
+
 
   Status stored: none.
 }

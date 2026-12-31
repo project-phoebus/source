@@ -9,7 +9,7 @@
     sau9  0x3C47C3DC  mst_$unwire_page (module-local)
 
   - MMU_$VTOP finds the physical page, which MMU_$REMOVE unmaps and
-    MMAP_$FREE frees; a page not mapped crashes the system.
+    MMAP_$FREE frees.
   - With the large VM layout MMU_$REMOVE takes the virtual address.
 
   Status stored: none.

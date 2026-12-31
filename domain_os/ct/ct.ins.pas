@@ -303,7 +303,7 @@ var
 function ct_wait(in timeout: integer32; in allow_quit: boolean): integer32;
   extern;
 
-{ RESET_DRIVE - reset the tape controller, or crash. }
+{ RESET_DRIVE - reset the tape controller. }
 procedure reset_drive; extern;
 
 { DO_CTL_CMD - start a control command on the tape controller. }

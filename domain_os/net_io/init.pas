@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E31C98  NET_IO_$INIT
 
-  - An active port 0's driver start entry is called (a bad status
-    crashes the system) and the port marked active as 2.
+  - An active port 0's driver start entry is called and the port
+    marked active as 2.
 
   Status stored: none.
 }

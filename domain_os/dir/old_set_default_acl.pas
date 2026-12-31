@@ -7,8 +7,7 @@
   - For a local one the info block's ACL of the kind is replaced (NIL by
     the kind's default ACL; a block shorter than 16 bytes first gets the
     system defaults), and the new ACL object gains a reference.
-  - The old ACL object, which must be one, is truncated.  Its lookup's
-    location flags are not cleared first, unlike the other two.
+  - The old ACL object, which must be one, is truncated.
 
   Status stored:
     status_$ok: the ACL was set (the last step's status)

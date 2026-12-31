@@ -9,8 +9,8 @@
     sau8  0x03C0F55C  MST_$FIND
     sau9  0x3C410648  MST_$FIND
 
-  - Flags bits 0 and 2 crash the system (a caller's error); bit 1 asks
-    for the page to be wired.
+  - A caller gives flags with bits 0 and 2 clear; bit 1 asks for the
+    page to be wired.
   - Under the PMAP lock a mapped address gives its page (wired as asked);
     otherwise MST_$TOUCH brings it in and its result is returned.
 

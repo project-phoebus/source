@@ -8,8 +8,7 @@
 
   - The reply eventcount is waited for, eight clock ticks at most.
   - With `ethernet_vme': a reply with a nonzero status is an error,
-    except a transmit's whose status, bit 3 aside, is 1 or 2 (that one
-    is good) or another value (that one leaves the status alone).
+    except a transmit's whose status, bit 3 aside, is 1 or 2.
 
   Status stored:
     status_$ok: the reply came

@@ -49,7 +49,7 @@
 |   1. Variable argument counts per syscall (looked up from SVC_$TRAP8_ARGCOUNT)
 |   2. Creates stack frame via LINK instruction
 |   3. Uses loop to copy and validate arguments
-|   4. Negative argcount values skip argument validation entirely
+
 |
 | Address space check:
 |   0xCC0000 = boundary between user and kernel space
@@ -76,11 +76,10 @@
 |   2. Validate syscall number (< 0x38)
 |   3. Create stack frame
 |   4. Look up argument count for this syscall
-|   5. If argcount negative, skip validation (special handling)
-|   6. Validate USP range
-|   7. Loop: copy and validate each argument
-|   8. Look up handler and call it
-|   9. Clean up frame and return via RTE
+|   5. Validate USP range
+|   6. Loop: copy and validate each argument
+|   7. Look up handler and call it
+|   8. Clean up frame and return via RTE
 |----------------------------------------------------------------------
 
         .global SVC_$TRAP8

@@ -340,18 +340,15 @@ fragment.
   a file" store); the Pascal writes each in place.
 - DIR_$DROPU's constant flag word cell is also dir_$do_op_add_bak's
   ACL_$RIGHTS option word 0.
-- dir_$do_op_cname passes a link length and buffer whatever the entry's
-  kind (set only for a soft link); dir_$add_entry reads them only for a
-  kind-4 entry.
+
 - dir_$old_free_slot unlinks its block inline, dir_$old_chain_unlink's
   steps written again.
 - dir_$get_entry_cached turns AST_$GET_DTV's file_$object_not_found
   (16#F0001) into 16#E0033, "directory object not found".
 - dir_$read_canned_root sizes an entry (name_len + 16#19) rounded down
-  to a multiple of 4, with no terminating 0 after the name, where
-  dir_$do_op_dir_readu writes one and sizes from name_len + 16#1A; in
-  the current reply format dir_$do_op_dir_readu clears a type-2 entry's
-  extra longword.
+  to a multiple of 4, where dir_$do_op_dir_readu sizes from
+  name_len + 16#1A; in the current reply format dir_$do_op_dir_readu
+  clears a type-2 entry's extra longword.
 
 ### TODO(pascal)
 

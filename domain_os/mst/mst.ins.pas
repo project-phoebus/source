@@ -67,7 +67,7 @@ procedure mst_$unmap(in uid: uid_$t; in start: integer32;
 { MST_$MAP_SPECIAL - map an object's special segments into an address
   space (the SAU9's; its caller MONO9_$ASSOC).  Every argument by
   address: the segment and the count words, the UID, the ASID word
-  (zero crashes the system) and the status; the address in A0.  The
+  (not zero) and the status; the address in A0.  The
   segment is a pinteger: the body widens it unsigned for the address
   (mst/map_special.pas). }
 function mst_$map_special(in seg: pinteger; in count: integer;
@@ -167,7 +167,7 @@ const
 
 const
   { 16#40004 "reference to illegal address" (stcode.db.10.2):
-    OS_$INSTALL_DISPLAY_ASTE crashes with it (a constant cell). }
+    OS_$INSTALL_DISPLAY_ASTE's (a constant cell). }
   status_$reference_to_illegal_address = 16#00040004;
   { 4000F "invalid va for install of io page" and 40011 "asid 0 is
     illegal for this mapping" (MST_$INSTALL_IOPPN). }
@@ -337,7 +337,7 @@ procedure mst_$get_private_size(in asid: pinteger;
 const
   { 16#40005, "reference to out-of-bounds address" (stcode.db.10.2; the
     name from the text, as status_$reference_to_illegal_address's above):
-    MST_$FIND crashes with it (a constant cell). }
+    MST_$FIND's (a constant cell). }
   status_$reference_to_out_of_bounds_address = 16#00040005;
 
 { MST_$FIND - the physical page of a virtual address, touching it in if
@@ -350,8 +350,7 @@ function mst_$find(virt_addr: integer32; flags: integer): integer32;
 const
   { 16#4000E, "virtual memory resources exhausted" (stcode.db.10.2; the
     name from the text, as status_$reference_to_illegal_address's above):
-    MST_$INIT's nested mst_init_page crashes with it when MMAP_$ALLOC_FREE
-    finds no page (a constant cell). }
+    MST_$INIT's nested mst_init_page has it as a constant cell. }
   status_$virtual_memory_resources_exhausted = 16#0004000E;
 
   { 16#40006, "no asid is available" (stcode.db.10.2): MST_$ALLOC_ASID
@@ -360,7 +359,7 @@ const
 
   { 16#40003, "no space available" (stcode.db.10.2): MST_$MAP_CANNED and
     MST_$MAP_CANNED_AT store it when the segments asked for are in use;
-    MST_$ALLOC_ASID's asid-base search stores it; OS_$INIT crashes with it
+    MST_$ALLOC_ASID's asid-base search stores it; OS_$INIT has it too
     (os/init.pas).  Its one home (os/os.pas includes this insert before
     os/os.ins.pas). }
   status_$mst_no_space_available = 16#00040003;
@@ -440,9 +439,8 @@ procedure mst_$invalidate(in va: linteger; in length: integer32;
 
 const
   { MST_$UNMAP_PRIVI's mode bit 3 (16#8): MST_$UNMAP_GLOBAL passes it with
-    bit 1, and nothing else sets it; MST_$UNMAP_PRIVI never tests it (its
-    bit tests are of bits 0, 1, 2 and 4 only).  The name is after the
-    map's UNMAP_GLOBAL. }
+    bit 1, and nothing else sets it.  The name is after the map's
+    UNMAP_GLOBAL. }
   mst_unmap_global = 16#0008;
 
   { MST_$PRIV_SET_TOUCH_AHEAD_CNT's special counts, its `case' labels (a
@@ -516,9 +514,8 @@ const
     "object is not mapped". }
   status_$mst_object_is_not_mapped = 16#00040007;
 
-  { 16#4000C: MST_$WIRE_AREA crashes the system with it when the page
-    count passes the caller's maximum (a constant cell).  stcode.db.10.2's
-    text "ppn list overflow". }
+  { 16#4000C: MST_$WIRE_AREA's (a constant cell).  stcode.db.10.2's text
+    "ppn list overflow". }
   status_$ppn_list_overflow = 16#0004000C;
 
 { ---- The forward page tables' MST_ routines (the large VM layout). ---- }

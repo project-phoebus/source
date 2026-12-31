@@ -10,9 +10,7 @@
     the channel lock, each channel the address space opened is closed
     as ETHERNET_$SVC_CLOSE closes it; then, under the unit's lock, the
     users drop by the channels closed, as there.
-  - A failed multicast reload is not counted; a failed reconfigure
-    counts in the eth_stat_errors count.
-  - The driver is unwired once however many channels were closed.
+  - A failed reconfigure counts in the eth_stat_errors count.
 
   Status stored: none.
 }

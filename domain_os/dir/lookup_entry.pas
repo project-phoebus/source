@@ -5,7 +5,7 @@
 
   - As super-user, the directory opened for reading; a file's UID is
     marked cacheable unless it is a mount point (then the mounted UID).
-    Another entry type crashes the system.
+
   - A name missing from the root is asked of the network and added to
     the local root (its capitals folded to lower case).
   - Nested in dir_$do_op_get_entryu, whose parameters it reads.

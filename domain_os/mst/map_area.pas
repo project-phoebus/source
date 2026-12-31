@@ -14,7 +14,7 @@
     touch count 1).
   - A failed map deletes the area; else the UID goes back.  The result
     is the mapped address.
-  - When AREA_$CREATE fails the result is not written.
+
 
   Status stored:
     AREA_$CREATE's or mst_$alloc_segs' status: in either case

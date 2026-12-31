@@ -14,7 +14,7 @@
     arguments, unless M<n>); T a tab; X blanks; ( ) a repeat group; % a
     percent; / a newline; . a newline and the end; $ the end.
   - Too many modifiers, or 200 characters of control string, end the
-    text with "??"; the text is as long as the furthest tab.
+    text with "??".
 
   Status stored: none.
 }
@@ -357,7 +357,7 @@ begin
         if text_length > max_written then
           max_written := text_length;
 
-        { blanks up to the column, no capacity check }
+        { blanks up to the column }
         if width > max_written then
           for k := max_written + 1 to width - 1 do
             text[k] := ' ';

@@ -14,7 +14,7 @@
     header; a page already wired is accepted, and then not unwired.
   - The queue is started (MT_$SIO) when the unit is pending and the
     controller is not busy.
-  - A length of 16#8000 or more is taken as 0 or less.
+
 
   Status stored:
     status_$ok: the unit was checked, or the request queued

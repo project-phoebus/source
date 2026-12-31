@@ -4,8 +4,8 @@
     sau2  0x00E5DC42  FILE_$SET_TROUBLE
 
   - The trouble attribute (2) is set to true through
-    FILE_$SET_ATTRIBUTE, asking for no rights and all options.  The
-    second argument is not read.
+    FILE_$SET_ATTRIBUTE, with all options.  The second argument is not
+    read.
 
   Status stored:
     file_$set_attribute's status: in either case

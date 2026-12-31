@@ -11,8 +11,7 @@
 
   - Each page from start_va's to end_va's is wired by MST_$WIRE and its
     number stored in page_list, page_count counting them.
-  - More pages than max_pages ("ppn list overflow") or a failed wire
-    crash the system.
+  - max_pages is the most page_list holds.
 
   Status stored: none.
 }

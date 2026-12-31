@@ -158,8 +158,8 @@ type
     bit 31, cleared and set on the longword's high byte; on a disked
     boot the other 31 bits one field, set to 1 (a constant store into a
     sub-word field); on a diskless one bits 25..20 cleared on the high
-    word, and the low 20 bits the mother node (an unmasked merge: the
-    node linteger). }
+    word, and the low 20 bits the mother node (the node linteger, which
+    fits in 20 bits). }
   os_$init_loc_t = packed record
     case integer of
       1: (all: integer32);
@@ -326,8 +326,7 @@ var
   paged_end: linteger;                    { register-held at first }
   unwired_data: linteger;                 { register-held at first }
   status: status_$t;
-  map_desc: os_$init_loc_t;               { never written before the five
-                                            calls (kept) }
+  map_desc: os_$init_loc_t;
   vtop_va: integer32;
   vtop_ppn: integer32;
 %if tape_boot %then
@@ -970,8 +969,8 @@ begin
   end
   else begin
     { the descriptor names the mother node:
-      bit 31 set, bits 25..20 cleared on the high word, the node merged
-      unmasked into bits 19..0 }
+      bit 31 set, bits 25..20 cleared on the high word, the node written
+      into bits 19..0 (it fits in 20 bits) }
     map_desc.remote := true;
     map_desc.bits_25_20 := 0;
     map_desc.node := diskless.mother_node;
@@ -1208,8 +1207,7 @@ begin
     (the record compare), the file is grown to the pageable range and
     the OS paged into it, segment by segment }
   if network_$paging_file_uid <> os_wired_$uid then begin
-    { the length an expression temporary; no
-      status test }
+    { the length an expression temporary }
     file_$set_len(network_$paging_file_uid, paged_end - unwired_proc,
                   status);
 
@@ -1380,7 +1378,7 @@ begin
 
   { the working directory, the root; the path a
     constant cell ('/', padded with a blank), the length a pooled cell
-    (1); no status test }
+    (1) }
   name_$set_wdir('/', 1, status);
 
   { process 2's entry PC from PROC2_$INIT, then its

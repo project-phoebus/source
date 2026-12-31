@@ -4,8 +4,8 @@
   Image addresses:
     sau7  0x3C4B8AFC  SCSI_$SET_SYS_DEVICE
 
-  - With the mailbox host adapter: the record gets the system device
-    flag and the command routine; scsi_get_tinfo's status is replaced.
+  - With the mailbox host adapter: the record gets the system device flag and
+    the command routine.
 
   Status stored:
     status_$ok: the device is a system device

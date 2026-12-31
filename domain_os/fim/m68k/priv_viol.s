@@ -12,7 +12,7 @@
  * 68000 still uses it.  When the violating opcode is 0x40Cx the handler
  * steps the stacked PC over the instruction (2 bytes, plus the extension
  * words of the <ea> from the length table) and returns - the move itself is
- * not emulated, so the destination is left unwritten.  Anything else is a
+ * not emulated.  Anything else is a
  * fault through the common fault entry at 0x00E213A0, whose three inline
  * descriptor words follow the call.
  *

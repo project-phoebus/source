@@ -15,8 +15,7 @@
   - A packet for another node or for all is sent with RING_$SENDP under
     the NET_IO lock (result its transmit status); one for this node or
     for all is put into the channel's own socket.
-  - A NETBUF_$GETVA failure crashes the system; a fault returns the
-    pages taken.
+  - A fault returns the pages taken.
 
   Status stored:
     status_$ok: the packet was put into the channel's socket only

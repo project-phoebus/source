@@ -11,7 +11,7 @@
   - The wait is done with the lock released.  The entries are then
     undone, last first; the lowest one reached is the result, else the
     round is repeated.
-  - The fault path frees the waiter records recorded so far.
+
 
   Status stored:
     status_$ok: an entry was reached
@@ -252,7 +252,7 @@ begin
     fim_$rls_cleanup(cleanup_rec);
   end
   else begin
-    { a fault: free the records recorded }
+    { a fault }
     for i := 1 to waiters.n_filled do begin
       widx := waiters.idx[i];
       if (widx <> 0) and then (widx <= 16#E0) then begin

@@ -66,10 +66,9 @@ type
   dxm_$entry_ptr_t = ^dxm_$entry_t;
 
   { A queue's ring of entries, reached through the queue's pointer and
-    indexed from 0 (no displacement).  The two rings have 64 and 32
-    entries (dxm/dxm.pas, the data); one pointer type serves both, so
-    the array is the one-element formal of tty_$chars_t
-    (tty/tty.ins.pas), indexed beyond its bound. }
+    indexed from 0 (no displacement).  The two rings have 64 and 32 entries
+    (dxm/dxm.pas, the data); one pointer type serves both (as tty_$chars_t,
+    tty/tty.ins.pas). }
   dxm_$entries_t = array[0..0] of dxm_$entry_t;
   dxm_$entries_ptr_t = ^dxm_$entries_t;
 

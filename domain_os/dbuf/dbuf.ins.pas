@@ -22,7 +22,7 @@ const
   dbuf_min_buffers = 6;
   dbuf_max_buffers = 64;
 
-  { DBUF_$SET_BUFF's crash statuses, constant cells after its code:
+  { DBUF_$SET_BUFF's statuses, constant cells after its code:
     stcode.db.10.2's "bad free" and "bad ptr" (subsystem 16#0C). }
   os_dbuf_bad_free_err = 16#000C0002;
   os_dbuf_bad_ptr_err  = 16#000C0001;
@@ -85,9 +85,7 @@ type
 
   { The eight-longword header the routines hand to DISK_$READ and
     DISK_$WRITE, built in a 0x20-byte frame area: the identity in the
-    first 12 bytes, the block type at +0x10 and a zero byte after it.
-    The other bytes are never written by DBUF (they are whatever the
-    frame held). }
+    first 12 bytes, the block type at +0x10 and a zero byte after it. }
   dbuf_$hdr_t = record
     ident: dbuf_$ident_t;                 { 0x00 }
     unused_0c: integer32;                 { 0x0C }

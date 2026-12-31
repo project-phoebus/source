@@ -7,9 +7,9 @@
 
   - While NETBUF_$GET_HDR_COND finds none, the network process (type 7)
     waits netbuf_$delay_time, counting the delay, and retries.
-  - Any other process gets a new page from WP_$CALLOC and NETBUF_$GETVA
-    (a bad status crashes the system), counted, made uncached with
-    `netbuf_cache_inhibit', cleared, its physical address stored.
+  - Any other process gets a new page from WP_$CALLOC and NETBUF_$GETVA,
+    counted, made uncached with `netbuf_cache_inhibit', cleared, its
+    physical address stored.
 
   Status stored: none.
 }

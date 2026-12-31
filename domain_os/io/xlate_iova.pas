@@ -9,8 +9,7 @@
     sau7  0x3C41E4D8  IO_$XLATE_IOVA
     sau8  0x03C1BAF4  IO_$XLATE_IOVA
 
-  - The result is the bus's xlate_iova answer, a physical page number;
-    for a unit not acquired it is not set.
+  - The result is the bus's xlate_iova answer, a physical page number.
 
   Status stored:
     io_$check_unit's status: always

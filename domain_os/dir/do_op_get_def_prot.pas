@@ -4,8 +4,7 @@
   Image addresses:
     sau2  0x00E51CF6  dir_$do_op_get_def_prot
 
-  - As super-user, the directory opened for reading (mode 1, no rights
-    asked).
+  - The directory opened for reading (mode 1).
 
   Status stored:
     dir_$read_def_prot's status: the directory was opened

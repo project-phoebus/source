@@ -72,8 +72,7 @@ Routines, in image order:
 - len_p's frame slot is written only for the call that passes it by
   address; VFMT_$WRITE's count is len itself (its frame has no room for
   a second word).
-- The modifier loop has no NUL test: it runs to a terminator, or to the
-  "??" exit after ten characters.
+
 
 ### TODO(pascal)
 

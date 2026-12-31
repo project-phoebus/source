@@ -3,12 +3,10 @@
   Image addresses:
     sau2  0x00E87C34  ROUTE_$SEND_USER_PORT
 
-  - The packet's copies (NET_IO_$COPY_PACKET) are queued on the user
-    port's socket, counted by queue depth; a socket of no user port
-    crashes the system.
+  - The packet is copied (NET_IO_$COPY_PACKET) and queued on the user
+    port's socket, counted by queue depth.
   - xmit_status is the module's sequence word on a put, else 0.
-  - The socket gets the caller's header and first data page; the copies
-    are returned only when the put fails.
+
 
   Status stored:
     net_io_$copy_packet's status: the packet was queued, or not copied

@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E5DB7A  FILE_$DELETE_FORCE
 
-  - The "force" entry passes FILE_$DELETE's flags 3.
+  - file_$delete_int with the flags 3.
 
   Status stored:
     file_$delete_int's status: in either case

@@ -8,8 +8,7 @@
     dir_$old_create_obj locks the new directory through them.
   - A failed entry backs the new object out (both default ACLs UID_$NIL,
     its pages truncated, new_dir_uid UID_$NIL).
-  - Super-user mode, which name_$lock_dir entered, is left (not after
-    the bad-leaf refusal).
+  - Super-user mode, which name_$lock_dir entered, is left.
 
   Status stored:
     dir_$old_add_entry's status: the object was created

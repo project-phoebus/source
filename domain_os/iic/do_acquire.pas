@@ -6,11 +6,10 @@
 
   - A line that is free only.  A new guardian process serves the line;
     once it is ready it is asked to start the line.  A line that started
-    (a self test failure included) is up and owned by asid; an owner
+    is up and owned by asid; an owner
     other than 0 gets the PROC2 cleanup handler 10.  A line that did not
     start is stopped again.
-  - When the guardian process cannot be created the status is the
-    request's status, which nothing has set.
+
 
   Status stored:
     the guardian's status: the line was started, or not

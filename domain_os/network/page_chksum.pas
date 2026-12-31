@@ -7,10 +7,10 @@
     sau8  0x03C1065A  GET_CHKSUM
     sau9  0x3C41176E  GET_CHKSUM
 
-  - The page is mapped into the network buffer window (a failure
-    crashes the system), summed with NETWORK_$GET_CHKSUM and unmapped,
-    and its frame's referenced bit cleared with MMU_$CLR_USED (with
-    `pft_mmu'; elsewhere the bit is the page table's, not cleared here).
+  - The page is mapped into the network buffer window, summed with
+    NETWORK_$GET_CHKSUM and unmapped, and its frame's referenced bit
+    cleared with MMU_$CLR_USED (with `pft_mmu'; elsewhere the bit is the
+    page table's, not cleared here).
   - A map symbol without `$'.
 
   Status stored: none.

@@ -4,9 +4,8 @@
     sau2  0x00E72184  DXM_$ADD_SIGNAL_CALLBACK
 
   - The record's routine, PROC2_$SIGNAL_OS (0) or
-    PROC2_$SIGNAL_PGROUP_OS (1), is called with the indexed process's
-    UID, the signal and its parameter; its status is not looked at.
-  - Neither index is checked.
+    PROC2_$SIGNAL_PGROUP_OS (1), is called with the indexed process's UID, the
+    signal and its parameter.
   - Its static, 8 bytes in DATA$, holds the two routines' addresses as
     univ_ptr (their headings differ).
 

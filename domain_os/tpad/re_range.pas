@@ -6,7 +6,7 @@
     sau6  0x78072630  TPAD_$RE_RANGE
     sau7  0x3C47CFA8  TPAD_$RE_RANGE
 
-  - TPAD_$RE_RANGE_UNIT for the current unit; its status is ignored.
+  - TPAD_$RE_RANGE_UNIT for the current unit.
 
   Status stored: none.
 }

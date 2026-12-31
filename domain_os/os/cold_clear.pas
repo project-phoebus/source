@@ -4,8 +4,7 @@
     sau7  0x01002958  cold_clear (module-local)
     sau9  0x04003068  cold_clear (module-local)
 
-  - p is the table's physical address, len its length in bytes; the
-    loop clears the longwords 0 .. len div 4.
+  - p is the table's physical address, len its length in bytes.
 
   Status stored: none.
 }

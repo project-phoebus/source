@@ -66,8 +66,7 @@ var
     get_buffer := ok;
   end;
 
-  { wait_buffer - wait for a window, 15 ticks at a time; after 240 ticks
-    the system crashes. }
+  { wait_buffer - wait for a window, 15 ticks at a time. }
   procedure wait_buffer(out buf: integer32);
   var
     deadline: integer32;

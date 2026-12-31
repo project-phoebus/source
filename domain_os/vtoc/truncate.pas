@@ -9,8 +9,7 @@
     UID cache; truncating clears the roots beyond the kept length.
   - The direct blocks and the three indirect trees beyond it are freed
     (the nested walk); the count freed is handed back.
-  - size is not read, and the third tree is walked whatever the kept
-    length.
+  - size is not read.
 
   Status stored:
     status_$ok: the map was truncated (the last step's status)
@@ -58,8 +57,7 @@ var
       collected (level 1 into VTOC_'s free list) and cleared; every five
       subtrees the block is written back and the level-1 blocks freed or
       the subtrees walked.  A whole tree's block is freed itself.
-    - Nested in VTOCE_$TRUNCATE, whose locals it reaches; its own status
-      parameter is never written.
+    - Nested in VTOCE_$TRUNCATE, whose locals it reaches.
 
     Status stored (in VTOCE_$TRUNCATE's status):
       the DBUF and BAT routines' statuses: always }

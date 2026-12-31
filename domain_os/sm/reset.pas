@@ -6,11 +6,8 @@
     sau5  0x00E6EEAA  sm_$reset (module-local)
     sau6  0x7807634E  sm_$reset (module-local)
 
-  - The controller is probed and reset five times, and each drive then
-    reset; the probe's and the drives' statuses are not returned.
-  - A PBU_$ENABLE_DEVICE failure crashes the system.  The DCTE argument
-    is not read.
-  - The first loop does not stop when a reset succeeds.
+  - The controller is probed and reset five times, and each drive then reset.
+  - The DCTE argument is not read.
 
   Status stored:
     status_$ok: the drives were reset

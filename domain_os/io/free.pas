@@ -8,9 +8,8 @@
     sau7  0x3C41E8F6  IO_$FREE
     sau8  0x03C1BEFC  IO_$FREE
 
-  - The range of the bus's map starting at iova is freed
-    (io_$free_region, which crashes the system for a start it does not
-    find).  With the PBU only.
+  - The range of the bus's map starting at iova is freed (io_$free_region).
+    With the PBU only.
 
   Status stored:
     io_$check_unit's status: always

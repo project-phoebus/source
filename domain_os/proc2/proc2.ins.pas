@@ -400,8 +400,7 @@ type
     (no_cld_stop; proc2/proc2_data.ins.pas proc2_$flags_t).  The record
     is 16#20 bytes: PROC2_$SET_SIG_MASK takes two of them by value and
     copies each in as 8 longwords, where a 16#1E-byte record would copy
-    7 longwords and a word; PROC2_$GET_SIG_MASK leaves the last word
-    alone (unused_1e; the other tree's record ends at 16#1E). }
+    7 longwords and a word. }
   proc2_$sig_mask_t = record
     blocked: proc2_$sig_blocked_t;        { 0x00 }
     pending: proc2_$sig_set_t;            { 0x08 }
@@ -472,8 +471,7 @@ type
     array's), and the clock alone into the PROC1 half's cpu.total; for a
     live process it fills the same 20 bytes field by field:
     PROC1_$GET_ANY_CPU_USAGE's clock and its two longwords, the constant
-    16#411C, the word after the clock never written (the null block
-    clears all but that word).  The last 12 bytes are one object: the
+    16#411C.  The last 12 bytes are one object: the
     cleanup copies them from the creation record as a block (dpc's code
     for a 12-byte record assignment), after updating the record's copy
     field by field; proc2_$build_info_internal clears them as a run.  So
@@ -508,7 +506,7 @@ type
     field names but exit's pair): built in PROC2_$WAIT's frame by its two
     helpers and copied out whole (26 longwords, dpc's code for a
     16#68-byte assignment).  The child's parent's UID or UID_$NIL, its
-    own UID, three booleans, the last byte not written. }
+    own UID, three booleans. }
   proc2_$wait_result_t = record
     entry_60: proc2_$wait_data_t;         { 0x00 }
     parent_uid: uid_$t;                   { 0x38 }
@@ -566,9 +564,8 @@ const
   proc2_$is_current = 16#00190004;
   { The SR10.2 status-code database's "(190013) internal error" and
     "(190014) process is already an orphan", the other tree's names:
-    PROC2_$MAKE_ORPHAN crashes with the first when the sibling chain
-    ends before the process, and stores the second for a process with no
-    parent. }
+    PROC2_$MAKE_ORPHAN has the first as a constant cell, and stores the
+    second for a process with no parent. }
   status_$proc2_internal_error = 16#00190013;
   status_$proc2_already_orphan = 16#00190014;
 

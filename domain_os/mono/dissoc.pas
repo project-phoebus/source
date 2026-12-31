@@ -4,8 +4,7 @@
     sau7  0x3C48458A  MONO_$DISSOC
     sau8  0x03C79E36  MONO_$DISSOC
 
-  - Only the owner gives the board up; its registers stay mapped in its
-    address space.
+  - Only the owner gives the board up.
 
   Status stored:
     status_$ok: always

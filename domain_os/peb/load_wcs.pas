@@ -17,8 +17,7 @@
   - With an MC68881 or a pending save area, a file is created, locked
     and 18810 bytes of it mapped as the FP save area.
   - Otherwise, with the board installed, /sys/peb2_microcode is mapped
-    and written into the WCS, each entry read back (a mismatch crashes
-    the system).
+    and written into the WCS, each entry read back.
   - After each step the nested check prints a warning and ends the
     routine when the step failed.
   - Without `peb_board' (base/config.ins.pas) only the save area's arm;

@@ -6,7 +6,7 @@
     sau6  0x780724C6  TPAD_$SET_CURSOR
     sau7  0x3C47CE3A  TPAD_$SET_CURSOR
 
-  - TPAD_$SET_UNIT_CURSOR for the current unit; its status is ignored.
+  - TPAD_$SET_UNIT_CURSOR for the current unit.
 
   Status stored: none.
 }

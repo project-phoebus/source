@@ -43,8 +43,7 @@ var
 
     - The pool is reset (audit_$alloc of 0, with the parent's status)
       and the buckets cleared.
-    - The loop clears the buckets 1..37; the lookups use 0..36
-      (UID_$HASH's remainder by 37).
+
     - The SAU2 frame has 4 bytes no object explains (the stand-in
       unused_c; see the TODO(pascal) in audit/init.pas).
 

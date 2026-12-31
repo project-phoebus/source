@@ -33,7 +33,7 @@ begin
   pbu_$enable_device(ct_pbu_unit, status);
 end;
 %else
-{ RESET_DRIVE - reset the tape controller, or crash.
+{ RESET_DRIVE - reset the tape controller.
 
   Image addresses:
     sau5  0x00E771B2  RESET_DRIVE
@@ -41,8 +41,7 @@ end;
 
   - Up to three tries of the reset command and a 480-tick wait (no
     quit); success or a warning ends it, as does "controller timeout".
-  - Three failures with a positive status code other than "controller
-    timeout" crash the system with that status.
+
 
   Status stored: none.
 }

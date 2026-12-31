@@ -27,7 +27,7 @@ function win_$sense_general_status(unit: pinteger;
 var
   first: integer32;
   status: integer32;
-  in_param: pinteger;                     { never written }
+  in_param: pinteger;
 begin
   { nothing to clear }
   if (general_status.gen & 16#30) = 0 then begin

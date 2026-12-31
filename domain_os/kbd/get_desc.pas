@@ -8,7 +8,7 @@
 
   - Line 0, the console, has its discipline set to 1 when it is
     another.
-  - On the error exits the result is not assigned.
+
   - A fragment of the OS_TERM module, not of KBD (term/os_term.pas
     includes it).
 

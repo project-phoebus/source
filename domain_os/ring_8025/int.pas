@@ -10,8 +10,7 @@
     the adapter asks for (bit 0 of the status byte at 4) is made by the
     host: its direction, length and physical address read a byte at a
     time from the byte at 2, then the words moved through the data word,
-    a page at a time through the map page of the auxiliary area.  The
-    adapter still asking for one is a crash.
+    a page at a time through the map page of the auxiliary area.
   - With `ring_8025_dma_channel' the adapter makes its transfers itself:
     there is no transfer, no read of the bytes at 4 and 5, and every
     interrupt is the system interface's.

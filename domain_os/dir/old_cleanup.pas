@@ -4,7 +4,6 @@
   Image addresses:
     sau2  0x00E54B2A  DIR_$OLD_CLEANUP
 
-  - name_$unlock_dir's status is not looked at.
 
   Status stored: none.
 }

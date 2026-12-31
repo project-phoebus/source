@@ -14,11 +14,10 @@
   - A world entry follows when the world rights are not empty.
   - A placed entry with rights bit 5 is marked: its number goes into
     the header, or with `flag' its rights become the subsystem mask.
-  - The size check leaves out a world entry with bit 4; the append
-    writes it.
+
 
   Status stored:
-    status_$acl_is_full: more than 22 entries (nothing else is written)
+    status_$acl_is_full: more than 22 entries
 }
 
 procedure acl_$prim_create_internal(in prot: acl_$prot_data_t;
@@ -137,8 +136,7 @@ var
       sau2  0x00E45154  acl_$pci_subsys_rights (nested)
 
     - Nested in acl_$prim_create_internal, whose acl_type it reads.
-    - For an ACL type neither the file nor the directory type, r is not
-      assigned.
+
 
     Status stored: none. }
 

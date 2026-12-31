@@ -11,7 +11,7 @@
   - A physical page is allocated and the diskless partner asked for the
     page.  On success its 1 KB is copied into the caller's buffer
     through AST_$ZERO_BUFF, and the page freed.
-  - The caller is told nothing: the status is a value parameter.
+
   - With the large VM layout MMU_$REMOVE takes the virtual address.
 
   Status stored: none.

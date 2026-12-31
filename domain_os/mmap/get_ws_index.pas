@@ -9,7 +9,7 @@
     sau9  0x3C40E9A2  MMAP_$GET_WS_INDEX
 
   - The address space's entry of MMAP_$WS_OWNER.
-  - pid 0 passes the test and reads MMAP_$WSL_HI_MARK as entry 0.
+
 
   Status stored:
     status_$ok: the index was returned

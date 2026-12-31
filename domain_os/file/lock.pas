@@ -4,8 +4,7 @@
     sau2  0x00E5EB20  FILE_$LOCK
 
   - FILE_$LOCK_D's shape with a slot of its own (cleared first) and the
-    flags 16#24; the caller's lock_info is never touched.  With auditing
-    on, the request is logged.
+    flags 16#24.  With auditing on, the request is logged.
 
   Status stored:
     file_$priv_lock's status: in either case

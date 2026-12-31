@@ -4,8 +4,8 @@
     sau2  0x00E5E2C2  FILE_$SET_DTU_F
 
   - The time given becomes attribute 24 through FILE_$SET_ATTRIBUTE,
-    asking for no rights and all options.  An old-format object gets it
-    rounded up to a whole high part as attribute 10.
+    with all options.  An old-format object gets it rounded up to a
+    whole high part as attribute 10.
 
   Status stored:
     file_$set_attribute's status: the time was set, or not

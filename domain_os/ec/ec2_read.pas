@@ -4,7 +4,7 @@
     sau2  0x00E42C7C  EC2_$READ
 
   - An address above 1000 is read directly; a smaller value is an EC2
-    number, read by EC2_$GET_VAL (its status ignored).
+    number, read by EC2_$GET_VAL.
 
   Status stored: none.
 }

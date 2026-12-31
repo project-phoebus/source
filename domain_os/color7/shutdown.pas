@@ -4,7 +4,7 @@
     sau7  0x3C48495C  COLOR7_$SHUTDOWN
 
   - The current process takes the registers over and gives them back
-    (COLOR7_$DISSOC); the status is dropped.
+    (COLOR7_$DISSOC).
 
   Status stored: none.
 }

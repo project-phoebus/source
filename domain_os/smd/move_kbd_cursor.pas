@@ -9,10 +9,10 @@
     sau9  0x3C4751EE  SMD_$MOVE_KBD_CURSOR
 
   - The tracking list is emptied after the move.
-  - The move's status is overwritten by the second call's.
+
 
   Status stored:
-    smd_$clr_trk_rect's status: always (it overwrites the move's)
+    smd_$clr_trk_rect's status: always
 }
 
 procedure smd_$move_kbd_cursor(in pos: smd_$pos_t; out status: status_$t);

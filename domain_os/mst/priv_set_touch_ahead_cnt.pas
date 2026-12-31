@@ -14,8 +14,7 @@
     region and its MST words have pages of MSTEs.
   - Under the ASID lock each segment's count is read and, unless the
     call is a query, set to n; the old count is returned.
-  - An empty MST word returns an index as the old count; the illegal
-    exits do not write it.
+
 
   Status stored:
     status_$ok: done

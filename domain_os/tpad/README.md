@@ -60,7 +60,7 @@ instructions at other addresses.
 Every routine is global (a map symbol) and takes its arguments by
 address (the default convention).  Each plain routine is a wrapper of
 the `_UNIT` one after it: it passes `tpad_$unit` and its own slots on
-(a forward call) with a status local it drops.  TPAD_$SET_PUNCH_IMPACT
+(a forward call) with a status local.  TPAD_$SET_PUNCH_IMPACT
 and TPAD_$INQ_DTYPE are functions.  The foreign headings are in
 `smd/smd.ins.pas` (SMD_$N_DEVICES, SMD_$INQ_DISP_INFO, SMD_$LOC_EVENT,
 `smd_$pos_t`, `smd_$display_type_t`, `smd_disp_info_result_t`,

@@ -153,8 +153,8 @@ ROADRUNNER:                             | 0x3C4290EC
 |        A2 its segment's page map (OS_PMAPS + segment * 0x80; segment 0
 |        at OS_PMAPS + 0x40000), D3.w the page's offset in it (page * 4),
 |        D6 the caller's SR, the interrupts masked
-|   An address between 32 KB and GLOBAL_B crashes the system ("va not in
-|   valid mmu manager range").  Uses D1, D2.
+|   An address lies below 32 KB or from GLOBAL_B on ("va not in valid mmu
+|   manager range").  Uses D1, D2.
 mmu_$locate:
         clr.l   %d1                             | 3c4290ee  4281
         move.l  #0xFFFF8000,%d2                 | 3c4290f0  243c ffff 8000
@@ -187,7 +187,7 @@ mmu_$locate:
         ori.w   #0x700,%sr                      | 3c429144  007c 0700
         rts                                     | 3c429148  4e75
 
-| The two crashes: "va not in valid mmu manager range" (16#00070002), and
+| The two statuses: "va not in valid mmu manager range" (16#00070002), and
 | "va does not have os_pmap" (16#00070003) with the caller's SR back.
 | CRASH_SYSTEM does not return; the loop is the image's.
 mmu_$bad_va:
@@ -208,8 +208,8 @@ mmu_$st_no_os_pmap:
 | ASID's eight special segments (0x3BF80000..0x3BFFFFFF).
 |   (28,SP) the page number   (32,SP) the address
 |   (36,SP) the ASID, a word  (39,SP) the protection, a byte
-| (after the six saved registers).  ASID 0 or an address outside the
-| special segments crashes the system.  The segment descriptor is the
+| (after the six saved registers).  The ASID is not 0 and the address is
+| in the special segments.  The segment descriptor is the
 | ASID's (SMAPS + ASID * 0x3B800 + 0x3B780 + segment * 8), the page map
 | OS_PMAP_SPECIAL + segment * 0x80; then MMU_$INSTALL's code.
 MMU_$INSTALL_SPECIAL:

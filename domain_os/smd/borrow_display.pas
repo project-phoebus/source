@@ -13,8 +13,8 @@
     (SMD_$SEND_RESPONSE).
   - Granted, the caller becomes the borrower and the unit its display
     unit, and the display is put in its initial state.
-  - full also clears a monochrome display to its limits (a failure
-    crashes the system); without it the keyboard cursor is cleared.
+  - full also clears a monochrome display to its limits; without it
+    the keyboard cursor is cleared.
     With `display_devices' (base/config.ins.pas) the display is not
     cleared.
 

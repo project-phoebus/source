@@ -4,8 +4,7 @@
     sau2  0x00E42224  pgroup_find_by_upgid (module-local)
 
   - The 70 slots in use are scanned for the UNIX group id; the result is
-    the index, 0 for none.  The compare is mixed: the id widened signed,
-    the table's unsigned.
+    the index, 0 for none.
 
   Status stored: none.
 }

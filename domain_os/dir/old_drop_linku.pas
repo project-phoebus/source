@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E57924  DIR_$OLD_DROP_LINKU
 
-  - The super-user mode name_$lock_dir entered is left (not on the bad
-    leaf's early return).
+  - The super-user mode name_$lock_dir entered is left.
 
   Status stored:
     name_$unlock_dir's status: the unlink worked

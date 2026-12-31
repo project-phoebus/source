@@ -97,9 +97,8 @@ type
     which these two do not use.  WHO_NOTOPO writes the version and type
     as one longword, then the args' param1, param2 and param3 at +0x08,
     +0x0C and +0x14; WHO_REMOTE the version and type as words, the node
-    at +0x04, and either the hop word at +0x08 or the args' param1,
-    param2, forwarded, count and param3.  The bytes neither writes are
-    what the frame held. }
+    at +0x04, and either the hop word at +0x08 or the args' param1, param2,
+    forwarded, count and param3. }
   asknode_$who_request_t = record
     version: integer;                     { 0x00 }
     req_type: integer;                    { 0x02 }

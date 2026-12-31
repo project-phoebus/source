@@ -9,7 +9,7 @@
     term_$disc_enable_alt when the display TTY is not in use, and the
     display unblanked (with `display_driver').
   - A fragment of the OS_TERM module (term/os_term.pas), not of TTY.
-  - On the two error exits the result is not assigned.
+
 
   Status stored:
     term_$get_real_line's status: the line was mapped, or not

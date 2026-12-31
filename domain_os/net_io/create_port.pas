@@ -9,7 +9,7 @@
   - A local port's socket word is its number; a user port gets a free
     ROUTE_$USER_STAT record and a socket.  The creating address space is
     recorded and the cleanup handler registered.
-  - The statistics clear runs 145 times.
+
 
   Status stored:
     status_$ok: the port was created

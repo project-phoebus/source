@@ -4,9 +4,7 @@
   Image addresses:
     sau2  0x00E4A800  REM_NAME_$GET_ENTRY_BY_NODE_ID
 
-  - The node's address is Apollo's prefix 08 00 1E and the 24-bit node;
-    the whole target_node is or-ed in, so a high byte would reach the
-    1E byte.
+  - The node's address is Apollo's prefix 08 00 1E and the 24-bit node.
   - Only an ordinary entry (reply type 1) is returned, type 1.
 
   Status stored:

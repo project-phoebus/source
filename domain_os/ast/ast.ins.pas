@@ -401,8 +401,7 @@ var
   { The AST_ counters OSINFO_$GET_MMAP copies (map symbols of AST_'s
     data segment), longwords read by their absolute addresses:
     integer32.  AST_$SIZE_AST, the number of ASTEs in use, a word
-    compared signed with a caller's count (OSINFO_$GET_SEG_TABLE):
-    integer. }
+    (OSINFO_$GET_SEG_TABLE): integer. }
   ast_$ws_flt_cnt: extern integer32;
   ast_$page_flt_cnt: extern integer32;
   ast_$alloc_too_few_cnt: extern integer32;
@@ -641,9 +640,8 @@ type
   ast_$seg_map_t = array[0..7] of set of 0..31;
   { AST_$GET_SEG_MAP's flags word, a set: the body tests member 0 in
     place (a word set's member).  Its callers pass
-    [] or [0] (FILE_$GET_SEG_MAP; REM_FILE_$SERVER's seg_map_flag
-    likewise) or [1] (dir_$open_dir and dir_$alloc_split_page, the word
-    2; member 1 is never tested). }
+    [] or [0] (FILE_$GET_SEG_MAP; REM_FILE_$SERVER's seg_map_flag likewise) or
+    [1] (dir_$open_dir and dir_$alloc_split_page, the word 2). }
   ast_$seg_map_flags_t = set of 0..15;
 
 const

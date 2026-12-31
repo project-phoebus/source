@@ -9,9 +9,9 @@
     sau8  0x03C62BBC  PBU_$FREE_ASID
 
   - With the driver (`pbu_driver'), every unit is set down
-    (PBU_$SETDOWN's statuses ignored) but, with the storage module
-    (`smd_disk'), the SM_ controller's unit while its DCTE exists.  Where the PBU support is configured out (the
-    SAU2), nothing.  Neither body reads asid.
+    (PBU_$SETDOWN) but, with the storage module (`smd_disk'), the SM_
+    controller's unit while its DCTE exists.  Where the PBU support is
+    configured out (the SAU2), nothing.
 
   Status stored: none.
 }

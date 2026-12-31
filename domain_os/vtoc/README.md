@@ -128,8 +128,7 @@ _$SET_NAME_DIRS, VTOCE_$WRITE, _$LOOKUP_FM, _$TRUNCATE `val_param`
 
 ### Names and forms
 
-- The image has room for 8 write-protect flags and 6 format flags in
-  the block (vtoc.pas).
+- The block has 8 write-protect flags and 6 format flags (vtoc.pas).
 - OS_DISK_PROC's argument and the cache entries' word are the cache
   entry's volume (VTOC_$DISMOUNT passes its volume).
 - AST_'s block word at +0x420 is the set of volumes being dismounted

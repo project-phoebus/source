@@ -9,11 +9,10 @@
     sau9  0x3C40AC8E  area_$find_entry_by_uid (module-local)
 
   - For a reversed area the segment index becomes its group, -1 -
-    index, in place.  The page's slot cell is found (an overflow table
-    missing crashes the system).
+    index, in place.  The page's slot cell is found.
   - Under the AST lock area_$get_aste finds or makes the segment's ASTE,
     the result.
-  - The two early exits do not assign the result.
+
 
   Status stored:
     status_$ok: the ASTE was found or made

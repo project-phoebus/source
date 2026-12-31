@@ -40,8 +40,6 @@ as a boolean).
 
 ## Open items
 
-The routine never writes the status: a caller cannot rely on
-status_$ok from it.
 
 TODO(pascal): `tape.pas`, the 4-byte OS_INIT_DATA block that nothing
 addresses.

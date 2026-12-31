@@ -5,7 +5,7 @@
     sau8  0x03C797C2  COLOR4_$DISPLAY_LOGO
 
   - The display memory is mapped here for the copy and unmapped after
-    it, whether or not the map succeeded.
+    it.
   - The logo, 150 rows of 32 words, is centered by the vector's width
     and height.
 

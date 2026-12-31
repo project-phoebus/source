@@ -25,8 +25,8 @@
  *     proc1/m68k/int_handler.s.
  *   - There is no link/unlk frame; %d7 and %a3 are saved with two separate
  *     `move.l ...,-(%sp)' rather than a compiler's movem prologue.
- *   - ADVANCE_ALL_INT branches into the MIDDLE of ADVANCE_INT (0xE20736),
- *     past ADVANCE_INT's own %d7 setup - impossible to express in Pascal or C.
+ *   - ADVANCE_ALL_INT branches into the MIDDLE of ADVANCE_INT (0xE20736)
+ *     - impossible to express in Pascal or C.
  *   - The call to PROC1_$SET_TS is bracketed by a hand-picked
  *     `movem.l %d7/%a0-%a1/%a3' save/restore pair around it.
  *   - ADVANCE is a 4-byte entry that only loads the stack argument into %a0
@@ -105,7 +105,7 @@ _ADVANCE_INT:
         addq.l  #1,%d7                  /* 0xE20732  52 87                 */
         move.l  %d7,(%a0)               /* 0xE20734  20 87                 */
 
-        /* ADVANCE_ALL_INT joins here, with %d7 left as the caller had it. */
+        /* ADVANCE_ALL_INT joins here. */
 advance_scan:
         movea.l (4,%a0),%a3             /* 0xE20736  26 68 00 04  head     */
         cmpa.l  %a3,%a0                 /* 0xE2073A  b1 cb  list empty?    */
@@ -176,14 +176,8 @@ advance_done:
 
 /*
  * ADVANCE_ALL_INT - %a0 = eventcount.  Slams the value to 0x7FFFFFFF and
- * rejoins the scan.
- *
- * NOTE (image behaviour, preserved): the branch target is advance_scan, which
- * is PAST ADVANCE_INT's `move.l (%a0),%d7'.  %d7 is saved and restored here,
- * so the wait_val comparison at advance_loop runs against whatever %d7 held on
- * entry, NOT against 0x7FFFFFFF.  The only caller is EC_$ADVANCE_ALL
- * (0xE20702), which does not set %d7 either: the value compared is not
- * 0x7FFFFFFF.
+ * rejoins the scan at advance_scan.  The only caller is EC_$ADVANCE_ALL
+ * (0xE20702).
  */
 ADVANCE_ALL_INT:
 _ADVANCE_ALL_INT:

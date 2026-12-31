@@ -92,8 +92,8 @@ procedure dir_$old_init; extern;
   DIR_$<op>U wrapper stores and DIR_$DO_OP's `case' dispatches on
   (16#2A..16#5C; REM_FILE_$SERVER hands the same range to
   DIR_$SERVER).  dir_op_code_30 has no known name (DIR_$DO_OP's arm for
-  it deletes an entry, with all three of dir_$do_op_delete's flags true;
-  no wrapper in this image sends it). }
+  it deletes an entry, with all three of dir_$do_op_delete's flags
+  true). }
 const
   dir_op_addu = 16#2A;
   dir_op_add_hard_linku = 16#2C;

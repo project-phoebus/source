@@ -6,7 +6,7 @@
   - Under MOUNT_LOCK the mounted physical volume's PV label gives the
     logical volume's block (a stopped storage module tolerated), whose
     label gives the UID.
-  - A failure does not set the UID cell.
+
 
   Status stored:
     status_$ok: the UID was found

@@ -6,7 +6,7 @@
   - Under a read lock (mode 1, rights 4); a soft link's text is gathered
     from its overflow blocks and un-mapped into the caller's buffer
     (UNMAP_CASE, at most 256 characters).  The UID starts as UID_$NIL.
-  - Super-user mode is left (not after the bad-leaf refusal).
+  - Super-user mode is left.
 
   Status stored:
     name_$unlock_dir's status: the status's code word was still 0

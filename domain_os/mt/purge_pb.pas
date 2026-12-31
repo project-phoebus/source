@@ -10,7 +10,7 @@
   - The pages are unwired once (MT_$PB_WIRED clears its member): the
     header's page, then the buffer's.  A finished read's pages are
     touched when the unit is not purging.
-  - PBU2_$UNWIRE's statuses are ignored.
+
 
   Status stored: none.
 }

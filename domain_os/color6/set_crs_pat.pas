@@ -7,7 +7,7 @@
     spot's y is counted from the pattern's bottom (its height in
     SMD_$CURSOR_TABLE).
   - A 16 by 16 cursor, the bitmap as both image and mask; size is not
-    read; the command's status is dropped.
+    read.
 
   Status stored: none.
 }

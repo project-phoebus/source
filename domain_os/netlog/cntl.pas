@@ -11,8 +11,7 @@
 
   Status stored:
     status_$ok: logging was set up, stopped or retuned
-    wp_$calloc's or netbuf_$getva's status: a buffer page could not be
-      had; the set-up goes on
+    wp_$calloc's or netbuf_$getva's status: a buffer page could not be had
 }
 
 { TODO(pascal) 2 frame bytes unexplained (stand-in unused_a)

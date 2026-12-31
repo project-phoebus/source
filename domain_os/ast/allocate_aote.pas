@@ -13,8 +13,8 @@
     mark, one in transition or referenced is passed over.
   - An entry with no segments is deactivated and taken; of the others
     the two with the fewest segments are tried in turn.
-  - Failing those, twice the table's size of entries are swept, the
-    first that deactivates taken; if none does, the system crashes.
+  - Failing those, twice the table's size of entries are swept, the first that
+    deactivates taken.
 
   Status stored: none.
 }

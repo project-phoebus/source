@@ -6,7 +6,7 @@
   - Under ml_$vtoc_lock the VTOCE is stored in its block (its read-only
     bit cleared, or converted for the old format), released dirty, or
     written back at once with flags.
-  - On a write-protected volume the write is dropped with status_$ok.
+  - On a write-protected volume nothing is written.
 
   Status stored:
     status_$ok: a write-protected volume

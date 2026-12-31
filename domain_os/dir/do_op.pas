@@ -10,7 +10,7 @@
     times; a retryable failure, or a local "object not found", moves on.
   - A success at a hint other than the first enters it (HINT_$ADDI); a
     remote reply naming an object on another node updates the hint file.
-  - An operation code outside dir_$op_tab crashes the system.
+
 
   Status stored (in the reply):
     rem_file_$rn_do_op's status: a remote node answered

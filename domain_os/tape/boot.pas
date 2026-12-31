@@ -30,11 +30,11 @@
   - With it, FLOP_$BOOT's counterpart for the cartridge tape: the tape
     is acquired, rewound and spaced forward, and the file ending in
     "bscom/rbak_shell" (or upper-cased) copied into a mapped file.
-  - That file is then mapped again at its header's address.
+  - That file is then mapped again.
   - A failed step is reported on the boot console and ends it; the tape
     is rewound and released at the end.  The result is whether the
     status is ok.
-  - tape_$upcase upper-cases the name in the constant itself.
+
 
   Status stored:
     status_$ok: the boot shell was loaded (also after the load-point

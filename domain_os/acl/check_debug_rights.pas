@@ -7,10 +7,9 @@
   - The first process must be allowed the second's saved and original
     SID blocks (acl_$sids_allowed) and hold every project of the
     second's.
-  - The super-user test only presets the result true, so a failing SID
-    or project test returns true for a super-user.
-  - A first process's list with no nil entry fails as a nil entry would
-    when nothing matches (k left at 9).
+  - A super-user is granted the right; the super-user test presets the
+    result true.
+
 
   Status stored: none.
 }

@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E407B4  PROC2_$INFO
 
-  - The allocated entry with the ASID is found before the lock (none for
-    key 0); under ml_$proc2_lock proc2_$build_info_internal fills a
+  - The allocated entry with the ASID is found (none for key 0); under
+    ml_$proc2_lock proc2_$build_info_internal fills a
     local block, copied out up to the caller's length (at most 228
     bytes).
 

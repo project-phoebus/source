@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E4E90A  dir_$truncate_pages
 
-  - The split-in-progress flag is cleared; AST_$INVALIDATE's status is
-    never looked at.
+  - The split-in-progress flag is cleared and the pages are
+    invalidated (AST_$INVALIDATE).
 
   Status stored:
     status_$ok: always

@@ -11,9 +11,8 @@
     format device and rigid disk geometry pages, the error recovery page
     set and checked, and the SCSI driver's limits.
   - num_blocks above 0 is the caller's size: the geometry pages are not
-    asked for, nor the size returned.  A fixed disk without either page
-    crashes the system (win_scsi_no_geometry); a removable one gets 17
-    sectors on one head, or one head.
+    asked for, nor the size returned.  A removable disk without either
+    page gets 17 sectors on one head, or one head.
   - flags is the size in units of 10 MB plus 16#700, at most 16#7FF
     (else 16#700).
   - On a failure after the system device was set the target is released

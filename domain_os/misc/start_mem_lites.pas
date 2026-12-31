@@ -4,8 +4,7 @@
     sau2  0x00E0C43C  START_MEM_LITES
 
   - The two rows go 48 and 16 lines above display unit 1's visible
-    bottom (SMD_$INQ_DISP_INFO's status not looked at); the MEM_LITES
-    process is created, a failure printed.
+    bottom; the MEM_LITES process is created, a failure printed.
 
   Status stored: none.
 }

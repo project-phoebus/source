@@ -72,11 +72,8 @@ The body is the same five statements.  Differences:
 
 ## Open items
 
-DMA_$CHECK's crash arms leave the result unassigned: the image's result
-register is whatever CRASH_SYSTEM left (no caller can see it,
-CRASH_SYSTEM does not return for these codes).  Status 0x00080006, for
-MC68450 error 16, is "floppy is not 2-sided" in the status database;
-kept.
+Status 0x00080006, for MC68450 error 16, is "floppy is not 2-sided" in
+the status database; kept.
 
 ### TODO(pascal)
 

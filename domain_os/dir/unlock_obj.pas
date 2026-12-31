@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E4B234  dir_$unlock_obj
 
-  - A write lock on a mapped directory is purified first (a failure
-    crashes the system).
+  - A write lock on a mapped directory is purified first.
   - Under DIR_$MUTEX the count is released (one that does not fit the
     mode crashes the system); the first waiter is woken at 0, else a
     record nobody holds goes back on the free list.

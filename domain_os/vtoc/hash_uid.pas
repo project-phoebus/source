@@ -6,7 +6,6 @@
   - The hash by the volume's hash type (2, below 2 UID_$HASH, 3); on a
     new-format volume its low two bits are the bucket.  The volume's
     partitions turn the index into a block.
-  - A hash type above 3 leaves the hash unassigned.
 
   Status stored:
     status_$ok: a block was found

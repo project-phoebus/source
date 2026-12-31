@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E5734C  DIR_$OLD_DROP_DIRU
 
-  - The caller needs rights 2 to the parent and 16#40 to the directory
-    (the two "no right" statuses of the second check count as success).
+  - The caller's rights to the parent (2) and to the directory (16#40)
+    are checked.
   - Under the directory's lock (mode 4) its emptiness is tested and its
     maximum entry count cleared; an empty one loses its default ACLs
     and is dropped, remotely (REM_FILE_$DROP_HARD_LINKU) or locally.

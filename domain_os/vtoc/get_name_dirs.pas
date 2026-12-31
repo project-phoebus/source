@@ -4,7 +4,7 @@
     sau2  0x00E393EE  VTOC_$GET_NAME_DIRS
 
   - The VTOCEs at the second and first name-directory locations give
-    dir_uid and name_dir_uid; the second read's status is not tested.
+    dir_uid and name_dir_uid.
 
   Status stored:
     vtoce_$read's status: a location was read

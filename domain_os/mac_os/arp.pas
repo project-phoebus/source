@@ -4,8 +4,8 @@
     sau2  0x00E0C0CE  MAC_OS_$ARP
 
   - A host of all ones is a broadcast: the flag is set and the address
-    is the network type's broadcast (two words, unset, for types 0 and
-    3; three words of all ones for 4 and 5).
+    is the network type's broadcast (two words for types 0 and 3;
+    three words of all ones for 4 and 5).
   - Otherwise, for types 0 and 3, only an Apollo host resolves, to its
     node number; type 5 maps such a host to 16#5000, 16#78nn and the
     third word, other hosts' words copied; type 4 copies the words.

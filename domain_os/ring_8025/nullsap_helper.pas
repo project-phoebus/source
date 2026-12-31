@@ -15,8 +15,7 @@
     field and its data.
   - Nothing is sent while the unit is not started.  The frame's pages
     are given back.
-  - The XID path's data pages are counted down by the remainder of the
-    previous pass's page loop (n), not by the frame's own length.
+
 
   Status stored: none.
 }

@@ -53,8 +53,7 @@ type
     HINT_$GET_NET), hence route_$port_t's two types.  The copies move the
     two words as one longword (see the TODO(pascal) in
     hint/clear_hintfile.pas), the compares one by one.  The two words' names
-    are route_$port_t's.  The buckets: 65 from 0, one more than the hash
-    selects, as HINT_$clear_hintfile clears them. }
+    are route_$port_t's.  The buckets: 65 from 0. }
   hint_$file_t = record
     version: integer32;                   { 0x00 }
     net_port: integer32;                  { 0x04 }
@@ -91,10 +90,9 @@ type
 
 var
   { HINT_$EXCLUSION_LOCK (the map's HINT_WIRED data segment, its only
-    symbol; hint/hint_wired.pas defines it): the lock every .TEXT routine
-    but HINT_$SHUTDN, _$GET_HINTS, _$GET_NET and the module-local
-    hint_$add_internal (whose callers hold it) takes, another unit's
-    variable by address; HINT_$INIT_CACHE initializes it. }
+    symbol; hint/hint_wired.pas defines it): the lock the hint .TEXT
+    routines take, another unit's variable by address; HINT_$INIT_CACHE
+    initializes it. }
   hint_$exclusion_lock: extern ml_$exclusion_t;
 
   { HINT_$HINTFILE_PTR (map symbol, the first of the hand-written NET_ASM

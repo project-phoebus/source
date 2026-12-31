@@ -4,8 +4,7 @@
     sau2  0x00E738A8  PROC2_$GET_UPIDS
 
   - Under ml_$proc2_lock: the process's own id, its parent's (1 with
-    none) and its group's (0 with none), stored whatever the lookup
-    answered.
+    none) and its group's (0 with none).
 
   Status stored:
     proc2_$find_index' status: always

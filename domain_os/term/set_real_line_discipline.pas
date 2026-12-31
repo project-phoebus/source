@@ -13,9 +13,8 @@
     descriptor (to the TTY's handlers, or to SUMA_$RCV); 1 and 2 set the
     keyboard handler (none, or TTY_$I_RCV).
   - Discipline 2 then reloads the display font and sends the keyboard
-    string; without `display_driver' it is refused, the discipline
-    recorded all the same.  The discipline is recorded in the DTTE, for
-    any value.
+    string; without `display_driver' it is refused.  The discipline
+    is recorded in the DTTE.
 
   Status stored:
     status_$ok: the discipline was set

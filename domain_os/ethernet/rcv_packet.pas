@@ -21,13 +21,13 @@
     ETHERNET_$BUFFER; with no rest the data page is kept back.
   - A packet too long, or with too long a header or rest, is counted and
     drained (its bytes read and dropped).
-  - The rest's read is not checked.
+
   - With `ethernet_vme': the packet is copied from the receive buffer
     the controller filled (rcv_va[rcv_idx]), the rest through a page
-    NETBUF_$GETVA maps; a packet too long is dropped uncounted.
+    NETBUF_$GETVA maps; a packet too long is dropped.
 
   Status stored:
-    status_$ok: the packet was taken, or its rest's read failed
+    status_$ok: the packet was taken
     status_$eth_adapter_hardware_error: it was too long
     ethernet_$$pio_read's status: a header read failed
 }

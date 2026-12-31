@@ -131,8 +131,8 @@ const
   mst_region_netlog_kind = 16#0E;
 
   { status_$mst_invalid_segment_count, 16#00040010 ("invalid segment
-    count", stcode.db.10.2): MST_$UNMAP_PRIVI's crash when a group's
-    count of mapped segments is already zero. }
+    count", stcode.db.10.2): MST_$UNMAP_PRIVI's, for a group's count of
+    mapped segments. }
   status_$mst_invalid_segment_count = 16#00040010;
 %endif
 
@@ -400,7 +400,7 @@ var
   { MST_$SEGS_MAPPED (map symbol): for each ASID a count of the mapped
     segments in each region-sized group of its MST segments (private A
     then private B), words (MST_$INIT clears them, MST_$UNMAP_PRIVI
-    counts down and crashes on zero). }
+    counts down). }
   mst_$segs_mapped: extern array[0..mst_max_asid] of
                       array[0..mst_seg_groups - 1] of pinteger;
   { MST_$BST_PAGES (map symbol): for each ASID the set of its BST pages

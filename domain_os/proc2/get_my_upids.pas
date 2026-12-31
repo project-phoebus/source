@@ -5,7 +5,7 @@
     sau9  0x3C47B2DA  PROC2_$GET_MY_UPIDS
 
   - Its own id, its parent's (1 with none) and its process group's (0
-    with none); no lock is taken.
+    with none).
 
   Status stored: none.
 }

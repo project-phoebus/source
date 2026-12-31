@@ -1393,15 +1393,15 @@
                         16#70000..16#80000 taken.
     pbu_alloc_mbus      IO_$ALLOC allocates in the Multibus's map (bus 2)
                         below 1 MB, whatever the unit's bus, where the
-                        other form takes the unit's bus and no limit.
+                        other form takes the unit's bus.
     winchester_config   a Winchester DCTE and IO_$GET_CONFIG's report of
                         it; SYSBUS_$INIT traps DISK_INTERRUPT and keeps
                         the Winchester's and the floppy's DCTEs.
     iic_port_config     IO_$GET_CONFIG reports the internet interface
                         controller (member 2 of the second set) when one
                         of its routing ports is active.
-    pbu_config_always   IO_$GET_CONFIG reports the PBU (member 1 of the
-                        third set) without a test.
+    pbu_config_always   IO_$GET_CONFIG always reports the PBU (member 1
+                        of the third set).
     pbu_alloc_atbus_windows
                         IO_$ALLOC allocates only at a fixed address, and
                         for a unit on the AT bus within the window of
@@ -1571,8 +1571,8 @@
                         writes the control at +0 and the data at +2, and
                         reads the digits at +4, inverted.
     calendar_write_unconditional
-                        CAL_$WRITE_CALENDAR writes the calendar without
-                        a test of NETWORK_$REALLY_DISKLESS.
+                        CAL_$WRITE_CALENDAR writes the calendar on a
+                        diskless node too.
     pbu_get_status      the PBU_$GET_STATUS system call (trap 3's entry
                         16#3B): the PBU's control words and status.
     crash_prom_restart  CRASH_SYSTEM always ends in a restart through the

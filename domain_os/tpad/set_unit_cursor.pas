@@ -9,11 +9,10 @@
   - unitp becomes the current unit and the cursor is put at new_crsr;
     in a mode other than absolute the cursor offset is re-taken from
     the raw position.
-  - The check reads the current unit, tpad_$unit; the record is unitp's.
+
 
   Status stored:
-    smd_$illegal_unit: the current unit is not 1 .. SMD_$N_DEVICES
-    none: the cursor was set (the status is not written)
+    smd_$illegal_unit: not a unit of 1 .. SMD_$N_DEVICES
 }
 
 { TODO(pascal) 4 frame bytes unaddressed (stand-in unused_4)
@@ -31,7 +30,7 @@ procedure tpad_$set_unit_cursor(in unitp: integer; in new_crsr: smd_$pos_t;
 var
   unused_4: integer32;                    { stand-in, see TODO }
 begin
-  { the current unit must exist }
+
   if (tpad_$unit <= 0) or (tpad_$unit > smd_$n_devices) then begin
     status_ret.all := smd_$illegal_unit;
     return;

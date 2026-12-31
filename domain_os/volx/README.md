@@ -62,8 +62,7 @@ module.
 
 ### Behavior
 
-VOLX_$MOUNT stores bus and lv_num into the packed mount word without
-masking them, and does not read VTOC_$DISMOUNT's status.  The table's
+VOLX_$MOUNT stores bus and lv_num into the packed mount word.  The table's
 lower bound 1 is the entries' index bias.
 
 ### TODO(pascal)

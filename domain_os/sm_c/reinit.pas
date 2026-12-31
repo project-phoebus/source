@@ -7,8 +7,7 @@
     sau6  0x7807BE8E  sm_c_$reinit (module-local)
 
   - The drive comes up with the volume's own geometry; the unit's status
-    word and the current request are put back, and sm_c_$start_drive's
-    status is dropped.
+    word and the current request are put back.
 
   Status stored: none.
 }

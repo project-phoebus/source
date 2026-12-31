@@ -8,9 +8,8 @@
     sau7  0x3C41EACE  IO_$FREE_MAP
     sau8  0x03C1BF54  IO_$FREE_MAP
 
-  - Each region of the unit's list, the head first, is freed (IO_$FREE;
-    a failure crashes the system) and its node returned
-    (io_$remove_region).  With the PBU only.
+  - Each region of the unit's list, the head first, is freed (IO_$FREE) and
+    its node returned (io_$remove_region).  With the PBU only.
   - Without the region list (`io_regions') nothing is freed: the status
     is status_$pbu_not_supported.
 

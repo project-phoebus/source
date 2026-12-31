@@ -9,7 +9,7 @@
   - A zero network is this node's own: the address's index is cleared.
     Otherwise the network's entry (of 64) gets its index into the
     address and its reference count raised, or a free entry takes it.
-  - The index is merged unmasked from its byte.
+
 
   Status stored:
     status_$ok: the network was entered

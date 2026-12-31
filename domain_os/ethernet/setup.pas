@@ -8,8 +8,7 @@
     sau9  0x3C480AA6  ethernet_setup
 
   - A unit without a station address gets Apollo's: the vendor block
-    08-00-1E and the node's number.  An address with either half zero
-    crashes the system.
+    08-00-1E and the node's number.
   - The commands are polled; the first that fails ends the setup.  The
     multicast list holds 09-00-1E-00-00-00 and 09-00-1E-00-00-01, and
     the 82586 is left in receive mode 2.

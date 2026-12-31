@@ -3,9 +3,8 @@
   Image addresses:
     sau9  0x3C40C67E  SYSBUS_$CLEAR_PENDING
 
-  - The id's vector, 16#A0..16#AF, names the level; another vector
-    crashes the system.  Only the level's bit is written as 1, which
-    clears it and leaves the others.
+  - The id's vector, 16#A0..16#AF, names the level.  Only the
+    level's bit is written as 1, which clears it and leaves the others.
   - A fragment of the ATBUS_ module (sysbus/atbus_.pas), with
     `util_pic'.
 

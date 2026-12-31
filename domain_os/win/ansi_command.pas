@@ -6,7 +6,7 @@
   - The command byte goes to the drive's command register, and for a
     command of 16#40 or more the input byte to its parameter register;
     below 16#40 the parameter register's byte comes back through
-    out_param, whatever the status.
+    out_param.
 
   Returns:
     wait_for_controller's status: always

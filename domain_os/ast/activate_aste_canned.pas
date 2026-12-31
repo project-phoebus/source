@@ -10,8 +10,8 @@
   - Under the AST lock the UID's AOTE is found (none crashes the
     system).  The result is the segment's ASTE.
   - A canned object (its UID's first byte zero) gets a fresh ASTE, its
-    32 segment-map entries "no disk block"; any other UID's is looked up
-    or created (a failure crashes the system) and gets one reference.
+    32 segment-map entries "no disk block"; any other UID's is looked up or
+    created and gets one reference.
   - The fresh ASTE's reference count is set to 1.
 
   Status stored: none.

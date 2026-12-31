@@ -12,8 +12,8 @@
     wrapping after 99; the result is its index, or -1 for a packet
     filtered out.
   - The node merges store 24-bit and 32-bit values into the 20-bit node
-    fields unmasked; each later merge clears the bits that spilled, so
-    the entry keeps each node's low 20 bits.
+    fields; each later merge clears the bits that spilled, so the entry
+    keeps each node's low 20 bits.
 
   Status stored: none.
 }

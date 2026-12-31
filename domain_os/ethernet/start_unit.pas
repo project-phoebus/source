@@ -12,7 +12,7 @@
   - The unit's two pages of ETHERNET_$BUFFER are installed, the receive
     process created, the first receive started, the adapter's command
     interrupt enabled and the device enabled.  The first step that fails
-    ends it, with what it did left in place.
+    ends it.
   - With `ethernet_vme': the transmit and receive buffers' indices and
     busy flags are set up too, the interrupt is defined with
     SYSBUS_$DEFINE_INT (the DCTE's vector, ETHERNET_$INTERRUPT, the

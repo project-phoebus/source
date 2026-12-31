@@ -10,8 +10,7 @@
     started, or queued (win6_$send_iopb).
   - Without free blocks the request is the process's failed request and
     its error eventcount is advanced: WIN6_$ERROR_QUE starts it again.
-  - Another operation, or a chain that does not end with the blocks:
-    CRASH_SYSTEM with the driver logic error.
+
 
   Status stored: none.
 }

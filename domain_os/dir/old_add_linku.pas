@@ -5,8 +5,7 @@
 
   - The text is case-mapped (MAP_CASE); the directory is locked for
     adding (mode 4, rights 2), the root's add made in the replace mode.
-  - Super-user mode, which name_$lock_dir entered, is left (not after
-    the two refusals).
+  - Super-user mode, which name_$lock_dir entered, is left.
 
   Status stored:
     dir_$old_add_link_entry's status: the directory was locked

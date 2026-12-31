@@ -11,7 +11,7 @@
   - At most two tries; after the second failure the drive is brought up
     again, the requesting process's pending flag is cleared and the
     status goes into the request.
-  - The format table gets sectors 0 through sec_per_track.
+
 
   Status stored: none.
 }

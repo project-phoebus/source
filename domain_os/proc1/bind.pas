@@ -10,7 +10,7 @@
     one not bound.
   - The PCB starts suspended, with no locks and states 1..16; its stack
     is prepared for the first dispatch and its timeslice timer armed.
-  - When no PCB is free the result is not assigned.
+
 
   Status stored:
     status_$ok: the process was bound

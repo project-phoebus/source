@@ -6,7 +6,7 @@
   - Under the MAC_OS lock, unless one of the port's XNS addresses is
     another port's, the 8-byte record is copied into the port's
     MAC_OS_$PORT_TABLE entry.
-  - The duplicate-address exit returns with MAC_OS_$EXCLUSION held.
+
 
   Status stored:
     status_$ok: the record was stored
@@ -64,7 +64,7 @@ begin
              and then (port_rec^.xns_addr[a].socket
                        = other_rec^.xns_addr[b].socket) then begin
             status.all := status_$mac_XXX_unknown_2;
-            return;                                       { the lock held }
+            return;
           end;
     end;
 

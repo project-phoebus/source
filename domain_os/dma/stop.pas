@@ -8,14 +8,12 @@
     terminal counts seen (dma_done, the second controller's shifted to
     bits 4..11), the channel is masked, and residue is its count
     register plus one (doubled for channels 4..7: bytes).  The count is
-    read low byte, then high byte, without clearing the byte pointer
-    first.
+    read low byte, then high byte.
   - The transfer finished when the channel's terminal count was seen,
     which is then cleared.
   - With `atbus_dma_iomap' a channel enabled for cascade is disabled in
-    the master enable register instead, and the routine returns with
-    the DMA lock held; the CPU status register's word is read into
-    dma_io_wait after each of the controllers' accesses.
+    the master enable register instead; the CPU status register's word
+    is read into dma_io_wait after each of the controllers' accesses.
 
   Status stored:
     status_$ok: the transfer had finished

@@ -17,7 +17,7 @@
     the load point, is acquired with a warning status.
   - A failure after the unit was taken releases it (mt_$release_unit).
     The result is audited when auditing is on.
-  - init_unit (nested): a PBU_$GET_PTR failure crashes the system.
+
   - A header address other than 0 fails (hdr_addr stays 0); the
     controller setup's two stores into the pool's area (w_368, iova_36a)
     are cleared again by the pool's initialization.

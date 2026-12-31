@@ -9,10 +9,10 @@
     special segment 0, which is mapped first (nothing is done when that
     fails), otherwise as the private page 16#6000; va and cstore are
     that address and the control store's.
-  - A board another process held is taken from it (COLOR_$DISSOC on its
-    behalf), with `vm_regions' after the special segment is removed from
-    that process's address space when it is another; the display is
-    turned on.
+  - A board another process held is associated to the caller instead
+    (COLOR_$DISSOC on its behalf), with `vm_regions' after the special
+    segment is removed from that process's address space when it is
+    another; the display is turned on.
 
   Status stored: none.
 }

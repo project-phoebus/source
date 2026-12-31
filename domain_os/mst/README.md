@@ -148,7 +148,7 @@ files and the inserts have theirs too.
 Names: the map's for the globals and the data symbols; MST_$MAP_CANNED,
 MST_$MAPS_AT and MST_$UNMAP_ALL have no earlier source and no caller in
 the image, so their headings are their bodies'.  MST_$FIND has no caller
-in the image; MST_$FIND's crash status, 16#40005, is "reference to
+in the image; MST_$FIND's status 16#40005 is "reference to
 out-of-bounds address" (stcode.db.10.2).  MST_$MAP and MST_$MAP_TOP both
 search from the top (hint 16#7FFFFFFF).
 

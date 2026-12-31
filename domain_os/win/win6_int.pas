@@ -11,9 +11,7 @@
     advanced; at the last block the process's I/O eventcount is
     advanced and the chain given back.
   - Then the next queued chain is started, or CTL_BSY cleared.
-  - Without a completion waiting, or for another operation, or a block
-    whose request does not point back at it: CRASH_SYSTEM with the
-    controller error.
+
 
   Status stored: none.
 }

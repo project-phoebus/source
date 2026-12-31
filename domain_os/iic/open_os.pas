@@ -3,8 +3,7 @@
   Image addresses:
     sau3  0x00E85DDC  IIC_$OPEN_OS
 
-  - At most 6 packet-type ranges.  The channel is copied back on failure
-    too.
+  - At most 6 packet-type ranges.
 
   Status stored:
     iic_open_internal's status: the channel was opened, or not

@@ -19,7 +19,7 @@
   - With the layout chosen at boot or the region registers the child's
     first entry, the OS wired segment's, counted already, is counted
     once less and its segment map entry made valid again.
-  - new_handle is not written before the first AREA_$COPY.
+
 
   Status stored:
     status_$ok: copied

@@ -5,8 +5,7 @@
     sau2  0x00E61E9A  REM_FILE_$LOCAL_READ_LOCK
 
   - The lock record is handed back on success; an old server's shorter
-    reply (34 or 38 bytes) has the record's tail cleared, whatever the
-    status.
+    reply (34 or 38 bytes) has the record's tail cleared.
 
   Status stored:
     rem_file_$send_request's status: always

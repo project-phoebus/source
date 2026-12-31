@@ -10,13 +10,13 @@
   - Otherwise the pages above the stopping point are checked against
     their home pages; an inconsistency copies them back over their homes
     before the purify and the truncation.
-  - An internal error crashes the system when crash_flag is set.
+
 
   Status stored:
     status_$ok: the pages were consistent
     dir_$truncate_pages' status: the pages were truncated
     ast_$purify's status: the purify failed
-    status_$naming_internal_error: an internal error, crash_flag clear
+    status_$naming_internal_error: an internal error
 }
 
 { TODO(pascal) dir_$validate_pages' open frame bytes

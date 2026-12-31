@@ -6,11 +6,11 @@
   - With the privilege raised, in the ACL exclusion region (the
     locksmith override on) and under ml_$acl_lock, acl_$image_internal
     renders the source ACL and its protection record.
-  - The caller's UID gets the source's with bit 24 of its low half set,
-    whatever the status.  The second parameter is never read.
+  - The caller's UID gets the source's with bit 24 of its low half set.
+    The second parameter is never read.
 
   Status stored:
-    acl_$image_internal's status: always (not tested)
+    acl_$image_internal's status: always
 }
 
 procedure acl_$convert_from_9acl(in source_acl: uid_$t;

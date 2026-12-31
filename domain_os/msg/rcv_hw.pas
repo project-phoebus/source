@@ -5,7 +5,7 @@
     sau2  0x00E59950  MSG_$RCV_HW
 
   - MSG_$RCVI's checks and receive, the two words passed back; the
-    address record's protocol family is handed back on every path.
+    address record's protocol family is handed back.
 
   Status stored:
     msg_$$rcv_internal's status: the socket is good

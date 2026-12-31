@@ -5,7 +5,7 @@
 
   - The pool has sixteen buffers per 1024 pages of real memory, clamped
     to 6..64.  Each entry is linked to its neighbors and given a wired,
-    cache-inhibited buffer page (a failure crashes the system), empty.
+    cache-inhibited buffer page, empty.
 
   Status stored: none.
 }

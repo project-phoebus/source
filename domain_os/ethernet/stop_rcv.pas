@@ -7,7 +7,7 @@
     sau9  0x3C480E00  ethernet_stop_rcv
 
   - A running receive process is woken and waited for until it
-    advances its exit eventcount; the wait has no time-out.
+    advances its exit eventcount.
 
   Status stored: none.
 }

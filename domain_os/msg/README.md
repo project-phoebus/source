@@ -87,7 +87,7 @@ through its slot is `in`, MSG_$SEND's scalars and MSG_$RCV_CONTIG's
 buffer pointer, copied at entry, value parameters.  Functions:
 MSG_$OPEN, _$ALLOCATE, _$WAIT, _$TEST_FOR_MESSAGE and _$FORK
 (booleans).  No routine returns a pointer to a caller that parks it.
-The socket parameters are `in integer` (compared signed with 0),
+The socket parameters are `in integer`,
 MSG_$ALLOCATE(I)'s `out pinteger` (SOCK_$ALLOCATE_USER's formal).
 
 The constant cells are listed in the header of `msg_unwired.pas`;

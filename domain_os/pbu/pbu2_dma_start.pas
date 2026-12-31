@@ -13,8 +13,8 @@
   - With the DMA through the I/O map space (`pbu_dma_iomap') the
     transfer starts at iova, a bus address of the unit's map space
     (PBU2_$MAP's result), which with its length must lie inside the
-    space; with options member 2 iova is not checked, and the unit gets
-    attribute 0 after the start.  A start that succeeds sets the unit's
+    space; with options member 2 the unit gets attribute 0 after the
+    start.  A start that succeeds sets the unit's
     attr_set.  buffer is not read.
   - Otherwise not supported; nothing else is read.
 

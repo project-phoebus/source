@@ -5,13 +5,11 @@
     sau8  0x03C89338  ring_8025_vtop
     sau9  0x3C484F38  ring_8025_vtop
 
-  - The page's frame from MMU_$VTOP, which must succeed (the system
-    crashes otherwise), and the address's offset in its 1024-byte page:
-    the physical address.
+  - The page's frame from MMU_$VTOP and the address's offset in its
+    1024-byte page: the physical address.
   - With `ring_8025_iomap' the len bytes from va are mapped at the I/O
     map's pages from bus_page, a page each, and the result is the bus
-    address of va.  A page not mapped, or a mapping that fails, crashes
-    the system.
+    address of va.
 
   Status stored: none.
 }

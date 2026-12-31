@@ -10,7 +10,7 @@
   - Else the protection record (no ACL of its own), or the default ACL's
     cached image (acl_$eval_acl_entries) under ml_$acl_lock.  The result
     is the asked rights granted.
-  - On the super-user path add_read_exec is read uninitialized.
+
 
   Status stored:
     status_$ok: all the asked rights were granted

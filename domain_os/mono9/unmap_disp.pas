@@ -5,7 +5,7 @@
 
   - The 256 KB at va (MST_$UNMAP); the second and third arguments are
     not read.
-  - MST_$UNMAP's status is replaced by status_$ok.
+
 
   Status stored:
     status_$ok: always

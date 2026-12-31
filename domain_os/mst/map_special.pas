@@ -8,7 +8,7 @@
     sau8  0x03C4C994  MST_$MAP_SPECIAL
     sau9  0x3C44BB18  MST_$MAP_SPECIAL
 
-  - ASID 0 crashes the system.
+  - A caller gives an ASID other than 0.
   - Under the ASID lock, count segments from special segment seg (the
     top 16 of private B, with the 8192 segments the top 9) get pages of MSTEs and obj_uid.
   - An entry holding SPECIAL_SEG_$UID is left alone; any other used
@@ -16,8 +16,7 @@
   - Each entry filled counts in its group's MST_$SEGS_MAPPED.
   - The result is special segment seg's address.
   - An entry's object segment is its MST segment plus its place in the
-    run; the result is not written when the mapping fails, nor, for a
-    count of 0, the status.
+    run.
 
   Status stored:
     status_$ok: mapped (mst_$alloc_table_page's)

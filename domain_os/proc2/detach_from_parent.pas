@@ -3,10 +3,9 @@
   Image addresses:
     sau2  0x00E40DF4  proc2_$detach_from_parent (module-local)
 
-  - The child leaves its parent's list and its parent link is cleared
-    (none crashes the system); a zombie is released to the free list, a
-    live process gets member 15 of its flags.
-  - The next allocated entry's back link is written without a zero test.
+  - The child leaves its parent's list and its parent link is cleared;
+    a zombie is released to the free list, a live process gets member 15
+    of its flags.
 
   Status stored: none.
 }

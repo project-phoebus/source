@@ -10,8 +10,7 @@
     for port 0's type and socket (else 0).
   - A failure drops the name, deletes the object and tries once more; a
     second failure leaves HINT_$HINTFILE_PTR clear.
-  - FILE_$DELETE gets the UID NAME_$DROP has set to UID_$NIL;
-    FILE_$LOCK's status is not tested.
+
 
   Status stored: none.
 }

@@ -14,7 +14,7 @@
     status_$ok: the block is in the mailbox
     status_$disk_controller_timeout: no mailbox came free
     status_$disk_driver_logic_error: the mailbox is still in use after
-      the interrupt (the block is put in it all the same)
+      the interrupt
 }
 
 procedure win_setup_mailbox(in out ctlr: win7_$ctlr_t;

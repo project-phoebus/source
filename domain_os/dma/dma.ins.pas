@@ -219,11 +219,10 @@ procedure dma_$start(channel: integer; count: integer; va: integer32;
                      out status: status_$t);
   options(extern, val_param);
 
-{ DMA_$START_NCHECK - program a DMA channel for a transfer without
-  checking its buffer: the channel, the byte count, the physical
-  address, the direction (0 to memory, else from memory) and the mode
-  flags (bit 0 auto-initialize, bit 1 address decrement, bit 2
-  cascade); the channel must be free. }
+{ DMA_$START_NCHECK - program a DMA channel for a transfer: the
+  channel, the byte count, the physical address, the direction (0 to
+  memory, else from memory) and the mode flags (bit 0 auto-initialize,
+  bit 1 address decrement, bit 2 cascade); the channel must be free. }
 procedure dma_$start_ncheck(channel: integer; count: integer;
                             pa: integer32; direction: integer;
                             mode: integer; out status: status_$t);

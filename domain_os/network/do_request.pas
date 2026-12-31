@@ -6,12 +6,11 @@
     sau7  0x3C4116F0  network_$do_request (module-local)
     sau8  0x03C10BA0  network_$do_request (module-local)
 
-  - On a socket of its own (no free socket crashes the system), the
-    request is sent and the reply waited for, again and again, up to the
-    retry limit network_$send_request hands back.
+  - On a socket of its own, the request is sent and the reply waited
+    for, again and again, up to the retry limit network_$send_request
+    hands back.
   - A reply marks the node visible and its data pages are dumped.  The
-    retry limit reached (not for the mother node) marks the node not
-    visible.
+    retry limit reached marks the node not visible.
   - With check_flag, the second time out asks PKT_$LIKELY_TO_ANSWER
     whether to go on.
 

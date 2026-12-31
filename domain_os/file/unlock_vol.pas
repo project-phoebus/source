@@ -5,7 +5,7 @@
 
   - The volume's locks are walked (FILE_$READ_LOCK_ENTRYI from index 1)
     and each released as its remote requester would (FILE_$PRIV_UNLOCK
-    by key); the releases' statuses are not read.
+    by key).
 
   Status stored:
     status_$ok: the walk ended ("no more lock table entries")

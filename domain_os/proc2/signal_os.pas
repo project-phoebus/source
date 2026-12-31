@@ -1,5 +1,4 @@
-{ PROC2_$SIGNAL_OS - send a signal to a process for the system, with no
-  permission check.
+{ PROC2_$SIGNAL_OS - send a signal to a process for the system.
 
   Image addresses:
     sau2  0x00E3F0A6  PROC2_$SIGNAL_OS

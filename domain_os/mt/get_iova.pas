@@ -8,7 +8,7 @@
 
   - The address is the object's page's entry of MT_$SCB.cfg_iova (one
     for each of the MT page's three pages) with its offset in the page.
-    Nothing checks that the object is in the MT page.
+
 
   Status stored: none.
 }

@@ -24,8 +24,8 @@ const
   status_$msg_quit_fault = 16#0029000A;
 
   { The highest socket number, 0xE0, the bound of MSG's two tables and of
-    the routines' range checks (every check `<=' but MSG_$OPENI's `<'),
-    and of the loops of MSG_$FORK and MSG_$FREE_ASID. }
+    the routines' range checks, and of the loops of MSG_$FORK and
+    MSG_$FREE_ASID. }
   msg_max_socket = 16#E0;
 
   { The deepest socket queue (MSG_$OPENI, MSG_$ALLOCATEI). }

@@ -6,11 +6,10 @@
     sau9  0x3C4772B0  ct_request_sense (module-local)
 
   - Sends REQUEST SENSE (ct_sense_cdb, set up by CT_$ACQUIRE) into
-    ct_sense and waits for it; SCSI_$DO_COMMAND's status is not tested.
+    ct_sense and waits for it.
   - A filemark, then the end of the medium, then the sense key give the
     status.
-  - The status for a SCSI status other than good is replaced by the
-    sense's.
+
 
   Returns:
     0: no sense, or a recovered error

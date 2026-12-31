@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E73862  PROC2_$WHO_AM_I
 
-  - The current level-1 process's entry's UID; no lock is taken.
+  - The current level-1 process's entry's UID.
 
   Status stored: none.
 }

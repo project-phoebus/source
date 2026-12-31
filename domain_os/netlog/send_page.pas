@@ -3,9 +3,8 @@
   Image addresses:
     sau2  0x00E71C78  NETLOG_$SEND_PAGE
 
-  - Only when sending is on is the internet header built and the page
-    (39 entries of 26 bytes, 1014 bytes) sent through NET_IO_$SEND; the
-    statuses are dropped.
+  - Only when sending is on is the internet header built and the page (39
+    entries of 26 bytes, 1014 bytes) sent through NET_IO_$SEND.
 
   Status stored: none.
 }

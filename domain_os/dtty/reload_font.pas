@@ -7,7 +7,6 @@
     sau6  0x7801F9AA  DTTY_$RELOAD_FONT
     sau7  0x3C4219EA  DTTY_$RELOAD_FONT
 
-  - The status and the result are ignored.
 
   Status stored: none.
 }

@@ -251,12 +251,12 @@ type
   mt_$byte_t = [byte] 0..255;
 
   { A transfer's buffer, passed by address: mt_$queue_request records and
-    checks its address.  MT_$READ's dump copies words into it from 0, so
-    it is declared as words; the bound is the largest transfer. }
+    checks its address.  It is declared as words; the bound is the
+    largest transfer. }
   mt_$buffer_t = array[0..mt_max_length div 2 - 1] of integer;
 
   { The MT page (the map's MT_PAGE section, 0xC00 bytes: the hand-written
-    MT_ASM block, its code and MT_$SCB) as words, MT_$READ's dump. }
+    MT_ASM block, its code and MT_$SCB) as words. }
   mt_$page_words_t = array[0..1535] of integer;
 
   { A page's bytes, as MT_$SIO copies a chained transfer's header between

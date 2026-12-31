@@ -8,9 +8,7 @@
 | the image (modulo the documented widenings); address operands resolve
 | to our objects.
 |
-| TRAP #0 handles "simple" system calls (0-31) that take no arguments
-| or handle their own argument validation.  Unlike TRAP #1-5/7/8 this
-| handler does NOT validate the user stack pointer or copy arguments.
+| TRAP #0 handles "simple" system calls (0-31) that take no arguments.
 |
 | From: 0x00E7B044 (SAU2 map: "E7B044  SVC_$TRAP0", in segment SVC_CATCHER
 | at 0xE7B044, size 0xE40).  This file covers 0x00E7B044..0x00E7B05B - the
@@ -19,7 +17,7 @@
 | Convention:
 |   - D0.w = syscall number (0x00-0x1F)
 |   - No arguments passed via user stack
-|   - Handler called directly, responsible for own argument handling
+|   - Handler called directly
 |
 | Out-of-range dispatch (the branch-chain trick):
 |   The `bcc.b' below does not jump to an error handler; it jumps into the

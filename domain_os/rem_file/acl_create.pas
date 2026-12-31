@@ -4,8 +4,7 @@
     sau2  0x00E6283C  REM_FILE_$ACL_CREATE
 
   - Two requests: a new UID, then the creation with the ACL image (1024
-    bytes) as the request's data.  The reply's ACL UID is handed back
-    whatever the second's status.
+    bytes) as the request's data.  The reply's ACL UID is handed back.
 
   Status stored:
     status_$ok: the second request answered a duplicate UID

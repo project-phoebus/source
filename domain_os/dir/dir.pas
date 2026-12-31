@@ -608,7 +608,7 @@ type
   end;
 
   { A UID whose low half's node (its low 20 bits) is stored on its own:
-    DIR_$FIND_NET merges its index into the field unmasked, uid/
+    DIR_$FIND_NET merges its index into the field, uid/
     uid.ins.pas uid_$gen_low_t's node (bat/bat.ins.pas
     bat_$node_word_t's form, BAT_$MOUNT's store of NODE_$ME), and passes
     the whole on as a UID. }
@@ -861,8 +861,7 @@ procedure dir_$read_def_prot(var handle: dir_$handle_t; in acl_type: uid_$t;
   dir_$do_op_get_entryu's view), read then written: `in out';
   extra_ret, flags1, flags2, link_count and status_ret written first:
   `out' (link_count is passed on to dir_$do_op_read_linku's `out'
-  link_type_ret); parent_uid_ret written on the paths before its one
-  read but not provably: `var'; cont read then written: `in out', a
+  link_type_ret); parent_uid_ret `var'; cont read then written: `in out', a
   dir_$path_index_t (its word index form); size written before every
   read: `out' pinteger; last_start, last_size written only: `out'; max
   the link-text buffer's pointer by value (dir_$do_op_read_linku's
@@ -887,9 +886,9 @@ procedure dir_$do_op_resolve(in path_data: univ name_$long_pname_t;
   two nested routines: uid only read, passed on and its second word
   read for the hash: `in', the view record (DIR_$DO_OP passes its
   local_uid); name read and passed on: `in'; name_len a word by value,
-  compared signed, its address passed on to REM_NAME_$GET_ENTRY;
-  type_ret, uid_ret and extra_ret written by the nested routines on
-  some paths only and read after them: `var'; status_ret written first
+  its address passed on to REM_NAME_$GET_ENTRY;
+  type_ret, uid_ret and extra_ret written by the nested routines and
+  read after them: `var'; status_ret written first
   on every path (dir_$open_dir's `out', AST_$GET_DTV's `out'): `out'. }
 { body: dir/do_op_get_entryu.pas }
 procedure dir_$do_op_get_entryu(in uid: dir_$uid_view_t;
@@ -903,7 +902,7 @@ procedure dir_$do_op_get_entryu(in uid: dir_$uid_view_t;
 { dir_$do_op_read_linku, forward; confirmed against the body
   (dir/do_op_read_linku.pas): uid passed on to dir_$open_dir's `in':
   `in'; name passed on to dir_$find_entry's `in': `in'; name_len a word
-  passed on, buf_len a word compared signed: integer; buf the text
+  passed on, buf_len a word: integer; buf the text
   buffer's pointer by value (the copy's destination); link_type_ret,
   the text's length, cleared first: `out'; uid_ret written first
   (UID_$NIL): `out'; status_ret written first by dir_$open_dir's `out':

@@ -32,9 +32,9 @@
 |                          SMAPS: the global ones from SMAPS + 0x400,
 |                          D1 bit 0 set for those) and the OS page map
 |                          (A2, in OS_PMAPS) with the entry's offset in D3;
-|                          at IPL 7, the old SR in D6.  A VA between 0x8000
-|                          and GLOBAL_B crashes the system ("va not in valid
-|                          mmu manager range")
+|                          at IPL 7, the old SR in D6.  A VA lies below
+|                          0x8000 or from GLOBAL_B on ("va not in valid mmu
+|                          manager range")
 |   MMU_$INSTALL_SPECIAL, MMU_$REMOVE_SPECIAL_SEG, MMU_$PURGE_SEG: the
 |                          special segments' entries, from SMAPS + 0x77DC
 |                          per ASID (0x7800 bytes each) and OS_PMAP_SPECIAL

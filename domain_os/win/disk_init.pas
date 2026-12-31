@@ -9,7 +9,7 @@
     120 ticks) and write enable.
   - Attribute 2 gives the drive id (16#100 plus its low nibble); a caller
     with no geometry gets the three known drives'.
-  - An unknown drive's multiply overwrites total_blocks.
+
   - The ring/disk form: up to ten tries to select the drive and bring
     it up, on the SMD interface to cylinder 0 (the drive id 16#200 plus
     its type), on the PRIAM interface by a fault reset, a sequence up or

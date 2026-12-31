@@ -12,17 +12,15 @@
  *   void FIM_$FRESTORE(void **statep)     0x24(SP) after the 8-register save
  *
  * *statep points at a record written by fim_$copy_fp_frame (length, word
- * sum, then the flag word and fsave frame).  The words are copied onto the
- * stack, last first, while being summed.  If the sum does not match, the
+ * sum, then the flag word and fsave frame).  The words are summed and
+ * checked against the stored sum.  If the sum does not match, the
  * registers are restored, the return address and argument dropped, and
  * the fault "coprocessor protocol violation" (0x0012002D, signal 0x13) is
  * raised by entering FIM_$COM with a descriptor, as FIM_$PARITY_TRAP does.
  * Otherwise, if the flag word is 1, the frame is `frestore'd under
  * FP_$EXCLUSION after making the current address space the FPU owner.
  *
- * The descriptor's class word is pushed from the word at absolute
- * address 0x2000.
- *
+
  * With `fpa_board' (the SAU7: FIM_$FRESTORE 0x3C426D06) a state topped by
  * the flag word 2 is the accelerator's (FIM_$FSAVE's): under its lock,
  * after making the current address space its owner (fpa_$switch_owner,
@@ -86,7 +84,7 @@ FIM_$FRESTORE:
         movea.l %a3,%sp                         /* e21cfc */
         movem.l (%sp)+,%d0-%d3/%a0-%a3          /* e21cfe */
         addq.w  #8,%sp                          /* e21d02  return address, argument */
-        move.w  (0x2000).w,-(%sp)               /* e21d04  3f38 2000: see the header */
+        move.w  (0x2000).w,-(%sp)               /* e21d04  3f38 2000 */
         move.w  #0x13,-(%sp)                    /* e21d08  signal number */
         move.l  #0x0012002D,-(%sp)              /* e21d0c  "coprocessor protocol violation" */
         pea     (%sp)                           /* e21d12  &descriptor */

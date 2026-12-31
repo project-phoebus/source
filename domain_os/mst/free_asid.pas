@@ -19,7 +19,7 @@
   - With the region registers the private regions are freed as with the
     large address space; the region registers' page, shared with other
     ASIDs, stays.
-  - A failed unmap crashes the system.
+
 
   Status stored:
     status_$ok: freed (MST_$UNMAP_PRIVI's)

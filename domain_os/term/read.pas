@@ -8,7 +8,7 @@
 
   - TTY_$K_GET on the real line, conditionally when its DTTE flag is
     set; the result is the count read.
-  - On the early return the result is not assigned.
+
 
   Status stored:
     tty_$k_get's status, converted: the line was mapped

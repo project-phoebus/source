@@ -9,8 +9,7 @@
     block number), the device ids, the geometry, the headers, the
     volume, the page and the status.
   - LOG_$ADD gets a 16-byte record.
-  - A striped volume on a drive addressed by block number crashes the
-    system.
+
 
   Status stored: none.
 }

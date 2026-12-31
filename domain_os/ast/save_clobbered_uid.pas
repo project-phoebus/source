@@ -6,9 +6,8 @@
     sau7  0x3C407E7A  AST_$SAVE_CLOBBERED_UID
     sau9  0x3C40867A  AST_$SAVE_CLOBBERED_UID
 
-  - The UID is kept in ast_$clobbered_uid, and AST_$SET_TROUBLE queued
-    on DXM_'s unwired queue with a copy of it (duplicates checked); the
-    queue's status is not read.
+  - The UID is kept in ast_$clobbered_uid, and AST_$SET_TROUBLE queued on
+    DXM_'s unwired queue with a copy of it (duplicates checked).
 
   Status stored: none.
 }

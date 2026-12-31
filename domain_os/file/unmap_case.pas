@@ -11,8 +11,7 @@
     "!#%&+-?=@^", `_' a blank, `|' a backslash, `#' and hex digits a byte).
   - The output stops, the truncation flag left set, when it is full; a
     NUL follows if there is room.
-  - A negative length stores a NUL; a final `:#' stores nothing; a non-hex
-    digit counts as 0.
+
 
   Status stored: none.
 }

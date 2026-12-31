@@ -7,10 +7,7 @@
     Debugger nil: the target is detached (continued with response 2 if
     an event is pending).  The same process on both sides: the debugger
     is unregistered.
-  - Else the debugger's slot goes into the target's state word, also
-    when it had one already (then "illegal target setup").
-  - Detaching continues the target and then overwrites
-    XPD_$CONTINUE_PROC's status.
+  - Else the debugger's slot goes into the target's state word.
 
   Status stored:
     status_$ok: linked or detached

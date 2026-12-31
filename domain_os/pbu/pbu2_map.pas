@@ -8,18 +8,13 @@
     sau7  0x3C4B6D82  PBU2_$MAP
     sau8  0x03CA5B46  PBU2_$MAP
 
-  - At interrupt level, from a user handler (PBU_$TRAP6); no lock.
+  - At interrupt level, from a user handler (PBU_$TRAP6).
   - Each page's I/O map entry is the page number plus the unit's
     control: a longword (`long_iomap'), else a word and the high word;
-    with word entries (`word_iomap') the page number alone, and a page
-    not wired clears the entries before it.
-  - The result is iova plus the buffer's offset in its page, unset when
-    a check fails; with the DMA through the I/O map space
-    (`pbu_dma_iomap') a unit with its attribute set (attr_set) gets
-    iova's page with the offset.
-  - The fit test compares an offset with the space's end address; the
-    page found not wired keeps its entry (page 0 with the control's
-    bits).
+    with word entries (`word_iomap') the page number alone.
+  - The result is iova plus the buffer's offset in its page; with the
+    DMA through the I/O map space (`pbu_dma_iomap') a unit with its
+    attribute set (attr_set) gets iova's page with the offset.
   - Without the I/O map space (`io_regions') nothing is mapped: the
     result is 0.
 
@@ -32,7 +27,7 @@
     status_$pbu_buffer_too_large: the buffer does not fit from its
       offset in its page
     status_$pbu_buffer_page_not_wired: a page is not wired for the unit
-      (the entries before it invalidated)
+
     status_$ok: always, without `io_regions'
 }
 

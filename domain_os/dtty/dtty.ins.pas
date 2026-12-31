@@ -10,8 +10,8 @@
 
 type
   { The characters DTTY_$WRITE_STRING writes, an `in' `univ' array of
-    one element indexed beyond its bound: tty/tty.ins.pas tty_$chars_t's
-    idiom (the kernel has no bounds checks).  DTTY_$WRITE_STRING reaches
+    one element, a string of any length passed for it: tty/tty.ins.pas
+    tty_$chars_t's idiom.  DTTY_$WRITE_STRING reaches
     character i at the slot's address + i - 1: a 1-based array of bytes. }
   dtty_$chars_t = array[1..1] of char;
 

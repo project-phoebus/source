@@ -4,7 +4,7 @@
     sau2  0x00E4AFA8  dir_$lock_obj
 
   - Under DIR_$MUTEX, the UID's lock record is found or taken off the
-    free list (an empty list crashes the system).
+    free list.
   - Up to three attempts: a writer (mode 2) needs no holder, a reader
     (mode 1) no writer.  Otherwise it queues and waits, the mutex
     released, 8 ticks for a server helper with its short-wait flag,

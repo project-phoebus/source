@@ -7,8 +7,7 @@
   - Otherwise each owner, group and organization SID with rights bit 5,
     and the image's required subsystem, is copied into sids (set_flag)
     or must be there already.  With no image the login SID is nil.
-  - A remote change a restricted local locksmith refuses stores the
-    refusal in a local status.
+
 
   Status stored:
     status_$ok: the SIDs were applied or held

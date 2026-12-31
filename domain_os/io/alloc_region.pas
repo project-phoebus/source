@@ -17,7 +17,7 @@
   - Under io_$exclusion: with fixed the range starts at iova; without,
     the first candidate that fits among lo and the addresses just
     around each range of the map.  The nested fits checks a candidate.
-  - The result is assigned only when a range is allocated.
+
 
   Status stored:
     status_$ok: the range was allocated

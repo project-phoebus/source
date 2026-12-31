@@ -6,7 +6,7 @@
   - The hint file is truncated to length 0; its header is set (version
     7, network 0, port 0's type and socket) and every bucket's slots
     cleared.
-  - 65 buckets are cleared, one more than the hash selects.
+
 
   Status stored: none.
 }

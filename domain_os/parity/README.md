@@ -53,7 +53,7 @@ On the SAU7 the module is the SAU8's with `parity_cache_check` (WIRED_PROC
 system on an error the cache's register (MMU + 16#200) shows, and moves
 the error to the second longword of the memory's 8-byte word when status
 bit 14 says so (PARITY_$INFO's word at 16#14, 0x16 bytes there); on any
-board it takes the page number unmasked, only logs an error with status
+board it only logs an error with status
 bit 9, an AT bus channel check, and crashes the system with
 fault_$io_chan_chk when that bit is set and no lane failed.
 PARITY_$CHK_IO and PARITY_$SET_STATE are the SAU8's.
@@ -151,13 +151,7 @@ chk_in_progress (set by PARITY_$CHK) is cleared by the caller, the
 hand-written FIM_$PARITY_TRAP, after the call, not by PARITY_$CHK.
 
 With `parity_err_regs` (PARITY_$CHK, `chk.pas`'s first body):
-- The scan reads PAR_BUFF's first 256 words, stepping 2 bytes, while
-  the address it records for word i and lane l is i * 4 + l, a byte of
-  the i-th longword.
-- err_data is the word read, or for lanes 0 and 1 that word shifted
-  right by 16 after sign extension.
-- PARITY_$INFO's err_data is at +0x14, beyond the map's 0x14 bytes of
-  PARITY_$INFO (the first word of MISS_STATUS).
+
 - After the error and again after the lane is found, bit 4 of MMU_CCR
   is set around a CACHE_$CLEAR and the system crashes unless MMU_BESR
   then shows every lane good.

@@ -17,8 +17,7 @@
     activated and wired, and threaded, once for each segment of the run.
   - For the paging file the run's segment map entries point at the
     page map.  The address translation cache is purged at the end.
-  - That arm activates and threads the run's first segment on every
-    pass; only the segment map entry follows the run.
+
 
   Status stored:
     status_$ok: mapped

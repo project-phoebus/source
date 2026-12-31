@@ -191,7 +191,7 @@ type
     - name_len a word set to 0, -1 or the entry's character: integer;
     - usage, proc2_$wait_usage_t (proc2/proc2.ins.pas), a zombie's
       copied whole;
-    - pad_51 and pad_ce, never written. }
+    - pad_51 and pad_ce, padding. }
   proc2_combined_info_t = record
     parent_uid: uid_$t;                   { 0x00 }
     cr_rec: integer32;                    { 0x08 }

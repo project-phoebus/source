@@ -9,9 +9,7 @@
   - The option (0..32) picks a TTY_$K_ inquiry, the line's DTTE flag, or
     the serial parameters (SIO_$K_INQ_PARAM); the status is converted at
     the end, except for option 7 on a bad line.
-  - Option 21 sets only bits 0..3 of the value.
-  - Option 18 has no `otherwise'; another parity leaves the value as it
-    was.
+
 
   Status stored:
     the inquiry's status, converted: a known option

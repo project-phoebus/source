@@ -19,7 +19,7 @@
   - With the large VM layout the new address space's BST entries for
     the area's segments link to the old segments, under the PMAP lock;
     a failed growth sets them to none.
-  - A failure does not assign the result.
+
 
   Status stored:
     status_$ok: the area was transferred

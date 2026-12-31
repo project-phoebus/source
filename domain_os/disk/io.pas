@@ -9,9 +9,7 @@
   - A failure goes to disk_$io_error, three of its outcomes counting as
     success.
   - A checked read compares the header (and, checksumming, the page's
-    checksum: a mismatch crashes); a checksummed write is read back.
-  - The `case' on op has no otherwise; with no mapped volume io_volx
-    keeps op's value.
+    checksum); a checksummed write is read back.
 
   Returns:
     status_$ok: the block was transferred

@@ -24,8 +24,7 @@
     status_$r8025_channel_not_open: the channel is 0, above 10 or not
       open
     status_$r8025_illegal_frame_length: a length is negative, or the
-      frame, without a routing field, is longer than the largest the
-      ring takes
+      frame is longer than the largest the ring takes
     status_$r8025_illegal_dest_address: the link address is not two or
       three words
 }

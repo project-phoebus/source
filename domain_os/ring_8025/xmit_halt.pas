@@ -6,7 +6,7 @@
     sau9  0x3C4855B2  ring_8025_xmit_halt
 
   - Passes the transmit halt command with a word of the frame as its
-    block and waits 3 ticks for it; the outcome is not returned.
+    block and waits 3 ticks for it.
 
   Status stored: none.
 }

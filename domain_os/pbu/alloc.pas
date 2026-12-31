@@ -8,7 +8,7 @@
     sau8  0x03C61482  PBU_$ALLOC
 
   - IO_$ALLOC for the unit's I/O unit, npages pages, at iova when fixed;
-    the result is IO_$ALLOC's, unset when the check fails.
+    the result is IO_$ALLOC's.
 
   Status stored:
     io_$alloc's status: the space was allocated, or not

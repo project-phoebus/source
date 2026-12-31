@@ -10,8 +10,8 @@
 const
   { The AT bus manager's status (the SR10.2 status-code database, "OS /
     pc/at bus manager": "(340001) undefined interrupt").
-    ATBUS_$UNDEF_INT crashes with it, and the routines that take an
-    interrupt id for an AT bus interrupt above 15. }
+    ATBUS_$UNDEF_INT has it, and the routines that take an interrupt
+    id. }
   status_$atbus_undefined_interrupt = 16#00340001;
 
   { The AT bus's interrupts, 0..15 (an id's vector word). }

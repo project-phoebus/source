@@ -7,8 +7,7 @@
   - A handle maps its directory in groups of 32 pages, one group per
     cache slot; the result is the slot's base plus (page mod 32) * 1024.
   - On a miss in both slots the current one, or the other if the
-    current holds the wired page, is remapped (MST_$REMAP_PRIVI); a
-    failure, or a mapping of another size, crashes the system.
+    current holds the wired page, is remapped (MST_$REMAP_PRIVI).
 
   Status stored: none.
 }

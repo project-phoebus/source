@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E6BE1C  DISK_$UNASSIGN_ALL
 
-  - DISK_$UNASSIGN for the volumes 1..10, the status never looked at.
+  - DISK_$UNASSIGN for the volumes 1..10.
 
   Status stored: none.
 }

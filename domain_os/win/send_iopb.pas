@@ -7,8 +7,7 @@
     to the start queue RQ: a seek or a recalibration at its head, others
     at its tail, for WIN6_$INT to start.
   - Else the start word, once the controller has taken the last start
-    (4 ticks, then CRASH_SYSTEM with the time-out status), gets the
-    chain's offset, the first block marked started.
+    (4 ticks), gets the chain's offset, the first block marked started.
 
   Status stored: none.
 }

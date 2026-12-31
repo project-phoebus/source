@@ -10,7 +10,7 @@
     boot flags recorded; a tape or floppy boot when the mode asks.
   - Otherwise /sys/boot_shell is resolved, locked and mapped per its
     10-byte header; the result is the program's entry point.
-  - An exit after OS_$BOOT_ERRCHK stores no result.
+
 
   Status stored:
     the last step's status: the program was found

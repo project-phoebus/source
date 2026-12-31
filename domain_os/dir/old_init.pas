@@ -4,7 +4,6 @@
   Image addresses:
     sau2  0x00E314F4  DIR_$OLD_INIT
 
-  - The loop clears entries 0..57.
 
   Status stored: none.
 }

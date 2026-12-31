@@ -6,8 +6,7 @@
     sau6  0x7800B35A  FIM_$GET_USER_PC
     sau7  0x3C40C0EE  FIM_$GET_USER_PC
 
-  - For a process stopped in the kernel, the result is its user-mode PC;
-    nothing is checked.
+  - For a process stopped in the kernel, the result is its user-mode PC.
 
   Status stored: none.
 }

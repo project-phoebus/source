@@ -123,8 +123,7 @@ module files list them).
   `../pkt/brk_internet_hdr.pas` repeating the headings:
   PKT_$BLD_INTERNET_HDR's pkt_info `univ`, as PKT_$SEND_INTERNET's:
   rip_$send_to_port_internet passes RIP_$BCAST_CONTROL, the 30-byte
-  template; PKT_$BRK_INTERNET_HDR's src_node linteger, as BLD's: its one
-  caller, RIP_$SERVER, merges the value into a 20-bit field unmasked.
+  template; PKT_$BRK_INTERNET_HDR's src_node linteger, as BLD's.
 - Used as they are: base, ec, ml, time, misc/crash_system, os, node,
   proc1, netbuf, route, sock, net, xns, xns_idp, app, net_io, mac_os,
   uid, hint, rem_name.  TIME_$CLOCKH_EC is read as

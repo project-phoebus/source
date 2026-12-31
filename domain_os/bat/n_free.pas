@@ -4,7 +4,7 @@
     sau2  0x00E3B9E4  BAT_$N_FREE
 
   - The counts are read under the BAT lock.
-  - The failure path also stores the two counts.
+
 
   Status stored:
     status_$ok: the counts were returned

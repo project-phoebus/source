@@ -16,9 +16,7 @@
     space's segment map entry is pointed at the segment's page map (and
     threaded on it), and the protection is that entry's; the OS wired
     segment and the special segments fault as illegal.
-  - The OS-wired arm returns the MST slot; the anonymous arm releases a
-    PMAP lock it did not take; the wired arm does not test MMU_$VTOP's
-    status.
+
 
   Status stored:
     status_$ok: the page is in

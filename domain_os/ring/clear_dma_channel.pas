@@ -3,9 +3,8 @@
   Image addresses:
     sau2  0x00E757E0  ring_$clear_dma_channel (module-local)
 
-  - A channel still active, or a receive channel whose unit's receive
-    status has bit 0, is aborted; else a channel error crashes the
-    system.  The channel's status is then cleared.
+  - A channel still active, or a receive channel whose unit's receive status
+    has bit 0, is aborted.  The channel's status is then cleared.
   - Not compiled for a controller that moves its packets itself
     (`ring_controller_dma'), which has no DMA channels, nor with the
     board's own DMA (`ring_board_dma'), whose channels are left as they

@@ -6,8 +6,8 @@
     sau7  0x3C420D88  kbd_$set_type (module-local)
 
   - At most two characters are kept; the translation table is chosen by
-    the caller's second character whatever the length,
-    mnk_$ktt_ptrs[ord(ch) - 16#40], entry 0 when that is out of range.
+    the caller's second character, mnk_$ktt_ptrs[ord(ch) - 16#40],
+    entry 0 when that is out of range.
 
   Status stored: none.
 }
@@ -43,8 +43,7 @@ begin
   if kbd.kbd_type_len < 2 then
     kbd.kbd_type_str[1] := chr(0);
 
-  { the translation table, from the second character whatever the
-    length }
+  { the translation table, from the second character }
   idx := ord(type_str[1]) - 16#40;
   if (idx < 0) or else (idx > mnk_$ktt_max) then
     idx := 0;

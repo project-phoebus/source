@@ -4,9 +4,7 @@
   Image addresses:
     sau2  0x00E67A02  TTY_$K_SET_DELAY
 
-  - The delay is tested, before the line is looked up, with a set
-    constant: a word of 32 or more is taken modulo 32, so 32..36 pass
-    as 0..4.
+  - The delay is tested before the line is looked up.
 
   Status stored:
     tty_$i_get_desc's status: the line has a descriptor, or not

@@ -10,13 +10,12 @@
   - A new area of the same sizes is made for new_asid; the result is its
     handle.  The source is marked in transition for the copy.
   - Each allocated segment outside the stack has the two ASTEs found or
-    made under the AST lock (a failure crashes the system) and handed to
-    AST_$COPY_AREA; a failure there deletes the copy and ends the walk.
+    made under the AST lock and handed to AST_$COPY_AREA; a failure
+    there deletes the copy and ends the walk.
   - With the large VM layout, under the PMAP lock, the copy's segments'
     BST entries are set to none, and each copied segment's map entry in
     the source's address space is made valid on its ASTE's page map.
-  - The final clear of the in-transition mark runs without the area
-    lock.
+
 
   Status stored:
     status_$ok: the area was copied

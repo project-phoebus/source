@@ -6,8 +6,7 @@
 
   - The fifth argument picks DISK_$PV_ASSIGN_N's flags: above 0 assign
     only (1), 0 also the geometry (5), below 0 also the label record
-    (7), whose first six bytes are stored at the address -value.
-  - pv_label is not cleared before the mount.
+    (7).
 
   Status stored:
     disk_$pv_assign_n's status: in either case

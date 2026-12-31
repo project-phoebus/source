@@ -7,7 +7,7 @@
   - If the hint file is published and the two UIDs' keys differ, the
     source's first hint is recorded for the target under
     HINT_$EXCLUSION_LOCK.
-  - Only the source's first hint is recorded.
+
 
   Status stored: none.
 }

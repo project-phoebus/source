@@ -18,9 +18,7 @@
     may send a null packet to node 4 and report a failure.
   - Quit: the timer is cancelled, NETWORK_$RQST_DONE_EC advanced and the
     process unbound.
-  - A failed header build and the quit arm go on after CRASH_SYSTEM.
-  - A propagation whose TIME_$ADVANCE fails is sent at once; arm 3's
-    early path skips the scan.
+
 
   Status stored: none.
 }

@@ -5,7 +5,7 @@
     sau3  0x00E72050  IIC_$INT_STATISTICS
 
   - IIC_$STATISTICS into the caller's buffer; the length is the record's
-    56 bytes, 0 when it fails.  max_len is not read.
+    56 bytes, 0 when it fails.
 
   Status stored:
     IIC_$STATISTICS's status: the counters were returned, or not

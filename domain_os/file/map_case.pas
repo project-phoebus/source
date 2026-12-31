@@ -11,8 +11,7 @@
   - Control and high bytes become `:#' and two hex digits; `:' `::',
     blank `:_', backslash `:|'.
   - The truncation flag is left set when the output fills.
-  - Capitals are escaped without a room check; 10..15 of the high nibble
-    come out as `:'..`?'.
+
 
   Status stored: none.
 }

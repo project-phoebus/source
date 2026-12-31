@@ -12,7 +12,7 @@
     again; replies to other requests are discarded.
   - A timeout adds 12 to the retry count (a busy reply 1): past 60 the
     node is given up on, except the diskless node's mother.
-  - A failed socket allocation crashes the system.
+
 
   Status stored:
     the reply's status: a reply came

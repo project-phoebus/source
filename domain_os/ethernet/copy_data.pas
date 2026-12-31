@@ -9,7 +9,7 @@
   - len bytes from vector element idx (from 1) at offset onward go to
     the address in dest, as far as element iov_cnt; idx and offset are
     left where the copy stopped.
-  - offset := n when the request ends inside an element.
+
 
   Status stored: none.
 }

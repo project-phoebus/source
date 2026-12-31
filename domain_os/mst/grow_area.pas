@@ -12,8 +12,7 @@
   - The address's MSTE must name a current anonymous area.  Growing
     maps the new segments first, then AREA_$GROW (a failure unmaps
     them); shrinking grows first, then unmaps the segments left over.
-  - The undo's unmap reports into a local status, and runs also with no
-    segment mapped (a zero length).
+
 
   Status stored:
     status_$ok: resized

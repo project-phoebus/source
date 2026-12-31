@@ -7,7 +7,7 @@
     '/' absolute, "//" a network path (each '/' counted in consumed).
   - "`node_data" or "`node_data/..." is a node-data path; one over 256
     bytes an error.
-  - The result is always true.  consumed is only incremented, never set.
+  - The result is always true.  consumed is incremented.
 
   Status stored: none.
 }

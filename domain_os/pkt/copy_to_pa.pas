@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E1251C  PKT_$COPY_TO_PA
 
-  - Under a cleanup handler, a data page for each 1024 bytes, mapped,
-    filled and unmapped; a failed mapping crashes the system.
+  - Under a cleanup handler, a data page for each 1024 bytes, mapped, filled
+    and unmapped.
   - A fault unmaps the page still mapped, gives back every page taken
     and is signaled on.
 

@@ -6,7 +6,7 @@
     sau5  0x00E70278  SMD_$WS_INIT
     sau6  0x78077616  SMD_$WS_INIT
 
-  - ctx's font index, the caller's, picks the font; ctx gets its pointer
+  - ctx's font index picks the font; ctx gets its pointer
     and hidden-memory position, the unit's register block and display
     record, and a status.
   - With `color_displays' (base/config.ins.pas) a color display (types

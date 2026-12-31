@@ -22,11 +22,10 @@
     range request checks every range before it changes any.
   - A request that fails after its checks counts in eth_stat_errors
     statistic.
-  - Adding no multicast addresses stores no status, and the status slot
-    is then tested.
+
   - With `ethernet_vme': the adapter's information is the start block's
-    word 1, and no status is stored for it; set_station gives the
-    controller the address and turns it on, two requests.
+    word 1; set_station gives the controller the address and turns it
+    on, two requests.
 
   Status stored:
     status_$ok: the request was done
@@ -77,10 +76,9 @@ var
   k: integer;
   delta: integer;
 
-  { set_station - give the adapter a station address, which must have
-    both halves nonzero; the result of the command is not kept, its
-    status is.  With `ethernet_vme', the address request and then, when
-    it succeeds, the request that turns the address on. }
+  { set_station - give the adapter a station address.  With
+    `ethernet_vme', the address request and then, when it succeeds, the
+    request that turns the address on. }
   procedure set_station(u: ethernet_$unit_ptr_t;
                         var station: ethernet_$addr_t;
                         out status: status_$t);

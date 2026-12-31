@@ -18,7 +18,7 @@
     address, for all or for a multicast address on the unit's list is
     also looped back, copied, through MAC_OS_$DEMUX.
   - A failed transmit counts in eth_stat_xmit_failed, another error in
-    eth_stat_errors.  A failed copy or loopback is not reported.
+    eth_stat_errors.
   - With `ethernet_vme': only the header's length is rounded up; every
     piece is copied into the transmit buffer, the data page mapped with
     NETBUF_$GETVA for the copy and given back after it.

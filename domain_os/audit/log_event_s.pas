@@ -9,11 +9,8 @@
   - Under the lock, the event is logged when the list's flag member 0
     is set or the trail is corrupted, else when its UID is in the list's
     hash table.
-  - The record goes into the mapped log buffer, which is written back
-    and mapped further on when too small.  A failure closes and reopens
-    the log, and crashes the system if that fails too.
-  - The record size is computed from the caller's data_len; the copy is
-    clamped to 2048 bytes.
+  - The record goes into the mapped log buffer, which is written back and
+    mapped further on when too small.  A failure closes and reopens the log.
 
   Status stored: none.
 }

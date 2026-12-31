@@ -10,7 +10,7 @@
   - Only while the page owner table is in use (the Multibus present, or
     a VME unit set up).  For a unit above 15 every owned page is unwired
     outright, the owners kept; for a unit of 0..15 the pages it owns
-    (PBU_$DELETE_PPN, its status ignored).
+    (PBU_$DELETE_PPN).
 
   Status stored: none.
 }

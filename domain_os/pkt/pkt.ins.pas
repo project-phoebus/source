@@ -96,8 +96,8 @@ type
     parameter of that name would otherwise meet inside its `with'
     (net_io/send.pas).  network/network.ins.pas and netlog/send_page.pas
     pass the record whole.  dest_node and src_node are linteger:
-    RINGLOG_$LOGIT merges both into 20-bit packed fields unmasked, the
-    form of a value whose type admits no negative values
+    RINGLOG_$LOGIT merges both into the 20-bit packed node fields (each
+    value fits), the form of a value whose type admits no negative values
     (pkt_$net_addr_t's node below, NODE_$ME).  The users compare them
     for equality and assign them (NET_IO, ROUTE, RING): the same code
     either way. }
@@ -157,7 +157,7 @@ type
   pkt_$bytes_ptr_t = ^pkt_$bytes_t;
 
   { The network and node PKT_$LIKELY_TO_ANSWER is asked about.  The node
-    goes unmasked into a 20-bit packed field, the form for a value whose
+    goes into a 20-bit packed field (it fits), the form for a value whose
     type admits no negative values: linteger, as node/node.ins.pas's
     NODE_$ME.  PKT_$SAR_INTERNET builds one in its frame from its
     routing key and node. }

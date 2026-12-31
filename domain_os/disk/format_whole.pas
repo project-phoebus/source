@@ -5,7 +5,7 @@
 
   - One queue block (operation 10) goes to the volume's driver through
     DISK_$DO_IO; a queued request is waited for and the block returned.
-  - The index test is the set's bit modulo 32.
+
 
   Status stored:
     the request's status: the volume was formatted, or not

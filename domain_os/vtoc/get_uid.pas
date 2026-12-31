@@ -6,7 +6,7 @@
   - Under ml_$vtoc_lock the index is mapped through the partitions to a
     block (new format: its low two bits the bucket), and the bucket or
     VTOC block chain followed, 20 slots or 5 entries a block.
-  - On the not-mounted path buf is released before it is set.
+
 
   Status stored:
     status_$ok: the UID was found (the last read's status)

@@ -7,7 +7,7 @@
   - The current process's SIDs, projects and project lists are copied
     into asid's rows; with the free-ASID bit clear, the three copied
     login SIDs become UID_$NIL.
-  - The free-ASID bit tested is the current process's.
+
 
   Status stored:
     status_$ok: always

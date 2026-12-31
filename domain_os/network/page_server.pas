@@ -30,8 +30,7 @@
     failure (NETWORK_$REPORT_FAILURE).
   - After each, the first later slot whose eventcount has already
     reached its value is served.
-  - A failed WP_$CALLOC crashes the system after NETWORK_$ZERO_PAGE_PA
-    is set.
+
   - The overflow reply's first four bytes are FFFF FFFF over the request
     bytes copied there.
 

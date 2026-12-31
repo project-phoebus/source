@@ -6,8 +6,7 @@
     sau7  0x3C44DA20  FLP_$REVALIDATE
     sau8  0x03C45A20  FLP_$REVALIDATE
 
-  - After a new disk was noticed, the unit may do I/O again; the unit is
-    not checked.
+  - After a new disk was noticed, the unit may do I/O again.
   - The AT bus form then seeks the drive one cylinder on, which clears
     the disk change line.
 

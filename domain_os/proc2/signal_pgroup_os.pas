@@ -1,11 +1,11 @@
 { PROC2_$SIGNAL_PGROUP_OS - send a signal to a process group for the
-  system, with no permission check.
+  system.
 
   Image addresses:
     sau2  0x00E3F2C2  PROC2_$SIGNAL_PGROUP_OS
 
   - Under ml_$proc2_lock the group's index is found and
-    proc2_$signal_pgroup_internal called without the check.
+    proc2_$signal_pgroup_internal called.
 
   Status stored:
     proc2_$signal_pgroup_internal's status: always

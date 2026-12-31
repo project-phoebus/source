@@ -15,12 +15,9 @@
     and the control's high word; with word entries (`word_iomap') the
     page number alone.
   - A page already wired ends the loop; another failure unwires the
-    pages wired so far (a failure there crashes the system).
+    pages wired so far.
   - The result is iova plus the buffer's offset in its page, its address
-    on the bus (unset when a check fails).
-  - The fit test compares with the space's end address; the failed
-    page's entry is written and no fail bit set; the undo loop's bounds
-    are unsigned.
+    on the bus.
   - Without the I/O map space (`io_regions') nothing is wired: the
     result is 0.
 

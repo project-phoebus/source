@@ -68,10 +68,9 @@ const
                                         { "function not supported for this
                                           device type" }
 
-  { The code io_$add_region and IO_$FREE_MAP pass to CRASH_SYSTEM when
-    the region list is exhausted or a region cannot be freed: 0x2A, which
-    has no text in the status-code database (MBUS_$DEFINE_INT crashes
-    with the same code). }
+  { The code io_$add_region and IO_$FREE_MAP pass to CRASH_SYSTEM: 0x2A, which
+    has no text in the status-code database (MBUS_$DEFINE_INT uses the same
+    code). }
   status_$io_region_crash = 16#0000002A;
 
 type

@@ -11,9 +11,8 @@
     sau8  0x03C81AFA  ring8_$start_rx (nested)
     sau9  0x3C47D6FA  ring8_$start_rx (nested)
 
-  - The AT bus handler IO_$ACQUIRE installs; its argument (the DCTE) is
-    not read.  No unit initialized, or a fault: crash with
-    status_$network_hardware_error.
+  - The AT bus handler IO_$ACQUIRE installs; its argument (the DCTE) is not
+    read.
   - The units are serviced (ring8_$unit_int, nested) until a pass finds
     nothing; then a receive given a new buffer is started
     (ring8_$start_rx, nested).

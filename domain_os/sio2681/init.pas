@@ -17,8 +17,7 @@
     static int_vectors (OS_INIT_DATA's SIO_IO block) holds the two
     stubs' addresses.
   - With `sio2681_pbu_int' the chip's interrupt is then acquired as PBU
-    unit 1, the stub's cell its handler, the chip's registers its CSR;
-    the acquisition's status is not looked at.
+    unit 1, the stub's cell its handler, the chip's registers its CSR.
   - With `sio2681_chip_2_pbu_8' the second chip's registers are 16#100
     bytes after the first's, and a chip given vector 2 has its stub in
     SIO_VEC2 and its interrupt acquired as PBU unit 8.

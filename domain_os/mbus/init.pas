@@ -6,8 +6,7 @@
     sau5  0x00E308FC  MBUS_$INIT
     sau6  0x78037D4C  MBUS_$INIT
 
-  - Levels 7..15 keep a nil handler until MBUS_$DEFINE_INT gives them
-    one; the handlers' arguments are left as they are.
+  - Levels 0..6 get MBUS_$UNDEF_INT.
   - With the polled adapter (`mbus_polled_adapter') MBUS_$INT is
     installed for the Multibus's vector first, levels 0..7 get
     MBUS_$UNDEF_INT, MBUS_$HIGH_OK is bit 5 of the probed register and

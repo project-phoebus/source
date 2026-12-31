@@ -3,7 +3,6 @@
   Image addresses:
     sau2  0x00E41C04  PROC2_$SET_TTY
 
-  - No lock.
 
   Status stored: none.
 }

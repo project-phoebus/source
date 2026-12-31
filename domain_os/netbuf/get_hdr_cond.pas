@@ -5,7 +5,7 @@
     sau8  0x03C100BE  NETBUF_$GET_HDR_COND
 
   - Under the spin lock va gets the list's head; a nil head means none
-    (false, phys not written).  Otherwise the head moves on and, after
+    (false).  Otherwise the head moves on and, after
     the lock, phys gets the page's physical address (true).
 
   Status stored: none.

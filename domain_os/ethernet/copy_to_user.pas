@@ -9,7 +9,7 @@
   - len bytes from src go into the vector's elements from element idx at
     offset, as far as element iov_max; idx and offset are left where the
     copy ended.
-  - offset := n when the request ends inside an element.
+
 
   Status stored: none.
 }

@@ -10,9 +10,7 @@
   - With it, a line in use is present; otherwise the line's control
     register is probed.  The PBU unit is set up for the probe if the
     driver has not set it up, and set down after it.
-  - The probe's setup passes the first longword of IIC_$INT's code as
-    the handler, not its address; the unit is set down again before an
-    interrupt can use it.
+
 
   Status stored: none.
 }

@@ -14,15 +14,13 @@
     the transfer address 0); with member 3 one in the bus's memory, at
     16#80000..16#FFFFF or 16#900000..16#FFFFFF; otherwise wired pages of
     the unit, physically contiguous and within 64 KB when there are
-    several.  A one-page buffer that is not the bus's memory is not
-    checked against the windows.
+    several.
   - With the DMA through the I/O map space (`pbu_dma_iomap') the unit's
     wired pages are mapped instead (PBU2_$MAP, the space allocated
     first when the unit has none) at the channel's page of the space,
     and the transfer starts at the mapped address; the mapping is kept
     in the channel's record (PBU_$MAPPED_INFO) for PBU_$DMA_STOP.  The
-    bus's second window is 16#100000..16#FFFFFF, and members 2 and 3
-    set no transfer address of their own.
+    bus's second window is 16#100000..16#FFFFFF.
   - Members 0, 1 and 2 give the channel's mode 1, 2 and 4 (the last
     one given), 0 without them.
   - Otherwise not supported; nothing else is read.

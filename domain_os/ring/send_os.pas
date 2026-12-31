@@ -13,7 +13,7 @@
   - A packet for another node or for all is sent with RING_$SENDP under
     the NET_IO lock; one for this node or for all is looped back through
     MAC_OS_$DEMUX.
-  - A loopback failure is not reported.
+
 
   Status stored:
     status_$ok: the packet was looped back only

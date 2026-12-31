@@ -5,7 +5,7 @@
 
   - The request word's bits choose AST_$GET_ATTRIBUTES' flags as in
     FILE_$GET_ATTR_INFO.  The record, the location and the status go
-    back to the caller whatever the status.
+    back to the caller.
 
   Status stored:
     ast_$get_attributes's status: the attributes were read, or not

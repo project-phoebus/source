@@ -6,14 +6,14 @@
   - The selector is bits 4..11 of the UID's low half's high word,
     masked with 16#E0; the UID used has bits 25..27 of its low half
     cleared.
-  - 16#80: the named object's ACL attributes, copied out whatever the
-    status; 16#40 and 16#20: the named directory's default file or
+  - 16#80: the named object's ACL attributes, copied out;
+    16#40 and 16#20: the named directory's default file or
     directory protection.
 
   Status stored:
     ast_$get_acl_attributes' status: selector 16#80
     dir_$get_def_protection's status: selector 16#40 or 16#20
-    status_$ok: any other selector (nothing else is written)
+    status_$ok: any other selector
 }
 
 procedure acl_$convert_funky_acl(in acl_uid: uid_$t;

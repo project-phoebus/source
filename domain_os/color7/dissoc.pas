@@ -3,8 +3,8 @@
   Image addresses:
     sau7  0x3C48475A  COLOR7_$DISSOC
 
-  - The registers have no owner, whichever process asks; then the
-    drawing engine is waited for (COLOR7_$BUSY_WAIT).
+  - The registers have no owner afterwards; then the drawing
+    engine is waited for (COLOR7_$BUSY_WAIT).
 
   Status stored:
     COLOR7_$BUSY_WAIT's status: always

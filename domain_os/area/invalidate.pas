@@ -12,8 +12,7 @@
     the pages are freed with area_$free_segments, the lock released.
   - A reversed area (segment n is group -n - 1) frees a partial first
     group, the whole groups below it, then the rest.
-  - The reversed area's first range starts from page_offset as it was
-    before the clamp.
+
 
   Status stored:
     status_$ok: the pages were freed, or none were to be
@@ -73,7 +72,7 @@ begin
         start := lshft(group, 5) + page_offset;
         group_last := lshft(group, 5) + 32 - 1 - page_offset;
 
-        { the clamp, after start is formed }
+        { the clamp }
         if group_last > max_page then
           page_offset := 16#1F - (max_page & 16#1F);
 

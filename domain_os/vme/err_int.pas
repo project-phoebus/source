@@ -3,9 +3,8 @@
   Image addresses:
     sau5  0x00E0AC7A  VME_$ERR_INT
 
-  - The bus state is saved (VME_$SAVE_VME).  Bit 14 of the saved word_60
-    crashes the system with status_$vme_bus_error; else 16#60 is written
-    into the adapter's word at 0x40 (what that does is not known).
+  - The bus state is saved (VME_$SAVE_VME) and 16#60 is written into the
+    adapter's word at 0x40 (what that does is not known).
   - The result is true.
 
   Status stored: none.

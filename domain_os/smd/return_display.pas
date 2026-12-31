@@ -12,12 +12,12 @@
     unmapped from it, and the display reset in full.
   - A screen manager that owns the unit gets a return request (member 14
     of the pending requests) and the overlay's ec_2 advanced.
-  - When the caller is not the borrower, no status is written.
+
   - With `display_devices' (base/config.ins.pas) the unit's device gets
     the four cursor patterns and is dissociated from the borrower.
 
   Status stored:
-    smd_$unmap_display_u's status: the caller is the borrower
+    smd_$unmap_display_u's status: the borrower's display was unmapped
       (smd_$not_mapped becomes status_$ok)
     the device's dissociation's status: with `display_devices'
     smd_$illegal_unit: the unit is not valid

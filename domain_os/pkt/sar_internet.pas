@@ -3,8 +3,8 @@
   Image addresses:
     sau2  0x00E71EC4  PKT_$SAR_INTERNET
 
-  - On a socket of its own (none crashes the system); a reply with the
-    request's id has its template and data copied out, others dropped.
+  - On a socket of its own; a reply with the request's id has its template and
+    data copied out, others dropped.
   - A timeout resends up to the retry limit, asking
     PKT_$LIKELY_TO_ANSWER after the second try; the node is noted as
     not answering past two.

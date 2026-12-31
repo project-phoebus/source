@@ -5,7 +5,7 @@
 
   - For a target found with an event pending, the debugger's response
     is stored, the event cleared and the target's eventcount advanced.
-  - The response's low byte is merged unmasked.
+
 
   Status stored:
     PROC2_$FIND_ASID's status: the target was continued, or not found

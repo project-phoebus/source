@@ -7,7 +7,7 @@
     sau4  0x0F81BD10  TERM_$SEND_KBD_STRING
     sau7  0x3C41ECE2  TERM_$SEND_KBD_STRING
 
-  - KBD_$PUT for line 0 with type 0; the converted status is dropped.
+  - KBD_$PUT for line 0 with type 0.
 
   Status stored: none.
 }

@@ -16,8 +16,7 @@
   - When fewer than 24 pages are clean, working sets are scanned or
     purged: an overdue or idle one, else one picked at random in
     proportion to its pages above the floor.
-  - A failed batch write or CAL_$SHUTDOWN crashes the system; a diskless
-    node runs no shutdown.
+  - A diskless node runs no shutdown.
 
   Status stored: none.
 }

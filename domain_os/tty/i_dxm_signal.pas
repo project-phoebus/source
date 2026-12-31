@@ -6,7 +6,7 @@
 
   - The DXM helper process calls it for each callback TTY_$I_SIGNAL
     queued, with a pointer to its copy of the signal entry.
-  - PROC2_$SIGNAL_PGROUP_OS's status is ignored.
+
 
   Status stored: none.
 }

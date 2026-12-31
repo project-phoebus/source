@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E415C2  PROC2_$SHUTDOWN
 
-  - PROC2_$SUSPEND for each bound entry of another address space, its
-    status never read.  No lock is taken.
+  - PROC2_$SUSPEND for each bound entry of another address space.
 
   Status stored: none.
 }

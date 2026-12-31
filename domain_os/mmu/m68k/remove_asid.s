@@ -23,7 +23,7 @@
  * raises IPL 7 outright (`ori #0x700,SR', no save), enables PTT access,
  * re-reads the entry, and if it still matches hands its ppn to
  * mmu_$remove_pmape (%d2 = (%a3 - PFT_BASE) >> 2); then CSR :=
- * MMU_$PID_PRIV and `andi #0xf8ff,SR' FORCES IPL 0 - not a restore.
+ * MMU_$PID_PRIV and `andi #0xf8ff,SR' sets IPL 0.
  *
  * Deviations from the image bytes, forced by separate assembly:
  *   0xE23F46  move.w (-0x21c,PC),%d0  -> move.w MMU_$PID_PRIV,%d0   (+2)

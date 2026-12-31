@@ -26,9 +26,7 @@ const
                                           information not available or
                                           no needed }
 
-  { WIN_SCSI_$DINIT's crash status for a fixed disk that answers neither
-    the format device page nor the rigid disk geometry page; the
-    database has no text for it. }
+  { WIN_SCSI_$DINIT's status; the database has no text for it. }
   win_scsi_no_geometry = 16#00880037;
 
   { The controller numbers, 0..8: a target's bus times 8 plus its

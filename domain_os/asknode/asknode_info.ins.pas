@@ -174,16 +174,15 @@ type
     - 4 (and 16#18), the node or root UID: the UID copied, its high
       longword negated to +0x12, the node merged at +0x1E
       (asknode_$node_word_t), 1 minus the high longword to +0x22,
-      ROUTE_$PORT[0]'s network to +0x26; the remote path reads +0x22 +
-      +0x08 and +0x12 + +0x08, the node and the network back; the
-      longwords at +0x16 and +0x1A are not addressed;
+      ROUTE_$PORT[0]'s network to +0x26; the remote path reads +0x22 + +0x08
+      and +0x12 + +0x08, the node and the network back;
     - 16#10, four units' statistics, DISK_$GET_STATS's block copied to
       +0x08 + 0x16 * unit;
     - 2, the boot time and the clock's high longword;
     - 16#A, VOLX_$GET_INFO's UID and two counts; the remote path hands
       the UID to HINT_$ADDI;
-    - 16#12 (and 16#4F), PROC2_$LIST's count and UIDs, the count
-      compared signed: integer; 0x39 UIDs (the maximum);
+    - 16#12 (and 16#4F), PROC2_$LIST's count (integer)
+      and UIDs; 0x39 UIDs (the maximum);
     - 16#57 (and 16#59), PROC2_$LIST2's count, flag, next index and
       UIDs; 0x3E UIDs, to +0x1FF;
     - 16#14 (and 16#21), PROC2_$GET_INFO's and _$INFO's 0x1F8 bytes;
@@ -191,9 +190,8 @@ type
     - 16#1C, six UIDs' worth: the count 6 at +0x08, the root, node and
       node-data UIDs at +0x0A, +0x12, +0x1A, the paging file's at +0x22,
       a fifth UID whose low longword at +0x2E takes the node
-      (asknode_$node_word_t; its high longword at +0x2A is not written),
-      ROUTE_$PORT[0]'s network at +0x36; the remote path reads the count
-      signed;
+      (asknode_$node_word_t), ROUTE_$PORT[0]'s network at +0x36; the remote
+      path reads the count signed;
     - 16#1F, the local diagnostics: the version 3, NETWORK_$DISKLESS,
       NETWORK_$MOTHER_NODE, RING_$DATA[0] whole to +0x10,
       NETWORK_$FAILURE_REC whole to +0x4C (four longwords),
@@ -208,17 +206,15 @@ type
       PEB_$GET_INFO's word; the real pages as a word and, at +0x4C, as
       a longword; NETWORK_$DISKLESS; the paging node; the boot volume's
       word at +0x1A (only cleared); MMU_$SYSTEM_REV; the GPU word;
-      IO_$GET_CONFIG's four words; the volume count at +0x2A and two
-      word arrays indexed by it from 1, eight entries each (the loop
-      runs ten times: entries 9 and 10 of the first array would be the
-      second's 1 and 2, as the image has it); the word 1 at +0x50;
+      IO_$GET_CONFIG's four words; the volume count at +0x2A and two word
+      arrays indexed by it from 1, eight entries each; the word 1 at +0x50;
     - 16#29, the network statistics, in the order of the stores'
       offsets;
     - 16#2B, PROC2_$GET_PID's word;
     - 16#2F, NETWORK_$FAILURE_REC whole (four longwords);
     - 16#31, LOG_$READ's or _$READ2's length and buffer, LOG_$READ2's
-      maximum 0x400 bytes, so the reply is 0x40A bytes when this variant
-      is the largest; the remote path stores the data length at +0x08;
+      maximum 0x400 bytes; the remote path stores the data length at
+      +0x08;
     - 3, the remote path's view: the reply's data from +0x0A,
       PKT_$SAR_INTERNET's data buffer;
     - 16#33, PROC1_$GET_LIST's count and list;

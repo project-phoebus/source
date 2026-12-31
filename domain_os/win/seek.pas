@@ -14,7 +14,7 @@
     re-initialize the drive.
   - The descriptor-list form positions a drive for RETRY_DATA_CHECK, up
     to two seek commands.
-  - Two timeouts return 0 without recording the cylinder.
+
   - The ring/disk form (module-local) takes the cylinder alone: a drive
     on its cylinder already is left there; one not ready or at fault is
     brought up (DISK_INIT) when the caller waits, else the seek fails;

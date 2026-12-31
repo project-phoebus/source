@@ -6,9 +6,8 @@
     sau8  0x03C0B96C  ATBUS_$DEVICE_INTERRUPTING
     sau9  0x3C40C944  ATBUS_$DEVICE_INTERRUPTING
 
-  - An interrupt above 15 crashes the system; so does one that is not
-    the one defined on its level.  The result is its system bus level's
-    (SYSBUS_$DEVICE_INTERRUPTING).
+  - The interrupt, 0..15, is the one defined on its level.  The result
+    is its system bus level's (SYSBUS_$DEVICE_INTERRUPTING).
   - The check is ATBUS_$ENABLE_DEVICE's.
   - With `atbus_pics' the interrupt's controller input is read from
     its request register.

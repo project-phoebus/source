@@ -9,7 +9,7 @@
   - The ANSI controller's form: the status word goes to WIN_$CSTAT; a
     completed command's error bits give the primary status, the general
     status (refined by win_$sense_general_status) the secondary.
-  - Bit 3, or an unknown state, crashes the system.
+
   - The descriptor-list form (`win_descriptor_ctlr'): the status word
     and error code WIN_$INT saved are decoded.  WIN_$CNT counts each.
 
@@ -177,7 +177,7 @@ begin
   win_$attn := attn;
   secondary := win_$sense_general_status(unit, attn, clear_cmd);
 
-  { the clearing command, its status ignored }
+  { the clearing command }
   cmd := clear_cmd;
   if cmd = 0 then
     cmd := fallback;

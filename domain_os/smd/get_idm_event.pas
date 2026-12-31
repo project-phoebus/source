@@ -12,7 +12,7 @@
   - The record's last word: a button event's buttons (remembered), a
     keystroke's character and modifier, or for a pointer-up event the
     remembered buttons, the type becoming button-down.
-  - Type 4, and any type outside 1..5, leaves the word as it was.
+
 
   Status stored:
     smd_$get_unit_event's status: always

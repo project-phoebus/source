@@ -12,10 +12,8 @@
   - The address's MSTE gives the object, its offset, the wired flag and
     the touch count; the range is unmapped (if mapped to that object)
     and mapped again with the new rights.
-  - If either step fails, it is mapped again with the old rights as the
-    super-user.
-  - The offset is formed in word arithmetic, keeping only bit 0 of the
-    area segment.
+  - If either step fails, it is mapped again with the old rights.
+
 
   Status stored:
     status_$ok: remapped

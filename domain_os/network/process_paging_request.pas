@@ -23,10 +23,7 @@
     attributes: reply 7, in the old format for a version below 5; log
     kind 4.  Any other op: reply 9.
   - Nested in NETWORK_$PAGE_SERVER, which includes this fragment.
-  - The page-in send loops stop on st; a checksum mismatch goes on after
-    CRASH_SYSTEM.
-  - GET_CHKSUM is passed data_len; AREA_$TOUCH returns holding the PMAP
-    lock; the attribute reply's log does not depend on its status.
+
 
   Status stored (in the reply):
     status_$ok: an attributes or ring information request
@@ -71,7 +68,7 @@
     { The log word NETLOG_$LOG_IT is handed as two words (arguments 5
       and 6): the log kind in its top byte (1, 2, 3, 4), the socket
       queue's depth in bits 23..20 and the requesting node in bits
-      19..0, merged unmasked into the whole longword. }
+      19..0. }
     network_$ps_log_word_t = record
       case integer of
         1: (bits: packed record

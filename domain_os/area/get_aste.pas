@@ -15,7 +15,7 @@
   - Otherwise, with create, a fresh ASTE gets the segment's map from the
     group's page-map block (through DBUF or area_$rpmap_get), or a
     cleared one for a new segment, and is chained onto the group.
-  - The failure exits do not assign the result.
+
 
   Status stored:
     status_$ok: the ASTE was found or made

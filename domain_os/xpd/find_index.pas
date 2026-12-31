@@ -4,9 +4,8 @@
   Image addresses:
     sau2  0x00E5AF38  XPD_$FIND_INDEX
 
-  - The UID's index (PROC2_$FIND_INDEX) is returned whatever the
-    status; the caller must be the target's debugger and the target
-    stopped (flag 4).
+  - The result is the UID's index (PROC2_$FIND_INDEX); the caller must
+    be the target's debugger and the target stopped (flag 4).
 
   Status stored:
     PROC2_$FIND_INDEX's status: found and stopped, or not found

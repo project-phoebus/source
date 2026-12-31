@@ -8,8 +8,7 @@
     directory DIR_$OLD_FIND_NET (flag true) or DIR_$OLD_FIND_UID answers.
   - With flag true the result is the extra longword; with flag false the
     name and its length.
-  - DIR_$OLD_FIND_NET's answer stores no status, so status_ret is left
-    as the caller had it.
+
 
   Status stored:
     the reply's status: DIR_$DO_OP answered

@@ -118,9 +118,8 @@ type
   end;
 
   { The reply of READ_DIR and READ_REP, received into a NETBUF header
-    page: the entry count at 0x16; the wire bytes READ_DIR unpacks from
-    0x18; the replica records READ_REP copies from 0x18.  The page holds
-    27 records. }
+    page: the wire bytes READ_DIR unpacks from 0x18; the replica records
+    READ_REP copies from 0x18.  The page holds 27 records. }
   rem_name_$read_reply_t = record
     hdr: rem_name_$reply_hdr_t;           { 0x00 }
     word_12: integer;                     { 0x12 }
@@ -133,11 +132,11 @@ type
   rem_name_$read_reply_ptr_t = ^rem_name_$read_reply_t;
 
   { The requests, each its routine's frame object: the opcode longword,
-    a UID, the word 1 at 0xC (every routine), 0x24 bytes no routine
-    stores, then each request's own fields from 0x32.  The sizes sent
+    a UID, the word 1 at 0xC (every routine), then each request's own
+    fields from 0x32.  The sizes sent
     are the records' sizes (50 GET_INFO and LOCATE_SERVER; 54 READ_DIR,
     READ_REP; 56 GET_ENTRY_BY_NODE_ID; 58 GET_ENTRY_BY_UID; 52 plus the
-    name's length GET_ENTRY_BY_NAME).  unused_0e for the unset bytes. }
+    name's length GET_ENTRY_BY_NAME).  unused_0e lies between. }
   rem_name_$req_t = record
     opcode: integer32;                    { 0x00 }
     uid: uid_$t;                          { 0x04 }

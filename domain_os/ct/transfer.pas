@@ -18,9 +18,7 @@
     Blocks left over, or an exception instead of ready, read the
     drive's status (DO_CTL_CMD's read status, CT_WAIT, 480 ticks with
     quit).
-  - The pages are unwired and the region freed at the end; on an error
-    while wiring, the pages wired so far are unwired with the length
-    the failing page's place in its 1 KB page gives.
+  - The pages are unwired and the region freed at the end.
   - nread is the blocks done; a failure ends the transfer state.
 
   Status stored:
@@ -613,8 +611,7 @@ end;
     of up to 32 blocks (480 ticks' wait each, the drive reset after a
     timeout); an error ends the chunks.
   - The list is then unwired and the count done returned.
-  - The descriptors' word at +6 is cleared through the first descriptor
-    only.
+
   - With the second controller (`win6_ct6_board') each chunk goes in a
     chain of command blocks (WIN6_$GET_IOPBS, tried again every 8
     ticks, 21 times in all), one per block with its buffer's address,

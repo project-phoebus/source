@@ -8,7 +8,7 @@
   - The super-user sibling of ACL_$SET_RE_ALL_SIDS: a changed original
     group SID is mirrored in the project list, and the change or a
     refusal audited.
-  - The project-list changes' statuses are overwritten with status_$ok.
+
 
   Status stored:
     status_$ok: the SIDs were set

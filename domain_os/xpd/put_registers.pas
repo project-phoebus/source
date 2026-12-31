@@ -5,10 +5,7 @@
     sau9  0x3C463418  XPD_$PUT_REGISTERS
 
   - As XPD_$GET_REGISTERS the other way: mode 0 the register block; 1
-    the SR, PC and auxiliary area (checksummed, at most 212 longwords);
-    2 the FP save area (at most 108 longwords).
-  - The mode switch runs whatever the lookup's status; the limits count
-    longwords.
+    the SR, PC and auxiliary area (checksummed); 2 the FP save area.
 
   Status stored:
     status_$ok: the state was changed

@@ -10,10 +10,7 @@
 
   - NETWORK_$FAILURE_REC gets the clock's high longword, true, this node
     and a failure type: 1 for a biphase error, else 3.
-  - A 24-byte message, 16#0003000E and the type, goes to socket 4 of the
-    "node" the type names, flags 16#90.
-  - The failure type is passed as NETWORK_$GETHDR's node and the
-    header's destination node; the send's status is not tested.
+  - A message, 16#0003000E and the type, goes to socket 4, flags 16#90.
 
   Status stored: none.
 }

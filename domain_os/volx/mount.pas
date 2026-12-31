@@ -3,11 +3,9 @@
   Image addresses:
     sau2  0x00E6B118  VOLX_$MOUNT
 
-  - An already mounted physical volume is accepted, and is left mounted
-    on a failure.
+  - An already mounted physical volume is accepted.
   - A failure undoes the steps already done, in reverse order.
-  - The location goes into the VTOC's mount word unmasked;
-    VTOC_$DISMOUNT's status is ignored.
+  - The location goes into the VTOC's mount word.
 
   Status stored:
     status_$ok: the volume was mounted

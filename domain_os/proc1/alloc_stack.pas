@@ -11,7 +11,7 @@
   - A stack under 4 KB grows the low region upward, a 4 KB stack is
     taken from the free list when it has one, any other grows the high
     region downward; the two regions may not cross.
-  - When the high region has no room the result is not written.
+
 
   Status stored:
     status_$ok: the stack was allocated

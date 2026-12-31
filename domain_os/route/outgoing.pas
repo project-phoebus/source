@@ -9,8 +9,7 @@
   - The check word is the magic value, or with ROUTE_$USER_CHECKSUM set
     the sum of the bytes from 4 (each step the sum times 17 plus the
     byte).
-  - RIP_$FIND_NEXTHOP is asked about a destination whose 24-bit node is
-    merged unmasked into the 20-bit host field.
+
 
   Status stored:
     status_$ok: a packet was given out

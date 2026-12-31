@@ -4,11 +4,10 @@
     sau2  0x00E58488  name_$map_dir
 
   - The mapping is marked inactive; a local directory is mapped, 65536
-    bytes (MST_$MAPS; another length crashes the system), and recorded
-    active, its second half 32768 bytes after the first.
+    bytes (MST_$MAPS), and recorded active, its second half 32768 bytes
+    after the first.
   - The result is whether it was mapped.
-  - A failed map leaves its address in first_base; a remote directory
-    gives false with AST_$GET_LOCATION's status.
+  - A remote directory gives false with AST_$GET_LOCATION's status.
 
   Status stored:
     mst_$maps' status: the directory is local

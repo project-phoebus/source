@@ -8,7 +8,8 @@
 
   - The display is acquired (lock word 0 for an interrupt-driven BLT,
     the mode's idone, else 1); a synchronous BLT releases it at once, an
-    interrupt-driven one leaves it acquired, the process recorded.
+    interrupt-driven one holds it for the duration of the transfer, the
+    process recorded.
   - The controller's parameter record is built from the request, and the
     hand-written SMD_$START_BLT starts the BLT.
   - With `blt_request_start' (base/config.ins.pas) SMD_$START_BLT takes

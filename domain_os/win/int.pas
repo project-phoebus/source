@@ -11,8 +11,7 @@
     a finished transfer steps to the next request.
   - The ring/disk form acknowledges the board's interrupt first; a
     finished seek is checked on the drive's interface; a finished
-    transfer checks the controller's status and the DMA counts, a bus
-    error or an unknown status crashing the system.
+    transfer checks the controller's status and the DMA counts.
   - WIN_$DO_IO is woken when the chain is done or failed.
   - The descriptor-list form saves the status word; one descriptor done
     moves the request on, anything else ends the command and wakes the

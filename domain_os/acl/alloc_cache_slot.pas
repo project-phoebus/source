@@ -5,7 +5,7 @@
     sau2  0x00E458E4  acl_$alloc_cache_slot (module-local)
 
   - A free slot first, else the LRU list's tail, taken off the LRU list
-    and its hash chain; with neither the system crashes (16#00230000).
+    and its hash chain.
   - The result is the slot.
 
   Status stored:

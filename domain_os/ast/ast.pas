@@ -359,7 +359,7 @@ type
     updates the caller's: its bit 31 set with a constant boolean field's
     store, handed to
     NETWORK_$INSTALL_NET's `in out addr: network_$net_addr_t', and the
-    hint's node merged unmasked into its low 20 bits (a 20-bit packed
+    hint's node merged into its low 20 bits (it fits; a 20-bit packed
     field stored from a linteger);
     ast_$force_activate_segment reads the longword whole and its high
     word's sign. }
@@ -517,7 +517,7 @@ type
   { The AOTE's location longword (+0x08) seen as the fields
     AST_$ACTIVATE_AOTE_CANNED stores for a remote object, each with its
     own instruction: bit 31 set on its byte, bits 25..20 cleared on the
-    high word, the node merged into bits 19..0 unmasked.  ast/ast.pas's
+    high word, the node merged into bits 19..0 (it fits).  ast/ast.pas's
     ast_$loc_word_t has bits 30..20 as one field, so the 6-bit field needs
     this view, through a pointer type transfer of the AOTE pointer (ref p.
     4-197). }

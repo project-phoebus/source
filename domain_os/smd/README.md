@@ -499,7 +499,7 @@ tell:
 - SMD_$INIT gives display type 1 the limits ye = 16#3FF, xe = 16#31F,
   type 2 ye = 16#31F, xe = 16#3FF.
 - SMD_$COPY_FONT_TO_MD_HDM returns 0 in D0's word on every path (a
-  function of integer; its one caller ignores the result).
+  function of integer).
 - SMD_$FREE_HDM stores smd_$illegal_caller when the process has no
   unit, smd_$invalid_pos for a position outside the hidden memory,
   smd_$hdmt_unload_err for space overlapping a free block and for a full
@@ -508,12 +508,11 @@ tell:
 - smd_$add_trk_rects_internal adds the two counts in 32 bits and
   compares unsigned, so it refuses a count near 65536.
 - smd_$add_trk_rects_internal reads the caller's first and last
-  rectangle, and SMD_$DEL_TRK_RECT every one, into a local before taking
-  the lock; the values are not used.
-- SMD_$DEL_TRK_RECT's count is signed: neither loop runs for a count of
-  16#8001..16#FFFF, and the final test widens the count by sign.  It
-  tests the count and sets cursor_pending_flag inside the lock, and
-  copies the last entry onto itself when the hole is the last.
+  rectangle, and SMD_$DEL_TRK_RECT every one, into a local; the values
+  are not used.
+- SMD_$DEL_TRK_RECT tests the count and sets cursor_pending_flag inside
+  the lock, and copies the last entry onto itself when the hole is the
+  last.
 - SMD_$BLINK_CURSOR_CALLBACK compares the time-out plus the blanking
   time with TIME_$CLOCKH signed.
 

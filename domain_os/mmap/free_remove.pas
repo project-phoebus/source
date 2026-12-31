@@ -11,7 +11,6 @@
 
   - A page on a list is taken off it; then, under the MMAP spin lock,
     its flags2_7 bit is cleared and it goes on list 0 at its tail.
-  - The removal from the old list is done before the lock is taken.
 
   Status stored: none.
 }

@@ -7,7 +7,7 @@
 
   - A data phase against the request's direction is padded, its status
     illegal data direction.
-  - The two reserved phases crash the system.
+
 }
 
 procedure scsi_phase_dispatch(cb: scsi_cb_ptr_t; tgt: scsi_target_ptr_t;

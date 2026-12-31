@@ -3,7 +3,6 @@
   Image addresses:
     sau2  0x00E6B6B2  VOLX_$REC_ENTRY
 
-  - The index is not checked.
 
   Status stored: none.
 }

@@ -17,8 +17,7 @@
     the first process, the system crashes).
   - The result is false when PROC2_$DELIVER_FIM delivers nothing: a
     format-0 frame at the OS stack's top then carries the SR and PC back.
-  - info is not cleared first: the fields a frame format does not set
-    keep the frame's bytes.
+
   - With the PBU (`pbu_driver'), a PBU fault's frame is built in the
     PBU's diagnostic area and handed to PBU_$INT_FAULT_COM.
   - With `fault_frame_addr' an access fault's address is the frame's

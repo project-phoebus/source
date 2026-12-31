@@ -240,8 +240,7 @@ module ct;
 
 const
   { 16#8028000C: "unexpected ct interrupt" (16#0028000C, stcode.db.10.2)
-    with the fail bit, CT6_$INT's crash when the completion mailbox is
-    empty. }
+    with the fail bit, for CT6_$INT. }
   status_$ct_unexpected_ct_interrupt_fail = 16#8028000C;
 
   { The number of entries of the table that maps the driver's commands

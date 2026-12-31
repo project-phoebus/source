@@ -4,7 +4,7 @@
     sau2  0x00E1B3B4  tty_$i_xmit_char (module-local)
 
   - tty_$i_put_chars with a buffer of one, keeping 12 bytes of the
-    output buffer back; its count is ignored.
+    output buffer back.
 
   Status stored: none.
 }

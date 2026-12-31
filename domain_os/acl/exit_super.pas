@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E46FB4  ACL_$EXIT_SUPER
 
-  - A process not in super-user mode crashes the system
-    (status_$acl_exit_super_unbalanced); the count goes down by one.
+  - The current process's super-user count goes down by one.
 
   Status stored: none.
 }

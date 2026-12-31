@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E5BA70  XPD_$READ
 
-  - xpd_$copy_memory from the given address space into the caller's,
-    with no checks.
+  - xpd_$copy_memory from the given address space into the caller's.
 
   Status stored:
     xpd_$copy_memory's status: in either case

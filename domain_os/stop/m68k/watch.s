@@ -25,10 +25,8 @@
 |                                   all by address) the SVC entry (TRAP #5
 |                                   table, svc/m68k/svc_tables.s): a LINK
 |                                   frame, a FIM_$CLEANUP handler; op > 1
-|                                   reads (2,4,6) or writes (3,5,7) a byte,
-|                                   word or longword at *addr (writes only
-|                                   with DISK_$DIAG set, else status
-|                                   0x00300004); op <= 1 wires the module
+|                                   reads or writes a byte, word or
+|                                   longword; op <= 1 wires the module
 |                                   once (MST_$WIRE_AREA over wire_start..
 |                                   wire_end), calibrates once
 |                                   (STOP_$MEASURE_LOOP unhooked and hooked
@@ -63,10 +61,10 @@
 | tools/asm_compare.py LOCAL_SYMBOLS has the image addresses of the names
 | without a map symbol.
 |
-| How the stopwatch works: STOP_$HOOK writes an A-line trap word over the
-| instruction at the "entry" address (0xA000 + slot number) and, when there
-| is one, over the "exit" address (0xA100 + slot number), saving the
-| original words in the slot.  Executing a patched instruction traps to
+| How the stopwatch works: STOP_$HOOK installs an A-line trap word for the
+| "entry" point (0xA000 + slot number) and, when there is one, for the
+| "exit" point (0xA100 + slot number), saving the original words in the
+| slot.  Executing a patched instruction traps to
 | STOP_$WATCH_UII, which restores the real instruction word in place,
 | stashes the registers, and arms STOP_$WATCH_TRACE_FLAG
 | (stop/m68k/watch_trace_flag.s) so the trap is re-taken into

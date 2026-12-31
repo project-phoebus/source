@@ -7,9 +7,9 @@
     sau6  0x7801C644  io_$add_region
     sau7  0x3C41E93A  io_$add_region
 
-  - A node off the free list (io_$region_free) gets the region's page,
-    start and stop and goes at the head of the slot's list; an empty
-    free list crashes the system.  With the PBU only (`io_regions').
+  - A node off the free list (io_$region_free) gets the region's page, start
+    and stop and goes at the head of the slot's list.  With the PBU only
+    (`io_regions').
 
   Status stored: none.
 }

@@ -10,8 +10,7 @@
     returns before it completes, the process noted as the operation's
     waiter.
   - The heading is Apollo's smd_$soft_scroll_u's (smdu.ins.pas).
-  - With `color_displays' a color display is refused after the display
-    is acquired.
+
 
   Status stored:
     status_$ok: the scroll was started

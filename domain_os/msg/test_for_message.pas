@@ -5,7 +5,7 @@
 
   - The socket eventcount's value is handed back; the result is whether
     its queue is not empty.
-  - After a failed check the result is not assigned.
+
 
   Status stored:
     status_$ok: the caller owns the socket

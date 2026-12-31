@@ -10,7 +10,7 @@
     key, or REM_FILE_$UNLOCK at the holder).
 
   Status stored:
-    status_$ok: the owner holds the lock, or the release failed
+    status_$ok: the owner holds the lock
     file_$object_not_locked_by_this_process: the lock was released
 }
 

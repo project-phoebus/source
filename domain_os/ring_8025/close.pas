@@ -6,7 +6,7 @@
     sau9  0x3C485442  ring_8025_close
 
   - Passes the close command with a word of the frame as its block and
-    waits 5 ticks for it; the outcome is not returned.
+    waits 5 ticks for it.
 
   Status stored: none.
 }

@@ -6,7 +6,7 @@
   - The found target's record must be the caller's slot's, with an
     event pending, enabled and a slot; then XPD_$GET_FP_INT saves its
     address space's FP state.
-  - Slot 0 indexes xpd_$debuggers before the test that refuses it.
+
 
   Status stored:
     PROC2_$FIND_ASID's status: not found

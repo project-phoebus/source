@@ -347,8 +347,8 @@ define
 
 { mst_$lookup_object's views and its constant (mst/lookup_object.pas). }
 const
-  { The object sub-type whose rights mst_$lookup_object does not check,
-    on the common attributes' sub_type. }
+  { The object sub-type mst_$lookup_object compares the common
+    attributes' sub_type with. }
   mst_lookup_no_check_type = 3;
 
 type
@@ -385,9 +385,7 @@ type
   end;
 
   { mst_$set_mstes's protection: an MSTE's 5-bit field
-    (mst/mst_internal.ins.pas mst_flags_t's prot), stored unmasked: dpc
-    stores a field so from a subrange that fits it and masks the source
-    of an integer (a probe). }
+    (mst/mst_internal.ins.pas mst_flags_t's prot). }
   mst_prot_t = 0..31;
 
   { The protection's bits as mst_$set_mstes tests them with the large
@@ -420,7 +418,7 @@ type
   An internal routine: value parameters by value.  The body
   (mst/set_mstes.pas) reads them as the callers push them; start_seg and
   end_seg for the start and end (`end' is reserved), compared unsigned:
-  pinteger; prot stored unmasked into the MSTE's 5-bit field (mst_prot_t,
+  pinteger; prot stored into the MSTE's 5-bit field (mst_prot_t,
   above). }
 { body: mst/set_mstes.pas }
 procedure mst_$set_mstes(in uid: uid_$t; obj_seg: pinteger;

@@ -9,7 +9,7 @@
     protections and the caller's two default ACLs.
   - Each real default ACL gains a reference (attribute 6); the object is
     deleted if anything failed after its creation.
-  - A failed file-ACL reference is rolled back with status_ret.
+
 
   Status stored:
     status_$ok: the directory object was made (the last step's status)

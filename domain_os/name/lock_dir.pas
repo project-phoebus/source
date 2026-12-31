@@ -6,7 +6,7 @@
 
   - FILE_$PRIV_LOCK in the mode, retried every 16384 ticks while in use,
     at most 120 times and 120 high clock units, never for a server
-    process; super-user mode is entered on every path.
+    process; super-user mode is entered.
   - The rights are checked, then a cached mapping (node, /com, the
     working or naming directory) used or one made with MST_$MAPS.  A
     failure after the lock releases it.

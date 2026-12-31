@@ -11,8 +11,7 @@
     later page of the batch in its segment that has none.
   - The allocation's hint is the nearest disk address in the segment
     map (backward, then forward), else the segment's file-map block.
-  - The PMAP lock is taken only while the hint is looked up; a failed
-    allocation crashes the system.
+  - The PMAP lock is taken only while the hint is looked up.
 
   Status stored: none.
 }

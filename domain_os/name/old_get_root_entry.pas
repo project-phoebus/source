@@ -7,7 +7,7 @@
   - name_$old_get_entry_nonroot first; a name not in the root is asked
     of the naming server (REM_NAME_$GET_ENTRY), and a directory entry it
     gives is cached in the local root under its unmapped name.
-  - The cache add's status is discarded.
+
 
   Status stored:
     name_$old_get_entry_nonroot's status: the root had it, or another

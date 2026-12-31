@@ -5,9 +5,8 @@
     sau2  0x00E3C5DA  disk_$add_que_merge_ascending (nested)
     sau2  0x00E3C690  disk_$add_que_merge_descending (nested)
 
-  - A driver that keeps its own queue crashes the system.  Unless the
-    caller says it is sorted, the chain is exchange-sorted by absolute
-    disk address (unsigned).
+  - Unless the caller says it is sorted, the chain is exchange-sorted by
+    absolute disk address (unsigned).
   - Under the driver's ML lock the chain is cut into cylinder runs; then,
     under the queue's spin lock, the runs are merged into the queue's two
     lists around the head (the nested merges), heading up or down.

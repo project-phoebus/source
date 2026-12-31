@@ -11,8 +11,7 @@
 
   - The blink callback blanks the screen when the activity time gets too
     old.
-  - Unblanking makes the process's display unit the default again;
-    SMD_$VIDEO_CTL's status is ignored.
+  - Unblanking makes the process's display unit the default again.
 
   Status stored: none.
 }

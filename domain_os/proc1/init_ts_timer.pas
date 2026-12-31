@@ -9,7 +9,7 @@
   - The element expires 65535 ticks of the process's CPU time from its
     current CPU clock, with PROC1_$TS_END_CALLBACK and the pid as its
     datum, on the process's virtual-timer queue.
-  - TIME_$Q_ENTER_ELEM's status is ignored.
+
 
   Status stored: none.
 }

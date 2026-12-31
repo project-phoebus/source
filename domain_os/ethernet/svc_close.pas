@@ -14,7 +14,7 @@
   - Under the unit's lock the close is uncounted: the last user stops
     the receive process; when only the Domain user is left the 82586
     goes back to receive mode 2.  A failure to reload or reconfigure
-    counts in the unit's eth_stat_errors count and is not returned.
+    counts in the unit's eth_stat_errors count.
 
   Status stored:
     status_$ok: the channel was closed

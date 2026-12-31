@@ -7,7 +7,7 @@
   - msg_$$rcv_internal's steps inline: the template, no longer than the
     maximum, at the buffer's front, the data after it, no longer than
     the maximum and the room left; the length is the two together.
-  - The dump is given the whole data length, not the copied one.
+
 
   Status stored:
     app_$receive's status: the socket is good

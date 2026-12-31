@@ -6,7 +6,7 @@
     sau5  0x00E0AA24  MBUS_$DEFINE_INT
     sau6  0x7800B388  MBUS_$DEFINE_INT
 
-  - A level above 15 crashes the system.
+
   - A nil handler puts MBUS_$UNDEF_INT back and leaves the argument.
 
   Status stored: none.

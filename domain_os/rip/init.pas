@@ -9,7 +9,7 @@
   - A diskless node asks its mother node for its network on a socket of
     its own, until the timeout; the answer is port 0's network and RIP's
     own, and goes into both routings' tables as a direct route.
-  - The loop does not advance the value it waits for.
+
 
   Status stored: none.
 }

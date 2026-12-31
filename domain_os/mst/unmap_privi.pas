@@ -14,10 +14,8 @@
   - The entry loses its ASTE index and is freed, or, with
     mst_unmap_keep_entry, kept and marked unmapped.
   - With the regions a freed entry counts its segment group
-    down in MST_$SEGS_MAPPED (a count already zero crashes the system);
-    a private group that reaches zero has its region freed.
-  - A missing page-table page skips a whole 64-segment block; the range
-    errors return before the lock is taken.
+    down in MST_$SEGS_MAPPED; a private group that reaches zero has its
+    region freed.
 
   Status stored:
     status_$ok: unmapped

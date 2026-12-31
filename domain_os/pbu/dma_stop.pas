@@ -8,12 +8,12 @@
     sau8  0x03CA5A2C  PBU_$DMA_STOP
 
   - On the AT bus (`pbu_atbus_units') the unit's channel is stopped
-    (DMA_$STOP); the result is the count it leaves, unset when a check
-    fails, and a DMA status becomes the PBU's (pbu_map_dma_error).
+    (DMA_$STOP); the result is the count it leaves, and a DMA
+    status becomes the PBU's (pbu_map_dma_error).
   - With the DMA through the I/O map space (`pbu_dma_iomap'), once the
     unit has had a buffer mapped (dma_mapped), the channel's buffer is
     unmapped after the stop (PBU2_$UNMAP); its status is kept when the
-    stop's was good.  The channel's record keeps its iova.
+    stop's was good.
   - Otherwise not supported: the result is 0.  The frame holds 20 bytes
     no object addresses besides the result (unused_frame, a stand-in).
 

@@ -15,7 +15,7 @@
     PARITY_$CHK_IO reports during a write fails the chain at that
     sector.
   - After the chain the controller must be idle; a completion byte
-    still waiting is read and counted, anything else crashes the system.
+    still waiting is read and counted.
 
   Status stored (in the requests):
     the error: the first request not done, on failure

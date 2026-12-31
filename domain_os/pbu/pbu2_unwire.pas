@@ -7,9 +7,9 @@
     sau7  0x3C46A21A  PBU2_$UNWIRE
     sau8  0x03C620F0  PBU2_$UNWIRE
 
-  - With touch each page is first referenced (its first word read and
-    written back); then, under the exclusion lock, each page loses the
-    unit from its owners (PBU_$DELETE_PPN), until one fails.
+  - With touch each page is first referenced; then, under the exclusion
+    lock, each page loses the unit from its owners (PBU_$DELETE_PPN),
+    until one fails.
   - A page's physical page is MMU_$VTOP's, else MST_$FIND's; with the
     large virtual memory (`large_vm') MST_$FIND's.
 

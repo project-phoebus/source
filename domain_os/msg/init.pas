@@ -4,9 +4,9 @@
   Image addresses:
     sau2  0x00E31B84  MSG_$INIT
 
-  - A data page is taken and mapped as the bounce page (a failure
-    crashes the system), msg_$sock_lock initialized, and address space
-    58 made the owner of sockets 1, 2, 4, 5 and 6.
+  - A data page is taken and mapped as the bounce page,
+    msg_$sock_lock initialized, and address space 58 made the owner of
+    sockets 1, 2, 4, 5 and 6.
 
   Status stored: none.
 }

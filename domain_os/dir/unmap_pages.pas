@@ -4,9 +4,8 @@
     sau2  0x00E4B6BA  dir_$unmap_pages
 
   - A directory the handle mapped itself is unmapped (MST_$UNMAP_PRIVI),
-    in one call when the two slots are adjacent, its status never looked
-    at; one of NAME's four well-known directories gives its mapping
-    record back to NAME.
+    in one call when the two slots are adjacent; one of NAME's four
+    well-known directories gives its mapping record back to NAME.
 
   Status stored: none.
 }

@@ -125,7 +125,7 @@ Form:
 - The chip record's config1/config2 are the configuration's first and
   third words.
 - baud_codes are words read at their low byte: a 0..15 subrange stored
-  in a word and merged into a 4-bit field without a mask.
+  in a word and merged into a 4-bit field, each value fitting.
 
 ### TODO(pascal)
 

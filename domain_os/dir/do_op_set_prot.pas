@@ -4,8 +4,8 @@
   Image addresses:
     sau2  0x00E5216A  dir_$do_op_set_prot
 
-  - As super-user, the object opened as a directory (mode 2, no rights
-    asked); a "funky" ACL UID is converted (ACL_$CONVERT_FUNKY_ACL).
+  - As super-user, the object opened as a directory (mode 2); a "funky"
+    ACL UID is converted (ACL_$CONVERT_FUNKY_ACL).
   - FILE_$SET_PROT runs out of super-user mode.
 
   Status stored:

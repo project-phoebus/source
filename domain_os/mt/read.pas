@@ -6,15 +6,11 @@
     sau5  0x00E76622  MT_$READ
     sau6  0x7807D2CE  MT_$READ
 
-  - A negative unit is a dump: length + 1 words of the MT page
-    (MT_$SCB among them) are copied into the buffer.
-  - The dump returns MT_$SCB's address as the status.
 
   Status stored:
     mt_$queue_request's status: the read was queued, or not
     status_$mt_invalid_buffer_address: the buffer is below AS_$PRIVATE
-      (a signed compare)
-    MT_$SCB's address: a dump
+    MT_$SCB's address: the unit is below 0
 }
 
 procedure mt_$read;

@@ -8,8 +8,7 @@
     failure (no answer), 16#31 answers with the log in a data page.
   - A request to be passed on (0 and 16#2D whose count is not spent,
     16#45) is written into ctx for NETWORK_$REQUEST_SERVER.
-  - Only request 16#31 assigns data_p; the other sends pass it with a
-    data length of 0.
+
 
   Status stored: none.
 }
@@ -25,8 +24,8 @@ type
       copied whole;
     - param, INTERNET_INFO's parameter block, and request 16#31's log
       word and offset (asknode_$param_t's 16#31 view);
-    - hops, request 0's hop count, the word at +0x08, copied, compared
-      signed and decremented: integer. }
+    - hops, request 0's hop count, the word at +0x08, copied and
+      decremented: integer. }
   request_t = record
     version: integer;                     { 0x00 }
     req_type: integer;                    { 0x02 }

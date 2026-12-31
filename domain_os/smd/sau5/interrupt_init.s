@@ -17,9 +17,8 @@
  * (io_$int_id_t, its two words 3 and 3), calls through A0, and pops the
  * arguments; D0-D1/A0-A1 are saved around it.
  *
- * Without a PEB both calls define level 3, so the second replaces
- * SMD_$DISP1_INT with SMD_$DISP2_INT; A0 is loaded with SMD_$DISP2_INT
- * before the second call's register save.
+ * A0 is loaded with SMD_$DISP2_INT before the second call's register
+ * save.
  */
 
         .section ".text.SMD_$INTERRUPT_INIT","ax",@progbits

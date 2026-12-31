@@ -5,8 +5,7 @@
 
   - Under ml_$proc2_lock the process is made a zombie or its slot
     freed, and its accounting record logged.
-  - With no creation record PACCT_$LOG gets the level-1 PID as the exit
-    status.
+
 
   Status stored: none.
 }

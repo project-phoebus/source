@@ -6,8 +6,7 @@
 
   - Without the driver a stub: the controller is not in the system; the
     line and the record are never touched.
-  - With it, a line that is not free returns its counters (a line that
-    is free leaves the record alone).
+  - With it, a line that is not free returns its counters.
 
   Status stored:
     status_$iic_device_not_in_system: without the driver

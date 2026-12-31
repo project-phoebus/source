@@ -9,7 +9,7 @@
   - The result is the font's slot, 1..8: the first free one, its hidden
     display memory allocated and the font copied there with the display
     acquired.
-  - The result is set only on success.
+
 
   Status stored:
     status_$ok: the font was loaded (SMD_$ALLOC_HDM's)

@@ -5,7 +5,7 @@
     sau3  0x00E71AF8  IIC_$$RELEASE
 
   - The guardian is asked to stop the line under the line's send lock;
-    the line is free afterwards, whatever the answer.
+    the line is free afterwards.
 
   Status stored:
     the guardian's status: the line was stopped, or not

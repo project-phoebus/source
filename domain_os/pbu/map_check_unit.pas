@@ -8,8 +8,8 @@
     sau8  0x03CA5664  pbu_map_check_unit (module-local)
 
   - The map's PBU_$PAGE_END marks its address.
-  - No ownership test: a user handler runs for the unit's owner.  The
-    result is the unit's DCTE, unset for an invalid unit number.
+  - A user handler runs for the unit's owner.  The result is the unit's
+    DCTE.
 
   Status stored:
     status_$ok: the unit is set up

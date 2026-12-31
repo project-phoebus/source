@@ -8,9 +8,8 @@
   - For a drive that is set up, ct_scsi_transfer reads up to npages
     512-byte blocks into the page list's buffers; the count read is
     returned.
-  - Without a drive that is set up, nothing is stored; with the QIC-02
-    driver as well (`ct_qic02') the AT bus adapter's transfer runs
-    instead (the other arm's).
+  - With the QIC-02 driver as well (`ct_qic02') the AT bus adapter's
+    transfer (the other arm's) runs for a drive not on the SCSI bus.
   - The frame holds the QIC-02 code's status local, st, which the SCSI
     driver's code does not use.
 
@@ -83,8 +82,7 @@ end;
     512-byte blocks into the page list's buffers; the count read is
     returned.
   - With the second controller (`win6_ct6_board') a read that found no
-    data is followed by a load (960 ticks' wait with quit), whose result
-    is not returned.
+    data is followed by a load (960 ticks' wait with quit).
 
   Status stored:
     ct_transfer's status: in either case

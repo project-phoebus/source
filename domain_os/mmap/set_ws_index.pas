@@ -11,8 +11,7 @@
   - Index 0 takes the first list from 8 to 69 not in use (raising
     MMAP_$WSL_HI_MARK); another must lie in 5..MMAP_$WSL_HI_MARK.  The
     list is marked in use and becomes the address space's.
-  - A bad address space or index, or no free list, crashes the system.
-  - pid 0's entry is MMAP_$WSL_HI_MARK.
+
 
   Status stored: none.
 }

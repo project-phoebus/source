@@ -105,8 +105,8 @@ returns its address in D0, a linteger).
   - **PROC1_$AS_ID is `proc1_$asid_t = 0..57`**: the
     image has no sign extension and no signed compare of it (16 zero
     extensions, 12 equality compares, two unsigned multiplies), merges
-    its low byte unmasked into 6-bit fields (MAC_OS_$OPEN, XNS_IDP), and
-    MSG tests it in 64-member sets with no guard: an
+    its low byte into 6-bit fields (MAC_OS_$OPEN, XNS_IDP), and
+    MSG tests it in 64-member sets: an
     unsigned subrange within 0..63; the bound 57 is the arrays' it
     indexes (58 address spaces: TIME_'s databases, FIM's, XPD's).  0..63
     fits every site as well, and the check of the whole tree gives the

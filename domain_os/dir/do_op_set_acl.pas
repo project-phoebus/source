@@ -4,9 +4,8 @@
   Image addresses:
     sau2  0x00E52BC2  dir_$do_op_set_acl
 
-  - As super-user, the directory opened for writing (mode 2, no rights);
-    a "funky" ACL UID is converted (ACL_$CONVERT_FUNKY_ACL) and set as
-    protection type 4.
+  - The directory opened for writing (mode 2); a "funky" ACL UID is
+    converted (ACL_$CONVERT_FUNKY_ACL) and set as protection type 4.
   - The operation goes to the audit trail when auditing is on.
 
   Status stored:

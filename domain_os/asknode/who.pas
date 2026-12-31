@@ -3,9 +3,8 @@
   Image addresses:
     sau2  0x00E65F78  ASKNODE_$WHO
 
-  - ASKNODE_$WHO_REMOTE for this node on the home network; when the
-    network hardware cannot do it, ASKNODE_$WHO_NOTOPO.  The status is
-    dropped.
+  - ASKNODE_$WHO_REMOTE for this node on the home network; when the network
+    hardware cannot do it, ASKNODE_$WHO_NOTOPO.
 
   Status stored: none.
 }

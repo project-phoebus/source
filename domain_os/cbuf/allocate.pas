@@ -8,10 +8,7 @@
     block is not readable until CBUF_$MAKE_VISIBLE.  A block that does
     not fit before the buffer's end goes to its start, after a zero
     length word at the old write end.
-  - Without room the caller waits for a release; a quit ends the wait,
-    and the result is then not assigned.
-  - A block of length 0, or one the buffer could never hold, crashes the
-    system (status_$cbuf_invalid_block_size with its fail bit).
+  - Without room the caller waits for a release; a quit ends the wait.
 
   Status stored:
     status_$ok: the block was allocated

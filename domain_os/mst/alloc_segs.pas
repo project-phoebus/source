@@ -22,8 +22,7 @@
     (mst_$set_mstes) and returns the mapping's virtual address.
   - With the large address space or the 8192 segments a private
     B-space mapping goes in the top 8 segments of private B.
-  - The result is written on the success path only; an anonymous area's
-    location has only bit 31 set.
+
 
   Status stored:
     status_$ok: mapped

@@ -7,7 +7,7 @@
     ends), and the log closed under the lock.
 
   Status stored:
-    status_$ok: logging was on, whatever the close stored
+    status_$ok: logging was on
     status_$audit_event_logging_already_stopped: logging was off
 }
 

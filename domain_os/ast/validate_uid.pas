@@ -7,9 +7,8 @@
     sau7  0x3C4017C8  ast_$validate_uid (module-local)
     sau9  0x3C401FC8  ast_$validate_uid (module-local)
 
-  - The object's UID and the caller's tag longword go into
-    AST_$NOT_FOUND, for post-mortem inspection.  Despite its name it
-    validates nothing.
+  - The object's UID and the caller's tag longword go into AST_$NOT_FOUND, for
+    post-mortem inspection.
   - The result is file_$object_not_found (16#F0001).
 
   Status stored: none.

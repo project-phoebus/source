@@ -4,8 +4,7 @@
     sau2  0x00E74E2C  MSG_$FREE_ASID
     sau9  0x3C47C9C4  MSG_$FREE_ASID
 
-  - MSG_$CLOSEI for every socket the address space owns, its status not
-    looked at.
+  - MSG_$CLOSEI for every socket the address space owns.
 
   Status stored: none.
 }

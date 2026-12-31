@@ -43,7 +43,7 @@ begin
     on_free_pool[i] := false;
 
   { the search: count pages of a run so far, marked for those on the
-    free pool (32 marks; n is not checked against them) }
+    free pool }
   ppn := mmap_$lppn - 1;
   count := 0;
   while (ppn < mmap_$hppn) and then (count < n) do begin

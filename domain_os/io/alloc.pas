@@ -22,7 +22,7 @@
     16#100000..16#1000000.
   - Nothing is recorded in the region list.
   - Without it (the SAU2): a stub, the result 0.
-  - The result is assigned only when a range is allocated.
+
 
   Status stored:
     status_$ok: the stub

@@ -111,7 +111,7 @@ const
     "internal error" (the status database's texts; the customer
     name.ins.pas has neither).  name_$resolve_dir_and_leaf and
     NAME_$RESOLVE replace the first by name_$not_found; name_$map_dir
-    crashes with the second (a constant cell). }
+    has the second as a constant cell. }
   status_$naming_directory_not_found_in_pathname = 16#000E0020;
   status_$naming_internal_error = 16#000E0025;
 

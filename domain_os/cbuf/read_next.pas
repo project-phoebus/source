@@ -6,8 +6,7 @@
 
   - The result is the block's data and len its length; nil when the
     buffer is empty.  A zero length word sends the read end to the
-    buffer's start; a zero length there crashes the system with
-    status_$cbuf_wrap_around_error.
+    buffer's start.
 
   Status stored: none.
 }

@@ -5,8 +5,7 @@
 
   - reg is the port, offset the register's offset in it.  The ports from
     color7_$port_wait_first to color7_$port_wait_last are written once
-    the control register's busy bit is clear, polled up to 10000 times;
-    the write is made when the polls run out too.
+    the control register's busy bit is clear, polled up to 10000 times.
 
   Status stored: none.
 }

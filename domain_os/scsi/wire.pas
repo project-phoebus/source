@@ -7,9 +7,8 @@
   - With the mailbox host adapter: a buffer of the process's private
     space, whose pages leave the pageable pages above their lower limit,
     is wired a 1 KB page at a time for the device (scsi_wire_page) under
-    the spin lock.  A page already wired ends the wiring; another
-    failure unwires the pages wired before it (a failure of that crashes
-    the system).
+    the spin lock.  A page already wired ends the wiring; another failure
+    unwires the pages wired before it.
 
   Status stored:
     status_$ok: the pages were wired
@@ -85,9 +84,9 @@ end;
 
   - The buffer must be in the process's private space and leave the
     pageable pages above their lower limit.
-  - A page the device has wired already stops the loop, keeping the
-    pages before it; any other failure unwires them again (crashing if
-    that fails) and sets the status's fail bit.
+  - A page the device has wired already stops the loop, keeping the pages
+    before it; any other failure unwires them again and sets the status's fail
+    bit.
 
   Status stored:
     status_$ok: the buffer was wired

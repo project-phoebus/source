@@ -11,8 +11,7 @@
     with a remote pool of 0.
   - PKT_, NETBUF_, MSG_, NET_IO_, RIP_, MAC_OS_ and XNS_IDP_ are started.
   - The module's header page is taken and mapped, the ring controller's
-    DCTE found, and one page server started; a failure of the page or
-    the server crashes the system.
+    DCTE found, and one page server started.
 
   Status stored: none.
 }

@@ -30,9 +30,9 @@
 |   mmu_$locate            the VA in D4 to its segment map entry (A0) and
 |                          the OS page map (A2) with the entry's offset in
 |                          D3, D1 bit 0 set for the low segment; at IPL 7,
-|                          the old SR in D6.  A VA between 0x8000 and
-|                          GLOBAL_B crashes the system ("va not in valid
-|                          mmu manager range")
+|                          the old SR in D6.  A VA lies below 0x8000 or
+|                          from GLOBAL_B on ("va not in valid mmu manager
+|                          range")
 |   MMU_$INSTALL_SPECIAL, MMU_$REMOVE_SPECIAL_SEG, MMU_$PURGE_SEG: the
 |                          two special segments below PROT (0x77FB0000),
 |                          from SMAPS + 0x3BBD8 per ASID and

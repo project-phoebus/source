@@ -86,7 +86,7 @@ fim_$signal_common:
  * The head of each process's cleanup-handler chain (fim_cleanup_entry_t
  * records on the process's own stack, built by FIM_$CLEANUP), or 0: one
  * longword per PROC1 process, 65 = PROC1_MAX_PROCESSES, indexed by
- * PROC1_$CURRENT * 4 with no bounds check.  Reached PC-relatively by
+ * PROC1_$CURRENT * 4.  Reached PC-relatively by
  * FIM_$CLEANUP (0x00E21640), FIM_$RLS_CLEANUP (0x00E21668) and FIM_$SIGNAL
  * (0x00E21692); the extent is fixed by FIM_$PROC2_STARTUP at 0x00E217B6.
  * The map exports no symbol here (module-local in the original); the

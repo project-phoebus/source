@@ -9,8 +9,7 @@
   - When the faulting address lies in the board's private register page
     (16#7000..16#73FF) and the board's pages are not installed, the
     result is true, and the board moves to the current address space.
-  - The board is waited for first (10000 polls, then a crash: "fpu is
-    hung").
+  - The board is waited for first.
   - The previous owner's registers are saved into its PEB_$REGS
     element, and the current address space's loaded.
   - Without `peb_board' (base/config.ins.pas) the result is always

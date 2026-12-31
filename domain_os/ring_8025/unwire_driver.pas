@@ -7,8 +7,7 @@
 
   - Under the I/O wiring lock.  The last unit's stop unwires every page
     of the block's list and marks both units' records not wired; the
-    count going below zero crashes the system.  The receive and transmit
-    areas stay wired.
+    count going below zero crashes the system.
 
   Status stored: none.
 }

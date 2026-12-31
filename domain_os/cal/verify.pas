@@ -3,8 +3,7 @@
   Image addresses:
     sau2  0x00E68380  CAL_$VERIFY
 
-  - A failure to read the timezone record crashes the system; the drift
-    correction is cleared.
+  - The timezone record is read and the drift correction cleared.
   - A clock more than a minute (229 high words) behind the last valid
     time, or more than max_delta ahead, prints a message, and
     interactive asks the operator whether to go on.

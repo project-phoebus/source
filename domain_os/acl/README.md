@@ -187,11 +187,6 @@ and ACL_$FREE_ASID) have their sau9 addresses.
 
 ## Open items
 
-ACL_$PRIM_CREATE does not set the status's fail bit when
-FILE_$PRIV_CREATE fails: it branches to the cleanup past the bit's set,
-so the create's own status comes back as it is.  The failures after the
-file is mapped (MST_$MAPS, MST_$UNMAP_PRIVI, FILE_$MK_IMMUTABLE,
-AST_$PURIFY) do set it.
 
 Form and names:
 - acl_$is_process_type_2's name says the opposite of its result (true

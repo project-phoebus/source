@@ -6,7 +6,6 @@
     sau6  0x78015A54  PROC1_$SET_TYPE
     sau7  0x3C416FAC  PROC1_$SET_TYPE
 
-  - An invalid pid crashes the system.
 
   Status stored: none.
 }

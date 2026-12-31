@@ -15,8 +15,6 @@
     the unit sharing its vector (3 with 7) is still owned.
   - When the count of set-up units reaches 0, PBU_$WIRE_PBU's pages are
     unwired.  ddf is not read.
-  - The CSR pages' loop steps the DCTE's own csr_ppn and csr_va, which
-    are left past the pages (the DCTE is given back after it).
 
   Status stored:
     io_$release's status: the units were set down

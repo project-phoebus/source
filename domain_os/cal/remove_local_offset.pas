@@ -4,7 +4,7 @@
   Image addresses:
     sau2  0x00E68634  CAL_$REMOVE_LOCAL_OFFSET
 
-  - CAL_$APPLY_LOCAL_OFFSET's mirror; SUB48's result is dropped.
+  - CAL_$APPLY_LOCAL_OFFSET's mirror.
 
   Status stored: none.
 }

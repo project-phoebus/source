@@ -8,18 +8,15 @@
     sau9  0x3C40B9B4  AREA_$DEACTIVATE_ASTE
 
   - Under the AST lock the segment's slot cell is found (in the entry,
-    or an overflow table: none crashes the system).
+    or an overflow table).
   - A dirty ASTE's segment map goes into the group's page-map block: a
     local area's through DBUF (a new block from BAT_$ALLOCATE), a remote
     one's cached.
-  - The ASTE is then clean and leaves the group's chain (not found
-    crashes the system).
+  - The ASTE is then clean and leaves the group's chain.
   - With the large VM layout, after the AST lock is released, every
     segment map entry on the BST thread of the area's segment is made
     invalid, under the PMAP lock.
-  - DBUF_$SET_BUFF's status is not tested; the block goes back unmasked;
-    the unlink loop starts past the head; two exits return without the
-    AST lock.
+
 
   Status stored:
     status_$ok: the ASTE was written back and unchained

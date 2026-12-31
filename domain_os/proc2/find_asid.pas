@@ -6,7 +6,7 @@
 
   - Under ml_$proc2_lock, PROC2_$FIND_INDEX; the result is the entry's
     asid, or asid_alt when use_alt asks and the entry has one.
-  - A failed lookup leaves the result unwritten.
+
 
   Status stored:
     proc2_$find_index' status: always

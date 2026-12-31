@@ -5,7 +5,7 @@
 
   - A user or local port (type 2 or 1) is closed through ROUTE_$SERVICE;
     any other gets a new status, 2 for port 0 and 1 for the others.
-    ROUTE_$SERVICE's statuses are ignored.
+
 
   Status stored: none.
 }

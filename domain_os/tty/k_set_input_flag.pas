@@ -4,7 +4,6 @@
   Image addresses:
     sau2  0x00E67656  TTY_$K_SET_INPUT_FLAG
 
-  - The flag is not checked: the set operation takes it modulo 32.
 
   Status stored:
     tty_$i_get_desc's status: the line has a descriptor, or not

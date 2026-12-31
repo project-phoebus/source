@@ -9,8 +9,7 @@
   - The process type decides the working-set parameter (5 for types 3,
     4, 5 and 10, 6 for type 8, else 0).  The stack is both the initial
     stack pointer and the base; a failed bind frees it.
-  - Only the status's low word is tested after the allocation and the
-    bind; on either failure the result is not assigned.
+
 
   Status stored:
     proc1_$resume's status: the process was created

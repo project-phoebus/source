@@ -3,9 +3,8 @@
   Image addresses:
     sau2  0x00E70954  peb_$cleanup_internal
 
-  - With interrupts off, a board the current process owns is waited for
-    (10000 polls, then a crash: "fpu is hung"), its private page's
-    mapping removed and the owner cleared.
+  - With interrupts off, a board the current process owns is waited for,
+    its private page's mapping removed and the owner cleared.
   - The current address space's saved state is then cleared.
 
   Status stored: none.

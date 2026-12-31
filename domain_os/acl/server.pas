@@ -7,9 +7,7 @@
     (16#68), ACL_CHECK_RIGHTS (16#6C), ACL_SETIDS (16#6A), SET_ACL (16#66).
   - SET_ACL runs ACL_$SET_ACL_CHECK with the requester's SIDs and
     projects, then restores the server's.
-  - ACL_IMAGE mode 4's rebuild runs whatever acl_$image_internal's
-    status.
-  - SET_ACL's restore reports into a local status.
+
 
   Status stored (in the reply):
     the operation's routine's status: a known opcode

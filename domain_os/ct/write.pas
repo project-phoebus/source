@@ -8,9 +8,8 @@
   - For a drive that is set up, ct_scsi_transfer writes up to npages
     512-byte blocks from the page list's buffers; the count written is
     returned.
-  - Without a drive that is set up, nothing is stored; with the QIC-02
-    driver as well (`ct_qic02') the AT bus adapter's transfer runs
-    instead (the other arm's).
+  - With the QIC-02 driver as well (`ct_qic02') the AT bus adapter's
+    transfer (the other arm's) runs for a drive not on the SCSI bus.
 
   Status stored:
     ct_check_unit's result: the unit may not be used

@@ -8,7 +8,7 @@
   - Otherwise it waits, the lock dropped, until the clock's counter
     nibble moves; then the counter nibble goes up by 1, carrying into
     the high longword when it wraps.
-  - abs_clock.low is read before TIME_$ABS_CLOCK first writes it.
+
 
   Status stored: none.
 }
@@ -27,7 +27,7 @@ begin
   if clock_val > uid_$generator_state.high then
     uid_$generator_state.high := clock_val
   else begin
-    { abs_clock is read before TIME_$ABS_CLOCK has written it. }
+    { abs_clock.low supplies the initial ref_nibble for the loop below. }
     ref_nibble := rshft(abs_clock.low, 12);
     repeat
       time_$abs_clock(abs_clock);

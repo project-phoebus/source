@@ -4,7 +4,7 @@
     sau2  0x00E5E1B2  FILE_$SET_DIRPTR
 
   - The directory pointer (attribute 5) through FILE_$SET_ATTRIBUTE,
-    asking for no rights and all options.
+    with all options.
 
   Status stored:
     file_$set_attribute's status: in either case

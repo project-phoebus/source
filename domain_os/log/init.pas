@@ -18,8 +18,7 @@
     leaves the log closed.
   - The entry the last boot was writing, the crash record (type 5) and
     the init entry (type 0) are then added.
-  - The last entry is added again, its size in words given as the byte
-    count.
+  - The last entry is added again.
 
   Status stored: none.
 }
@@ -51,8 +50,7 @@ var
     - When the status's code is not 0, the message "Warning: Status
       <status>, Unable to <op> <path> -- error logging disabled." is
       printed in three VFMT_$WRITE2 calls and the result is true.
-    - Only the code half is tested: a status with code 0 passes whatever
-      its high word.
+
     - Nested in LOG_$INIT, whose status it reads.
 
     Status stored: none. }

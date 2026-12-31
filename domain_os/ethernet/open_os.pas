@@ -10,7 +10,7 @@
     (their low words) become a channel's open arguments of version 2,
     opened with the system's socket; the channel goes back in the
     record's word at +4.
-  - The channel is copied back on a failure too (as RING's).
+
 
   Status stored:
     ethernet_open's status: the channel was opened, or not

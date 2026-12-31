@@ -3,7 +3,7 @@
   Image addresses:
     sau2  0x00E5C094  XPD_$PUT_FP
 
-  - XPD_$GET_FP with XPD_$PUT_FP_INT, the same read of slot 0 (above).
+  - XPD_$GET_FP with XPD_$PUT_FP_INT.
 
   Status stored:
     PROC2_$FIND_ASID's status: not found

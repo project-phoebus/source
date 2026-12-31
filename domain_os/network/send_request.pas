@@ -9,14 +9,13 @@
   - Each pass takes a header page, builds the internet header for the
     request and sends it with the data page; on a failed send it waits
     NETWORK_$RETRY_DELAY and goes round again.
-  - The retry limit is PKT_$BLD_INTERNET_HDR's; the mother node has
-    none.
+  - The retry limit is PKT_$BLD_INTERNET_HDR's.
 
   Status stored:
     status_$ok: the send succeeded, or its transmit bits 10, 2, 6 or 5
     status_$network_memory_parity_error_during_transmit: as it was sent
     status_$network_too_many_transmit_retries: transmit status 16#2000,
-      or the retries spent (not to the mother node)
+      or the retries spent
     pkt_$bld_internet_hdr's status: the header build failed
 }
 

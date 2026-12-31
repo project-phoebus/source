@@ -9,7 +9,7 @@
     user and the error packet built in a network header buffer: the
     error words and up to 42 bytes of the offending packet (the nested
     xns_$setup_error_header), back to its source; it is then sent.
-  - Every refusal returns without FIM_$RLS_CLEANUP.
+
 
   Status stored:
     xns_idp_$os_send's status: the error packet was sent, or not

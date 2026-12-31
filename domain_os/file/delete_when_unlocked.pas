@@ -4,8 +4,7 @@
     sau2  0x00E5FC3A  FILE_$DELETE_WHEN_UNLOCKED
 
   - file_$delete_int with the flags 3; the result is its boolean.
-  - Nothing waits for the object to be unlocked; the entry passes
-    FILE_$DELETE's flags 3.
+
 
   Status stored:
     file_$delete_int's status: in either case

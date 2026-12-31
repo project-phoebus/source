@@ -3,8 +3,7 @@
   Image addresses:
     sau7  0x3C438AE0  WIN7_$CINIT
 
-  - A controller whose record is set up already returns at once; the
-    result is then not stored.
+  - A controller whose record is set up already returns at once.
   - The record takes the DCTE's ports, vector, lock and unit; the
     controller is reset and must show its command port ready.  Its DMA
     channel goes into cascade mode, and an I/O map region is taken for

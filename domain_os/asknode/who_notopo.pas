@@ -6,8 +6,7 @@
   - One time request (type 16#45), its answers collected until the
     maximum (2000 at most), a receive error, the timeout or a quit; this
     node is first when the listing is local or the route direct.
-  - An answer's node is written at count + 1 before it is checked, and a
-    failed receive goes back to the wait without advancing wait_val.
+
 
   Status stored:
     status_$ok: the listing is done

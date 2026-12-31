@@ -8,8 +8,7 @@
     sau8  0x03C0DBDC  MMAP_$WIRE
     sau9  0x3C40EC18  MMAP_$WIRE
 
-  - A wire count already at 57 crashes the system ("bad unavail");
-    otherwise it goes up by one, and a page on a global pool (index
+  - The wire count goes up by one, and a page on a global pool (index
     below 5) is taken off it.
 
   Status stored: none.

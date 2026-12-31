@@ -5,7 +5,7 @@
 
   Assume we're called with the SCSI spin lock held.
 
-  - Within an extended message the next byte goes after the last; any
+  - For a continuing extended message the message index advances; any
     other message starts the bus's buffer anew.
 }
 

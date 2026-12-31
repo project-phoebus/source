@@ -9,7 +9,7 @@
     OLD_DIR.
 
   Status stored:
-    name_$unlock_dir's status: the unlink's code word was 0
+    name_$unlock_dir's status: the entry was unlinked
     dir_$old_unlink_entry's status: the unlink failed
     name_$lock_dir's status: the directory could not be locked
     name_$bad_leaf: the name is not a valid leaf

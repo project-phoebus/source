@@ -8,7 +8,7 @@
 
   - A send that stays on this node (loopback on, or the destination this
     node) gets a wired page of its own, mapped into the network buffer
-    window (a failure crashes the system).
+    window.
   - Any other send takes the module's one header page under the network
     transmit lock, which NETWORK_$RTNHDR releases.  If the page is not
     there yet, the lock is released at once.

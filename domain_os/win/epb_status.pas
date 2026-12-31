@@ -10,8 +10,7 @@
     and copied to the next of WIN6_$EPBS's entries (a ring of 64).  A
     recovered error answers 0, no action.
   - A code the class does not know is the hardware's unknown status,
-    and a controller-class error the drive's unknown error status: both
-    go to CRASH_SYSTEM.
+    and a controller-class error the drive's unknown error status.
 
   Status stored: none.
 }

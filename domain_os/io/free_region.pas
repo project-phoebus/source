@@ -8,10 +8,8 @@
     sau7  0x3C41E74C  io_$free_region
     sau8  0x03C1BD68  io_$free_region
 
-  - Under io_$exclusion the range starting at iova is removed and the
-    later ones moved down; a start no range has crashes the system
-    (status_$pbu_invalid_iova).
-  - The search reports 0 for none.
+  - Under io_$exclusion the range starting at iova is removed and the later
+    ones moved down.
 
   Status stored: none.
 }
